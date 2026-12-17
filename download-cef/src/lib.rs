@@ -3,6 +3,7 @@
 use bzip2::bufread::BzDecoder;
 use clap::ValueEnum;
 use fs_err::File;
+use lzma_rust2::XzReader;
 use regex::Regex;
 use semver::Version;
 use serde::{Deserialize, Serialize};
@@ -11,7 +12,7 @@ use std::{
     collections::HashMap,
     env,
     fmt::{self, Display},
-    io::{self, BufReader, IsTerminal, Write},
+    io::{self, BufReader, IsTerminal, Read, Write},
     path::{Path, PathBuf},
     sync::{Mutex, OnceLock},
     thread,
@@ -494,19 +495,23 @@ where
     if show_progress {
         println!("Extracting archive: {}", archive.as_ref().display());
     }
-    let decoder = BzDecoder::new(BufReader::new(File::open(archive.as_ref())?));
-    tar::Archive::new(decoder).unpack(&location)?;
-
-    let extracted_dir = archive
+    // CEF's archives are .tar.bz2 up to CEF 158 and .tar.xz from CEF 160 on.
+    let reader = BufReader::new(File::open(archive.as_ref())?);
+    let file_name = archive
         .as_ref()
         .file_name()
         .unwrap() // Safe here due to File::open check above
         .display()
         .to_string();
-    let extracted_dir = extracted_dir
-        .strip_suffix(".tar.bz2")
-        .map(PathBuf::from)
-        .ok_or(Error::InvalidArchiveFile(extracted_dir))?;
+    let (extracted_dir, decoder): (_, Box<dyn Read>) =
+        if let Some(stem) = file_name.strip_suffix(".tar.xz") {
+            (stem, Box::new(XzReader::new(reader, true)))
+        } else if let Some(stem) = file_name.strip_suffix(".tar.bz2") {
+            (stem, Box::new(BzDecoder::new(reader)))
+        } else {
+            return Err(Error::InvalidArchiveFile(file_name));
+        };
+    tar::Archive::new(decoder).unpack(&location)?;
     let extracted_dir = location.as_ref().join(extracted_dir);
 
     let os_and_arch = OsAndArch::try_from(target)?;
