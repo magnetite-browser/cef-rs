@@ -17,6 +17,7 @@ serde_json.workspace = true
 thiserror.workspace = true
 
 bzip2 = "0.6"
+lzma-rust2 = { version = "0.26", default-features = false, features = ["std", "optimization", "xz"] }
 indicatif = "0.18"
 sha1_smol = "1"
 tar = "0.4"

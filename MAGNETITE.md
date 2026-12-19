@@ -26,11 +26,15 @@ for it. The licence is upstream's (Apache-2.0 or MIT).
 3. Generate the bindings:
    `cargo run -p update-bindings -- -b -d -t aarch64-apple-darwin`.
    It downloads the official archive of that version into `target/` and
-   writes the file of that one target only. For a patch release of CEF only
-   three constants change (`CEF_VERSION`, `CEF_VERSION_PATCH`,
-   `CHROME_VERSION_PATCH`): set them by hand in the other targets' files in
-   `sys/src/bindings`. If more than these changed, generate each target's
-   file with `-t <target>` (so far only done for the target above).
+   writes that one target's files (`sys/src/bindings`, `cef/src/bindings`,
+   `cef/src/resources`). For a patch release of CEF only three constants
+   change (`CEF_VERSION`, `CEF_VERSION_PATCH`, `CHROME_VERSION_PATCH`): set
+   them by hand in the other targets' files in `sys/src/bindings`. For a new
+   CEF branch every target changes: generate both macOS targets locally, and
+   the Linux and Windows ones on GitHub's runners (they need those systems'
+   headers), e.g. with a workflow on a throwaway branch that runs the command
+   per target and uploads the three files. A target CEF publishes no archive
+   for keeps its old files (i686 Windows for 160.1.0).
 4. Open a pull request against `magnetite` and merge it with a merge commit.
 5. In the browser: pin the new commit, and the CEF release in `scripts/cef.sh`.
 

@@ -154,6 +154,18 @@ pub const IDC_TOGGLE_VERTICAL_TABS_EXPAND_ON_HOVER: &CStr =
 /// `"IDC_TOGGLE_VERTICAL_TABS_COLLAPSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_TOGGLE_VERTICAL_TABS_COLLAPSE: &CStr = c"IDC_TOGGLE_VERTICAL_TABS_COLLAPSE";
 
+/// `"IDC_TOGGLE_MULTISELECT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_TOGGLE_MULTISELECT: &CStr = c"IDC_TOGGLE_MULTISELECT";
+
+/// `"IDC_OPEN_TAB_STRIP_CONTEXT_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_OPEN_TAB_STRIP_CONTEXT_MENU: &CStr = c"IDC_OPEN_TAB_STRIP_CONTEXT_MENU";
+
+/// `"IDC_REORDER_TAB_STRIP_ITEM_LEFT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_REORDER_TAB_STRIP_ITEM_LEFT: &CStr = c"IDC_REORDER_TAB_STRIP_ITEM_LEFT";
+
+/// `"IDC_REORDER_TAB_STRIP_ITEM_RIGHT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_REORDER_TAB_STRIP_ITEM_RIGHT: &CStr = c"IDC_REORDER_TAB_STRIP_ITEM_RIGHT";
+
 /// `"IDC_COPY_URL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_COPY_URL: &CStr = c"IDC_COPY_URL";
 
@@ -168,6 +180,9 @@ pub const IDC_WEB_APP_MENU_APP_INFO: &CStr = c"IDC_WEB_APP_MENU_APP_INFO";
 
 /// `"IDC_WEB_APP_UPGRADE_DIALOG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_WEB_APP_UPGRADE_DIALOG: &CStr = c"IDC_WEB_APP_UPGRADE_DIALOG";
+
+/// `"IDC_UNINSTALL_WEB_APP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_UNINSTALL_WEB_APP: &CStr = c"IDC_UNINSTALL_WEB_APP";
 
 /// `"IDC_VISIT_DESKTOP_OF_LRU_USER_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_VISIT_DESKTOP_OF_LRU_USER_2: &CStr = c"IDC_VISIT_DESKTOP_OF_LRU_USER_2";
@@ -201,9 +216,6 @@ pub const IDC_GROUP_UNGROUPED_TABS: &CStr = c"IDC_GROUP_UNGROUPED_TABS";
 
 /// `"IDC_ADD_NEW_TAB_RECENT_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_ADD_NEW_TAB_RECENT_GROUP: &CStr = c"IDC_ADD_NEW_TAB_RECENT_GROUP";
-
-/// `"IDC_UNFOCUS_TAB_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
-pub const IDC_UNFOCUS_TAB_GROUP: &CStr = c"IDC_UNFOCUS_TAB_GROUP";
 
 /// `"IDC_BOOKMARK_THIS_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_BOOKMARK_THIS_TAB: &CStr = c"IDC_BOOKMARK_THIS_TAB";
@@ -298,6 +310,9 @@ pub const IDC_SHOW_PASSWORD_MANAGER: &CStr = c"IDC_SHOW_PASSWORD_MANAGER";
 /// `"IDC_SHOW_PAYMENT_METHODS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_SHOW_PAYMENT_METHODS: &CStr = c"IDC_SHOW_PAYMENT_METHODS";
 
+/// `"IDC_SHOW_OFFERS_AND_LOYALTY_CARDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_SHOW_OFFERS_AND_LOYALTY_CARDS: &CStr = c"IDC_SHOW_OFFERS_AND_LOYALTY_CARDS";
+
 /// `"IDC_ORGANIZE_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_ORGANIZE_TABS: &CStr = c"IDC_ORGANIZE_TABS";
 
@@ -378,6 +393,9 @@ pub const IDC_SHOW_SIGNIN: &CStr = c"IDC_SHOW_SIGNIN";
 
 /// `"IDC_SHOW_SYNC_PASSPHRASE_DIALOG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_SHOW_SYNC_PASSPHRASE_DIALOG: &CStr = c"IDC_SHOW_SYNC_PASSPHRASE_DIALOG";
+
+/// `"IDC_SHOW_PASSKEY_UNLOCK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_SHOW_PASSKEY_UNLOCK: &CStr = c"IDC_SHOW_PASSKEY_UNLOCK";
 
 /// `"IDC_ZOOM_PLUS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_ZOOM_PLUS: &CStr = c"IDC_ZOOM_PLUS";
@@ -488,6 +506,9 @@ pub const IDC_UPGRADE_DIALOG: &CStr = c"IDC_UPGRADE_DIALOG";
 /// `"IDC_SHOW_HISTORY_CLUSTERS_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_SHOW_HISTORY_CLUSTERS_SIDE_PANEL: &CStr = c"IDC_SHOW_HISTORY_CLUSTERS_SIDE_PANEL";
 
+/// `"IDC_SCHEDULED_RESTART_DIALOG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_SCHEDULED_RESTART_DIALOG: &CStr = c"IDC_SCHEDULED_RESTART_DIALOG";
+
 /// `"IDC_PROFILING_ENABLED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_PROFILING_ENABLED: &CStr = c"IDC_PROFILING_ENABLED";
 
@@ -562,17 +583,14 @@ pub const IDC_READING_LIST_MENU_ADD_TAB: &CStr = c"IDC_READING_LIST_MENU_ADD_TAB
 /// `"IDC_READING_LIST_MENU_SHOW_UI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_READING_LIST_MENU_SHOW_UI: &CStr = c"IDC_READING_LIST_MENU_SHOW_UI";
 
-/// `"IDC_SHOW_READING_MODE_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
-pub const IDC_SHOW_READING_MODE_SIDE_PANEL: &CStr = c"IDC_SHOW_READING_MODE_SIDE_PANEL";
+/// `"IDC_SHOW_READING_MODE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_SHOW_READING_MODE: &CStr = c"IDC_SHOW_READING_MODE";
 
 /// `"IDC_SHOW_BOOKMARK_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_SHOW_BOOKMARK_SIDE_PANEL: &CStr = c"IDC_SHOW_BOOKMARK_SIDE_PANEL";
 
 /// `"IDC_SHOW_CHROME_LABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_SHOW_CHROME_LABS: &CStr = c"IDC_SHOW_CHROME_LABS";
-
-/// `"IDC_RECENT_TABS_LOGIN_FOR_DEVICE_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
-pub const IDC_RECENT_TABS_LOGIN_FOR_DEVICE_TABS: &CStr = c"IDC_RECENT_TABS_LOGIN_FOR_DEVICE_TABS";
 
 /// `"IDC_OPEN_RECENT_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_OPEN_RECENT_TAB: &CStr = c"IDC_OPEN_RECENT_TAB";
@@ -647,6 +665,9 @@ pub const IDC_CHROME_ENTERPRISE_RELEASE_NOTES: &CStr = c"IDC_CHROME_ENTERPRISE_R
 
 /// `"IDC_SHOW_TTC_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_SHOW_TTC_MENU: &CStr = c"IDC_SHOW_TTC_MENU";
+
+/// `"IDC_OPEN_OTHER_DEVICE_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_OPEN_OTHER_DEVICE_TAB: &CStr = c"IDC_OPEN_OTHER_DEVICE_TAB";
 
 /// `"IDC_SPELLCHECK_SUGGESTION_0"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_SPELLCHECK_SUGGESTION_0: &CStr = c"IDC_SPELLCHECK_SUGGESTION_0";
@@ -874,6 +895,10 @@ pub const IDC_CONTENT_CONTEXT_EXIT_FULLSCREEN: &CStr = c"IDC_CONTENT_CONTEXT_EXI
 pub const IDC_CONTENT_CONTEXT_SAVE_TO_MEMORY_BANKS: &CStr =
     c"IDC_CONTENT_CONTEXT_SAVE_TO_MEMORY_BANKS";
 
+/// `"IDC_CONTENT_CONTEXT_BROWSE_MEMORY_BANKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_CONTENT_CONTEXT_BROWSE_MEMORY_BANKS: &CStr =
+    c"IDC_CONTENT_CONTEXT_BROWSE_MEMORY_BANKS";
+
 /// `"IDC_CONTENT_CONTEXT_SHOWALLSAVEDPASSWORDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_CONTENT_CONTEXT_SHOWALLSAVEDPASSWORDS: &CStr =
     c"IDC_CONTENT_CONTEXT_SHOWALLSAVEDPASSWORDS";
@@ -927,6 +952,13 @@ pub const IDC_CONTENT_CONTEXT_ARCHIVE_GLIC: &CStr = c"IDC_CONTENT_CONTEXT_ARCHIV
 
 /// `"IDC_CONTENT_CONTEXT_GLIC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_CONTENT_CONTEXT_GLIC: &CStr = c"IDC_CONTENT_CONTEXT_GLIC";
+
+/// `"IDC_CONTENT_CONTEXT_GLIC_SMART_SUGGESTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_CONTENT_CONTEXT_GLIC_SMART_SUGGESTION: &CStr =
+    c"IDC_CONTENT_CONTEXT_GLIC_SMART_SUGGESTION";
+
+/// `"IDC_CONTENT_CONTEXT_INDIGO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_CONTENT_CONTEXT_INDIGO: &CStr = c"IDC_CONTENT_CONTEXT_INDIGO";
 
 /// `"IDC_BOOKMARK_BAR_OPEN_ALL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_BOOKMARK_BAR_OPEN_ALL: &CStr = c"IDC_BOOKMARK_BAR_OPEN_ALL";
@@ -1031,6 +1063,10 @@ pub const IDC_CONTENT_CONTEXT_SEND_TAB_TO_SELF_DEVICE1: &CStr =
 /// `"IDC_CONTENT_CONTEXT_SEND_TAB_TO_SELF_MANAGE_DEVICES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_CONTENT_CONTEXT_SEND_TAB_TO_SELF_MANAGE_DEVICES: &CStr =
     c"IDC_CONTENT_CONTEXT_SEND_TAB_TO_SELF_MANAGE_DEVICES";
+
+/// `"IDC_CONTENT_CONTEXT_SEND_TAB_TO_SELF_SIGN_IN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_CONTENT_CONTEXT_SEND_TAB_TO_SELF_SIGN_IN: &CStr =
+    c"IDC_CONTENT_CONTEXT_SEND_TAB_TO_SELF_SIGN_IN";
 
 /// `"IDC_CONTENT_PASTE_FROM_CLIPBOARD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_CONTENT_PASTE_FROM_CLIPBOARD: &CStr = c"IDC_CONTENT_PASTE_FROM_CLIPBOARD";
@@ -1141,10 +1177,6 @@ pub const IDC_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_SUGGEST_PASSWORD: &CSt
 pub const IDC_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_USE_PASSKEY_FROM_ANOTHER_DEVICE: &CStr =
     c"IDC_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_USE_PASSKEY_FROM_ANOTHER_DEVICE";
 
-/// `"IDC_CONTENT_CONTEXT_AUTOFILL_FALLBACK_AT_MEMORY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
-pub const IDC_CONTENT_CONTEXT_AUTOFILL_FALLBACK_AT_MEMORY: &CStr =
-    c"IDC_CONTENT_CONTEXT_AUTOFILL_FALLBACK_AT_MEMORY";
-
 /// `"IDC_LIVE_CAPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_LIVE_CAPTION: &CStr = c"IDC_LIVE_CAPTION";
 
@@ -1217,6 +1249,9 @@ pub const IDC_OMNIBOX_CONTEXT_SHARED_TABS_SUBMENU: &CStr =
 /// `"IDC_OMNIBOX_CONTEXT_SMART_TAB_SHARING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_OMNIBOX_CONTEXT_SMART_TAB_SHARING: &CStr = c"IDC_OMNIBOX_CONTEXT_SMART_TAB_SHARING";
 
+/// `"IDC_OMNIBOX_CONTEXT_SINGLE_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_OMNIBOX_CONTEXT_SINGLE_TAB: &CStr = c"IDC_OMNIBOX_CONTEXT_SINGLE_TAB";
+
 /// `"IDC_MANAGE_SKILLS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_MANAGE_SKILLS: &CStr = c"IDC_MANAGE_SKILLS";
 
@@ -1242,6 +1277,9 @@ pub const IDC_OMNIBOX_EVERYWHERE_STATUS_ICON_MENU_EXIT: &CStr =
 /// `"IDC_CONTENT_CONTEXT_ASK_GOOGLE_ABOUT_THIS_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_CONTENT_CONTEXT_ASK_GOOGLE_ABOUT_THIS_PAGE: &CStr =
     c"IDC_CONTENT_CONTEXT_ASK_GOOGLE_ABOUT_THIS_PAGE";
+
+/// `"IDC_ASK_GOOGLE_ABOUT_THIS_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_ASK_GOOGLE_ABOUT_THIS_PAGE: &CStr = c"IDC_ASK_GOOGLE_ABOUT_THIS_PAGE";
 
 /// `"IDC_EDIT_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_EDIT_MENU: &CStr = c"IDC_EDIT_MENU";
@@ -1285,8 +1323,14 @@ pub const IDC_MORE_TOOLS_MENU: &CStr = c"IDC_MORE_TOOLS_MENU";
 /// `"IDC_HELP_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_HELP_MENU: &CStr = c"IDC_HELP_MENU";
 
-/// `"IDC_SKILLS_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
-pub const IDC_SKILLS_MENU: &CStr = c"IDC_SKILLS_MENU";
+/// `"IDC_SKILLS_AND_EXTENSIONS_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_SKILLS_AND_EXTENSIONS_MENU: &CStr = c"IDC_SKILLS_AND_EXTENSIONS_MENU";
+
+/// `"IDC_CONTEXTUAL_TASKS_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_CONTEXTUAL_TASKS_MENU: &CStr = c"IDC_CONTEXTUAL_TASKS_MENU";
+
+/// `"IDC_OTHER_DEVICE_TABS_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
+pub const IDC_OTHER_DEVICE_TABS_MENU: &CStr = c"IDC_OTHER_DEVICE_TABS_MENU";
 
 /// `"IDC_SPELLCHECK_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_command_id_name`].
 pub const IDC_SPELLCHECK_MENU: &CStr = c"IDC_SPELLCHECK_MENU";
@@ -1565,9 +1609,6 @@ pub const IDR_WEBAUTHN_GPM_PIN_LOCKED_LIGHT: &CStr = c"IDR_WEBAUTHN_GPM_PIN_LOCK
 /// `"IDR_WEBAUTHN_GPM_PIN_LOCKED_DARK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBAUTHN_GPM_PIN_LOCKED_DARK: &CStr = c"IDR_WEBAUTHN_GPM_PIN_LOCKED_DARK";
 
-/// `"IDR_AUTOFILL_AT_MEMORY_PROMO_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_AUTOFILL_AT_MEMORY_PROMO_HEADER: &CStr = c"IDR_AUTOFILL_AT_MEMORY_PROMO_HEADER";
-
 /// `"IDR_AUTOFILL_GMAIL_OTP_OPT_IN_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_AUTOFILL_GMAIL_OTP_OPT_IN_HEADER: &CStr = c"IDR_AUTOFILL_GMAIL_OTP_OPT_IN_HEADER";
 
@@ -1585,9 +1626,6 @@ pub const IDR_AUTOFILL_VIRTUAL_CARD_ENROLL_SUCCESS_LOTTIE: &CStr =
 pub const IDR_AUTOFILL_VIRTUAL_CARD_ENROLL_DIALOG_LOTTIE: &CStr =
     c"IDR_AUTOFILL_VIRTUAL_CARD_ENROLL_DIALOG_LOTTIE";
 
-/// `"IDR_AUTOFILL_AI_FFR_BANNER_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_AUTOFILL_AI_FFR_BANNER_LOTTIE: &CStr = c"IDR_AUTOFILL_AI_FFR_BANNER_LOTTIE";
-
 /// `"IDR_AUTOFILL_SAVE_DRIVERS_LICENSE_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_AUTOFILL_SAVE_DRIVERS_LICENSE_LOTTIE: &CStr =
     c"IDR_AUTOFILL_SAVE_DRIVERS_LICENSE_LOTTIE";
@@ -1596,6 +1634,10 @@ pub const IDR_AUTOFILL_SAVE_DRIVERS_LICENSE_LOTTIE: &CStr =
 pub const IDR_AUTOFILL_SAVE_DRIVERS_LICENSE_WALLET_LOTTIE: &CStr =
     c"IDR_AUTOFILL_SAVE_DRIVERS_LICENSE_WALLET_LOTTIE";
 
+/// `"IDR_AUTOFILL_SAVE_DRIVERS_LICENSE_WALLET_GRADIENT_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_AUTOFILL_SAVE_DRIVERS_LICENSE_WALLET_GRADIENT_LOTTIE: &CStr =
+    c"IDR_AUTOFILL_SAVE_DRIVERS_LICENSE_WALLET_GRADIENT_LOTTIE";
+
 /// `"IDR_AUTOFILL_SAVE_PASSPORT_AND_NATIONAL_ID_CARD_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_AUTOFILL_SAVE_PASSPORT_AND_NATIONAL_ID_CARD_LOTTIE: &CStr =
     c"IDR_AUTOFILL_SAVE_PASSPORT_AND_NATIONAL_ID_CARD_LOTTIE";
@@ -1603,6 +1645,10 @@ pub const IDR_AUTOFILL_SAVE_PASSPORT_AND_NATIONAL_ID_CARD_LOTTIE: &CStr =
 /// `"IDR_AUTOFILL_SAVE_PASSPORT_AND_NATIONAL_ID_CARD_WALLET_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_AUTOFILL_SAVE_PASSPORT_AND_NATIONAL_ID_CARD_WALLET_LOTTIE: &CStr =
     c"IDR_AUTOFILL_SAVE_PASSPORT_AND_NATIONAL_ID_CARD_WALLET_LOTTIE";
+
+/// `"IDR_AUTOFILL_SAVE_PASSPORT_AND_NATIONAL_ID_CARD_WALLET_GRADIENT_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_AUTOFILL_SAVE_PASSPORT_AND_NATIONAL_ID_CARD_WALLET_GRADIENT_LOTTIE: &CStr =
+    c"IDR_AUTOFILL_SAVE_PASSPORT_AND_NATIONAL_ID_CARD_WALLET_GRADIENT_LOTTIE";
 
 /// `"IDR_AUTOFILL_SAVE_VEHICLE_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_AUTOFILL_SAVE_VEHICLE_LOTTIE: &CStr = c"IDR_AUTOFILL_SAVE_VEHICLE_LOTTIE";
@@ -1619,12 +1665,20 @@ pub const IDR_AUTOFILL_SAVE_KNOWN_TRAVELER_NUMBER_AND_REDRESS_NUMBER_LOTTIE: &CS
 pub const IDR_AUTOFILL_SAVE_KNOWN_TRAVELER_NUMBER_AND_REDRESS_NUMBER_WALLET_LOTTIE: &CStr =
     c"IDR_AUTOFILL_SAVE_KNOWN_TRAVELER_NUMBER_AND_REDRESS_NUMBER_WALLET_LOTTIE";
 
+/// `"IDR_AUTOFILL_SAVE_KNOWN_TRAVELER_NUMBER_AND_REDRESS_NUMBER_WALLET_GRADIENT_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_AUTOFILL_SAVE_KNOWN_TRAVELER_NUMBER_AND_REDRESS_NUMBER_WALLET_GRADIENT_LOTTIE: &CStr =
+    c"IDR_AUTOFILL_SAVE_KNOWN_TRAVELER_NUMBER_AND_REDRESS_NUMBER_WALLET_GRADIENT_LOTTIE";
+
 /// `"IDR_AUTOFILL_SAVE_IBAN_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_AUTOFILL_SAVE_IBAN_LOTTIE: &CStr = c"IDR_AUTOFILL_SAVE_IBAN_LOTTIE";
 
 /// `"IDR_AUTOFILL_SAVE_IBAN_TO_WALLET_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_AUTOFILL_SAVE_IBAN_TO_WALLET_LOTTIE: &CStr =
     c"IDR_AUTOFILL_SAVE_IBAN_TO_WALLET_LOTTIE";
+
+/// `"IDR_AUTOFILL_SAVE_IBAN_TO_WALLET_GRADIENT_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_AUTOFILL_SAVE_IBAN_TO_WALLET_GRADIENT_LOTTIE: &CStr =
+    c"IDR_AUTOFILL_SAVE_IBAN_TO_WALLET_GRADIENT_LOTTIE";
 
 /// `"IDR_AUTOFILL_SAVE_CARD_SECURE_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_AUTOFILL_SAVE_CARD_SECURE_LOTTIE: &CStr = c"IDR_AUTOFILL_SAVE_CARD_SECURE_LOTTIE";
@@ -1635,6 +1689,10 @@ pub const IDR_AUTOFILL_SAVE_CARD_LOCAL_LOTTIE: &CStr = c"IDR_AUTOFILL_SAVE_CARD_
 /// `"IDR_AUTOFILL_SAVE_CARD_TO_WALLET_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_AUTOFILL_SAVE_CARD_TO_WALLET_LOTTIE: &CStr =
     c"IDR_AUTOFILL_SAVE_CARD_TO_WALLET_LOTTIE";
+
+/// `"IDR_AUTOFILL_SAVE_CARD_TO_WALLET_GRADIENT_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_AUTOFILL_SAVE_CARD_TO_WALLET_GRADIENT_LOTTIE: &CStr =
+    c"IDR_AUTOFILL_SAVE_CARD_TO_WALLET_GRADIENT_LOTTIE";
 
 /// `"IDR_AUTOFILL_SAVE_SECURITY_CODE_LOTTIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_AUTOFILL_SAVE_SECURITY_CODE_LOTTIE: &CStr = c"IDR_AUTOFILL_SAVE_SECURITY_CODE_LOTTIE";
@@ -1841,46 +1899,6 @@ pub const IDR_CHECKOUT_URL_REGEX_DOMAIN_MAPPING_JSON: &CStr =
 /// `"IDR_QUERY_SHOPPING_META_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_QUERY_SHOPPING_META_JS: &CStr = c"IDR_QUERY_SHOPPING_META_JS";
 
-/// `"IDR_DOM_DISTILLER_VIEWER_HTML"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_DOM_DISTILLER_VIEWER_HTML: &CStr = c"IDR_DOM_DISTILLER_VIEWER_HTML";
-
-/// `"IDR_DOM_DISTILLER_VIEWER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_DOM_DISTILLER_VIEWER_JS: &CStr = c"IDR_DOM_DISTILLER_VIEWER_JS";
-
-/// `"IDR_DISTILLER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_DISTILLER_JS: &CStr = c"IDR_DISTILLER_JS";
-
-/// `"IDR_DISTILLER_CSS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_DISTILLER_CSS: &CStr = c"IDR_DISTILLER_CSS";
-
-/// `"IDR_DISTILLER_COMMON_CSS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_DISTILLER_COMMON_CSS: &CStr = c"IDR_DISTILLER_COMMON_CSS";
-
-/// `"IDR_DISTILLER_DESKTOP_CSS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_DISTILLER_DESKTOP_CSS: &CStr = c"IDR_DISTILLER_DESKTOP_CSS";
-
-/// `"IDR_DISTILLER_LOADING_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_DISTILLER_LOADING_IMAGE: &CStr = c"IDR_DISTILLER_LOADING_IMAGE";
-
-/// `"IDR_DISTILLER_NEW_CSS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_DISTILLER_NEW_CSS: &CStr = c"IDR_DISTILLER_NEW_CSS";
-
-/// `"IDR_EXTRACT_PAGE_FEATURES_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_EXTRACT_PAGE_FEATURES_JS: &CStr = c"IDR_EXTRACT_PAGE_FEATURES_JS";
-
-/// `"IDR_DISTILLABLE_PAGE_SERIALIZED_MODEL_NEW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_DISTILLABLE_PAGE_SERIALIZED_MODEL_NEW: &CStr =
-    c"IDR_DISTILLABLE_PAGE_SERIALIZED_MODEL_NEW";
-
-/// `"IDR_LONG_PAGE_SERIALIZED_MODEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_LONG_PAGE_SERIALIZED_MODEL: &CStr = c"IDR_LONG_PAGE_SERIALIZED_MODEL";
-
-/// `"IDR_READABILITY_DISTILLER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_READABILITY_DISTILLER_JS: &CStr = c"IDR_READABILITY_DISTILLER_JS";
-
-/// `"IDR_READABILITY_TRIGGERING_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_READABILITY_TRIGGERING_JS: &CStr = c"IDR_READABILITY_TRIGGERING_JS";
-
 /// `"IDR_NET_ERROR_HTML"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_NET_ERROR_HTML: &CStr = c"IDR_NET_ERROR_HTML";
 
@@ -1953,8 +1971,51 @@ pub const IDR_TRANSLATE_JS: &CStr = c"IDR_TRANSLATE_JS";
 /// `"IDR_WEBAPP_ERROR_PAGE_HTML"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBAPP_ERROR_PAGE_HTML: &CStr = c"IDR_WEBAPP_ERROR_PAGE_HTML";
 
+/// `"IDR_WEB_DISTILLER_VIEWER_HTML"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEB_DISTILLER_VIEWER_HTML: &CStr = c"IDR_WEB_DISTILLER_VIEWER_HTML";
+
+/// `"IDR_WEB_DISTILLER_VIEWER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEB_DISTILLER_VIEWER_JS: &CStr = c"IDR_WEB_DISTILLER_VIEWER_JS";
+
+/// `"IDR_DISTILLER_CSS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_DISTILLER_CSS: &CStr = c"IDR_DISTILLER_CSS";
+
+/// `"IDR_DISTILLER_COMMON_CSS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_DISTILLER_COMMON_CSS: &CStr = c"IDR_DISTILLER_COMMON_CSS";
+
+/// `"IDR_DISTILLER_DESKTOP_CSS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_DISTILLER_DESKTOP_CSS: &CStr = c"IDR_DISTILLER_DESKTOP_CSS";
+
+/// `"IDR_DISTILLER_LOADING_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_DISTILLER_LOADING_IMAGE: &CStr = c"IDR_DISTILLER_LOADING_IMAGE";
+
+/// `"IDR_DISTILLER_NEW_CSS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_DISTILLER_NEW_CSS: &CStr = c"IDR_DISTILLER_NEW_CSS";
+
+/// `"IDR_EXTRACT_PAGE_FEATURES_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_EXTRACT_PAGE_FEATURES_JS: &CStr = c"IDR_EXTRACT_PAGE_FEATURES_JS";
+
+/// `"IDR_DISTILLABLE_PAGE_SERIALIZED_MODEL_NEW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_DISTILLABLE_PAGE_SERIALIZED_MODEL_NEW: &CStr =
+    c"IDR_DISTILLABLE_PAGE_SERIALIZED_MODEL_NEW";
+
+/// `"IDR_LONG_PAGE_SERIALIZED_MODEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_LONG_PAGE_SERIALIZED_MODEL: &CStr = c"IDR_LONG_PAGE_SERIALIZED_MODEL";
+
+/// `"IDR_WEB_DISTILLER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEB_DISTILLER_JS: &CStr = c"IDR_WEB_DISTILLER_JS";
+
+/// `"IDR_WEB_DISTILLER_TRIGGERING_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEB_DISTILLER_TRIGGERING_JS: &CStr = c"IDR_WEB_DISTILLER_TRIGGERING_JS";
+
 /// `"IDR_ENTERPRISE_PROXY_ERROR_PAGE_HTML"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_ENTERPRISE_PROXY_ERROR_PAGE_HTML: &CStr = c"IDR_ENTERPRISE_PROXY_ERROR_PAGE_HTML";
+
+/// `"IDR_BIDI_MESSAGE_FILTER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_BIDI_MESSAGE_FILTER_JS: &CStr = c"IDR_BIDI_MESSAGE_FILTER_JS";
+
+/// `"IDR_CHROME_BIDI_MAPPER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CHROME_BIDI_MAPPER_JS: &CStr = c"IDR_CHROME_BIDI_MAPPER_JS";
 
 /// `"IDR_CONTEXTUAL_CUES_ENDORSEMENT_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CONTEXTUAL_CUES_ENDORSEMENT_OPTIONS: &CStr =
@@ -2770,33 +2831,20 @@ pub const IDR_WEBUI_CR_ELEMENTS_POLICY_CR_TOOLTIP_ICON_HTML_JS: &CStr =
 pub const IDR_WEBUI_CR_ELEMENTS_POLICY_CR_TOOLTIP_ICON_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_POLICY_CR_TOOLTIP_ICON_JS";
 
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_RADIO_BUTTON_MIXIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_RADIO_BUTTON_MIXIN_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_RADIO_BUTTON_MIXIN_JS";
+/// `"IDR_WEBUI_CR_ELEMENTS_I18N_MIXIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_CR_ELEMENTS_I18N_MIXIN_JS: &CStr = c"IDR_WEBUI_CR_ELEMENTS_I18N_MIXIN_JS";
 
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_RIPPLE_CR_RIPPLE_MIXIN_POLYMER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_RIPPLE_CR_RIPPLE_MIXIN_POLYMER_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_RIPPLE_CR_RIPPLE_MIXIN_POLYMER_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_SEARCH_FIELD_CR_SEARCH_FIELD_MIXIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_SEARCH_FIELD_CR_SEARCH_FIELD_MIXIN_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_SEARCH_FIELD_CR_SEARCH_FIELD_MIXIN_JS";
+/// `"IDR_WEBUI_CR_ELEMENTS_ASYNC_MAP_DIRECTIVE_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_CR_ELEMENTS_ASYNC_MAP_DIRECTIVE_JS: &CStr =
+    c"IDR_WEBUI_CR_ELEMENTS_ASYNC_MAP_DIRECTIVE_JS";
 
 /// `"IDR_WEBUI_CR_ELEMENTS_FIND_SHORTCUT_MANAGER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_FIND_SHORTCUT_MANAGER_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_FIND_SHORTCUT_MANAGER_JS";
 
-/// `"IDR_WEBUI_CR_ELEMENTS_FIND_SHORTCUT_MIXIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_FIND_SHORTCUT_MIXIN_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_FIND_SHORTCUT_MIXIN_JS";
-
 /// `"IDR_WEBUI_CR_ELEMENTS_FIND_SHORTCUT_MIXIN_LIT_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_FIND_SHORTCUT_MIXIN_LIT_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_FIND_SHORTCUT_MIXIN_LIT_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_FOCUS_ROW_MIXIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_FOCUS_ROW_MIXIN_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_FOCUS_ROW_MIXIN_JS";
 
 /// `"IDR_WEBUI_CR_ELEMENTS_FOCUS_ROW_MIXIN_DELEGATE_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_FOCUS_ROW_MIXIN_DELEGATE_JS: &CStr =
@@ -2806,20 +2854,9 @@ pub const IDR_WEBUI_CR_ELEMENTS_FOCUS_ROW_MIXIN_DELEGATE_JS: &CStr =
 pub const IDR_WEBUI_CR_ELEMENTS_FOCUS_ROW_MIXIN_LIT_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_FOCUS_ROW_MIXIN_LIT_JS";
 
-/// `"IDR_WEBUI_CR_ELEMENTS_I18N_MIXIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_I18N_MIXIN_JS: &CStr = c"IDR_WEBUI_CR_ELEMENTS_I18N_MIXIN_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_LIST_PROPERTY_UPDATE_MIXIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_LIST_PROPERTY_UPDATE_MIXIN_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_LIST_PROPERTY_UPDATE_MIXIN_JS";
-
 /// `"IDR_WEBUI_CR_ELEMENTS_POLICY_CR_POLICY_TYPES_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_POLICY_CR_POLICY_TYPES_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_POLICY_CR_POLICY_TYPES_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_WEB_UI_LISTENER_MIXIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_WEB_UI_LISTENER_MIXIN_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_WEB_UI_LISTENER_MIXIN_JS";
 
 /// `"IDR_WEBUI_CR_ELEMENTS_CR_FEEDBACK_BUTTONS_CR_FEEDBACK_BUTTONS_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_CR_FEEDBACK_BUTTONS_CR_FEEDBACK_BUTTONS_HTML_JS: &CStr =
@@ -2836,10 +2873,6 @@ pub const IDR_WEBUI_CR_ELEMENTS_CR_GRID_CR_GRID_HTML_JS: &CStr =
 /// `"IDR_WEBUI_CR_ELEMENTS_CR_GRID_CR_GRID_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_CR_GRID_CR_GRID_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_CR_GRID_CR_GRID_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_LAZY_RENDER_CR_LAZY_RENDER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_LAZY_RENDER_CR_LAZY_RENDER_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_LAZY_RENDER_CR_LAZY_RENDER_JS";
 
 /// `"IDR_WEBUI_CR_ELEMENTS_CR_LOADING_GRADIENT_CR_LOADING_GRADIENT_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_CR_LOADING_GRADIENT_CR_LOADING_GRADIENT_HTML_JS: &CStr =
@@ -2864,6 +2897,22 @@ pub const IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_CARD_RADIO_BUTTON_HTML_JS: &C
 /// `"IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_CARD_RADIO_BUTTON_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_CARD_RADIO_BUTTON_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_CARD_RADIO_BUTTON_JS";
+
+/// `"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_HTML_JS: &CStr =
+    c"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_HTML_JS";
+
+/// `"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_JS: &CStr =
+    c"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_JS";
+
+/// `"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_OPTION_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_OPTION_HTML_JS: &CStr =
+    c"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_OPTION_HTML_JS";
+
+/// `"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_OPTION_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_OPTION_JS: &CStr =
+    c"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_OPTION_JS";
 
 /// `"IDR_WEBUI_CR_ELEMENTS_CR_TOOLBAR_CR_TOOLBAR_SELECTION_OVERLAY_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_CR_TOOLBAR_CR_TOOLBAR_SELECTION_OVERLAY_HTML_JS: &CStr =
@@ -3085,13 +3134,16 @@ pub const IDR_WEBUI_CR_ELEMENTS_CR_VIEW_MANAGER_CR_VIEW_MANAGER_CSS_JS: &CStr =
 pub const IDR_WEBUI_CR_ELEMENTS_POLICY_CR_TOOLTIP_ICON_CSS_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_POLICY_CR_TOOLTIP_ICON_CSS_JS";
 
-/// `"IDR_WEBUI_CR_ELEMENTS_ACTION_LINK_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_ACTION_LINK_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_ACTION_LINK_CSS_JS";
+/// `"IDR_WEBUI_CR_ELEMENTS_CR_HIDDEN_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_CR_ELEMENTS_CR_HIDDEN_STYLE_CSS_JS: &CStr =
+    c"IDR_WEBUI_CR_ELEMENTS_CR_HIDDEN_STYLE_CSS_JS";
 
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_ACTIONABLE_ROW_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_ACTIONABLE_ROW_STYLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_ACTIONABLE_ROW_STYLE_CSS_JS";
+/// `"IDR_WEBUI_CR_ELEMENTS_CR_ICONS_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_CR_ELEMENTS_CR_ICONS_CSS_JS: &CStr = c"IDR_WEBUI_CR_ELEMENTS_CR_ICONS_CSS_JS";
+
+/// `"IDR_WEBUI_CR_ELEMENTS_CR_SHARED_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_CR_ELEMENTS_CR_SHARED_STYLE_CSS_JS: &CStr =
+    c"IDR_WEBUI_CR_ELEMENTS_CR_SHARED_STYLE_CSS_JS";
 
 /// `"IDR_WEBUI_CR_ELEMENTS_CR_FEEDBACK_BUTTONS_CR_FEEDBACK_BUTTONS_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_CR_FEEDBACK_BUTTONS_CR_FEEDBACK_BUTTONS_CSS_JS: &CStr =
@@ -3101,28 +3153,9 @@ pub const IDR_WEBUI_CR_ELEMENTS_CR_FEEDBACK_BUTTONS_CR_FEEDBACK_BUTTONS_CSS_JS: 
 pub const IDR_WEBUI_CR_ELEMENTS_CR_GRID_CR_GRID_CSS_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_CR_GRID_CR_GRID_CSS_JS";
 
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_HIDDEN_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_HIDDEN_STYLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_HIDDEN_STYLE_CSS_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_ICONS_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_ICONS_CSS_JS: &CStr = c"IDR_WEBUI_CR_ELEMENTS_CR_ICONS_CSS_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_INPUT_CR_INPUT_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_INPUT_CR_INPUT_STYLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_INPUT_CR_INPUT_STYLE_CSS_JS";
-
 /// `"IDR_WEBUI_CR_ELEMENTS_CR_LOADING_GRADIENT_CR_LOADING_GRADIENT_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_CR_LOADING_GRADIENT_CR_LOADING_GRADIENT_CSS_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_CR_LOADING_GRADIENT_CR_LOADING_GRADIENT_CSS_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_NAV_MENU_ITEM_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_NAV_MENU_ITEM_STYLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_NAV_MENU_ITEM_STYLE_CSS_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_PAGE_HOST_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_PAGE_HOST_STYLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_PAGE_HOST_STYLE_CSS_JS";
 
 /// `"IDR_WEBUI_CR_ELEMENTS_CR_PROFILE_AVATAR_SELECTOR_CR_PROFILE_AVATAR_SELECTOR_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_CR_PROFILE_AVATAR_SELECTOR_CR_PROFILE_AVATAR_SELECTOR_CSS_JS:
@@ -3132,40 +3165,21 @@ pub const IDR_WEBUI_CR_ELEMENTS_CR_PROFILE_AVATAR_SELECTOR_CR_PROFILE_AVATAR_SEL
 pub const IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_CARD_RADIO_BUTTON_CSS_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_CARD_RADIO_BUTTON_CSS_JS";
 
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_RADIO_BUTTON_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_RADIO_BUTTON_STYLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_RADIO_BUTTON_CR_RADIO_BUTTON_STYLE_CSS_JS";
+/// `"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_CSS_JS: &CStr =
+    c"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_CSS_JS";
 
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_SCROLLABLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_SCROLLABLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_SCROLLABLE_CSS_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_SHARED_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_SHARED_STYLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_SHARED_STYLE_CSS_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_CR_SPINNER_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_CR_SPINNER_STYLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_CR_SPINNER_STYLE_CSS_JS";
+/// `"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_OPTION_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_OPTION_CSS_JS: &CStr =
+    c"IDR_WEBUI_CR_ELEMENTS_CR_SEGMENTED_BUTTON_CR_SEGMENTED_BUTTON_OPTION_CSS_JS";
 
 /// `"IDR_WEBUI_CR_ELEMENTS_CR_TOOLBAR_CR_TOOLBAR_SELECTION_OVERLAY_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_CR_TOOLBAR_CR_TOOLBAR_SELECTION_OVERLAY_CSS_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_CR_TOOLBAR_CR_TOOLBAR_SELECTION_OVERLAY_CSS_JS";
 
-/// `"IDR_WEBUI_CR_ELEMENTS_MD_SELECT_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_MD_SELECT_CSS_JS: &CStr = c"IDR_WEBUI_CR_ELEMENTS_MD_SELECT_CSS_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_MWB_ELEMENT_SHARED_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_MWB_ELEMENT_SHARED_STYLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_MWB_ELEMENT_SHARED_STYLE_CSS_JS";
-
 /// `"IDR_WEBUI_CR_ELEMENTS_MWB_ELEMENT_SHARED_STYLE_LIT_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_MWB_ELEMENT_SHARED_STYLE_LIT_CSS_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_MWB_ELEMENT_SHARED_STYLE_LIT_CSS_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_MWB_SHARED_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_MWB_SHARED_STYLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_MWB_SHARED_STYLE_CSS_JS";
 
 /// `"IDR_WEBUI_CR_ELEMENTS_MWB_SHARED_STYLE_LIT_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_MWB_SHARED_STYLE_LIT_CSS_JS: &CStr =
@@ -3174,10 +3188,6 @@ pub const IDR_WEBUI_CR_ELEMENTS_MWB_SHARED_STYLE_LIT_CSS_JS: &CStr =
 /// `"IDR_WEBUI_CR_ELEMENTS_POLICY_CR_POLICY_INDICATOR_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_POLICY_CR_POLICY_INDICATOR_CSS_JS: &CStr =
     c"IDR_WEBUI_CR_ELEMENTS_POLICY_CR_POLICY_INDICATOR_CSS_JS";
-
-/// `"IDR_WEBUI_CR_ELEMENTS_SEARCH_HIGHLIGHT_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_CR_ELEMENTS_SEARCH_HIGHLIGHT_STYLE_CSS_JS: &CStr =
-    c"IDR_WEBUI_CR_ELEMENTS_SEARCH_HIGHLIGHT_STYLE_CSS_JS";
 
 /// `"IDR_WEBUI_CR_ELEMENTS_SEARCH_HIGHLIGHT_STYLE_LIT_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_CR_ELEMENTS_SEARCH_HIGHLIGHT_STYLE_LIT_CSS_JS: &CStr =
@@ -3603,6 +3613,9 @@ pub const IDR_WEBUI_JS_PLATFORM_JS: &CStr = c"IDR_WEBUI_JS_PLATFORM_JS";
 /// `"IDR_WEBUI_JS_PLURAL_STRING_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_JS_PLURAL_STRING_PROXY_JS: &CStr = c"IDR_WEBUI_JS_PLURAL_STRING_PROXY_JS";
 
+/// `"IDR_WEBUI_JS_PROFILE_LOAD_TIME_DATA_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_JS_PROFILE_LOAD_TIME_DATA_JS: &CStr = c"IDR_WEBUI_JS_PROFILE_LOAD_TIME_DATA_JS";
+
 /// `"IDR_WEBUI_JS_PROMISE_RESOLVER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_JS_PROMISE_RESOLVER_JS: &CStr = c"IDR_WEBUI_JS_PROMISE_RESOLVER_JS";
 
@@ -3631,14 +3644,6 @@ pub const IDR_WEBUI_JS_TRACKED_ELEMENT_TRACKED_ELEMENT_PROXY_JS: &CStr =
 
 /// `"IDR_WEBUI_JS_UTIL_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_JS_UTIL_JS: &CStr = c"IDR_WEBUI_JS_UTIL_JS";
-
-/// `"IDR_WEBUI_JS_BATCH_UPLOAD_PROMO_BATCH_UPLOAD_PROMO_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_JS_BATCH_UPLOAD_PROMO_BATCH_UPLOAD_PROMO_PROXY_JS: &CStr =
-    c"IDR_WEBUI_JS_BATCH_UPLOAD_PROMO_BATCH_UPLOAD_PROMO_PROXY_JS";
-
-/// `"IDR_WEBUI_JS_BROWSER_COMMAND_BROWSER_COMMAND_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_WEBUI_JS_BROWSER_COMMAND_BROWSER_COMMAND_PROXY_JS: &CStr =
-    c"IDR_WEBUI_JS_BROWSER_COMMAND_BROWSER_COMMAND_PROXY_JS";
 
 /// `"IDR_WEBUI_JS_METRICS_REPORTER_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_JS_METRICS_REPORTER_MOJOM_WEBUI_JS: &CStr =
@@ -3855,6 +3860,10 @@ pub const IDR_WEBUI_MOJO_COMPONENTS_OMNIBOX_BROWSER_FUSEBOX_ACTION_MOJOM_WEBUI_J
 pub const IDR_WEBUI_MOJO_COMPONENTS_OMNIBOX_BROWSER_SEARCHBOX_MOJOM_WEBUI_JS: &CStr =
     c"IDR_WEBUI_MOJO_COMPONENTS_OMNIBOX_BROWSER_SEARCHBOX_MOJOM_WEBUI_JS";
 
+/// `"IDR_WEBUI_MOJO_COMPONENTS_OMNIBOX_BROWSER_SUGGEST_TEMPLATE_INFO_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_WEBUI_MOJO_COMPONENTS_OMNIBOX_BROWSER_SUGGEST_TEMPLATE_INFO_MOJOM_WEBUI_JS: &CStr =
+    c"IDR_WEBUI_MOJO_COMPONENTS_OMNIBOX_BROWSER_SUGGEST_TEMPLATE_INFO_MOJOM_WEBUI_JS";
+
 /// `"IDR_WEBUI_MOJO_COMPONENTS_OMNIBOX_COMPOSEBOX_COMPOSEBOX_QUERY_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_MOJO_COMPONENTS_OMNIBOX_COMPOSEBOX_COMPOSEBOX_QUERY_MOJOM_WEBUI_JS: &CStr =
     c"IDR_WEBUI_MOJO_COMPONENTS_OMNIBOX_COMPOSEBOX_COMPOSEBOX_QUERY_MOJOM_WEBUI_JS";
@@ -3870,50 +3879,12 @@ pub const IDR_WEBUI_MOJO_MOJO_PUBLIC_MOJOM_BASE_VERSION_MOJOM_WEBUI_JS: &CStr =
 /// `"IDR_WEBUI_MOJO_MOJO_BROWSER_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_WEBUI_MOJO_MOJO_BROWSER_PROXY_JS: &CStr = c"IDR_WEBUI_MOJO_MOJO_BROWSER_PROXY_JS";
 
-/// `"IDR_D3_D3_MIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_D3_D3_MIN_JS: &CStr = c"IDR_D3_D3_MIN_JS";
-
 /// `"IDR_LOTTIE_LOTTIE_WORKER_MIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_LOTTIE_LOTTIE_WORKER_MIN_JS: &CStr = c"IDR_LOTTIE_LOTTIE_WORKER_MIN_JS";
 
 /// `"IDR_POLYMER_3_0_POLYMER_POLYMER_BUNDLED_MIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_POLYMER_3_0_POLYMER_POLYMER_BUNDLED_MIN_JS: &CStr =
     c"IDR_POLYMER_3_0_POLYMER_POLYMER_BUNDLED_MIN_JS";
-
-/// `"IDR_POLYMER_3_0_IRON_A11Y_KEYS_BEHAVIOR_IRON_A11Y_KEYS_BEHAVIOR_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_POLYMER_3_0_IRON_A11Y_KEYS_BEHAVIOR_IRON_A11Y_KEYS_BEHAVIOR_JS: &CStr =
-    c"IDR_POLYMER_3_0_IRON_A11Y_KEYS_BEHAVIOR_IRON_A11Y_KEYS_BEHAVIOR_JS";
-
-/// `"IDR_POLYMER_3_0_IRON_LIST_IRON_LIST_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_POLYMER_3_0_IRON_LIST_IRON_LIST_JS: &CStr = c"IDR_POLYMER_3_0_IRON_LIST_IRON_LIST_JS";
-
-/// `"IDR_POLYMER_3_0_IRON_RESIZABLE_BEHAVIOR_IRON_RESIZABLE_BEHAVIOR_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_POLYMER_3_0_IRON_RESIZABLE_BEHAVIOR_IRON_RESIZABLE_BEHAVIOR_JS: &CStr =
-    c"IDR_POLYMER_3_0_IRON_RESIZABLE_BEHAVIOR_IRON_RESIZABLE_BEHAVIOR_JS";
-
-/// `"IDR_POLYMER_3_0_IRON_SCROLL_TARGET_BEHAVIOR_IRON_SCROLL_TARGET_BEHAVIOR_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_POLYMER_3_0_IRON_SCROLL_TARGET_BEHAVIOR_IRON_SCROLL_TARGET_BEHAVIOR_JS: &CStr =
-    c"IDR_POLYMER_3_0_IRON_SCROLL_TARGET_BEHAVIOR_IRON_SCROLL_TARGET_BEHAVIOR_JS";
-
-/// `"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_BROWSER_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_BROWSER_PROXY_JS: &CStr =
-    c"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_BROWSER_PROXY_JS";
-
-/// `"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLORS_CSS_UPDATER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLORS_CSS_UPDATER_JS: &CStr =
-    c"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLORS_CSS_UPDATER_JS";
-
-/// `"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLOR_CHANGE_LISTENER_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLOR_CHANGE_LISTENER_MOJOM_WEBUI_JS: &CStr =
-    c"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLOR_CHANGE_LISTENER_MOJOM_WEBUI_JS";
-
-/// `"IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_BROWSER_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_BROWSER_PROXY_JS: &CStr =
-    c"IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_BROWSER_PROXY_JS";
-
-/// `"IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_PAGE_IMAGE_SERVICE_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_PAGE_IMAGE_SERVICE_MOJOM_WEBUI_JS: &CStr =
-    c"IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_PAGE_IMAGE_SERVICE_MOJOM_WEBUI_JS";
 
 /// `"IDR_CR_COMPONENTS_APP_MANAGEMENT_METRICS_BROWSER_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_APP_MANAGEMENT_METRICS_BROWSER_PROXY_JS: &CStr =
@@ -3955,21 +3926,16 @@ pub const IDR_CR_COMPONENTS_CR_LOTTIE_LOTTIE_JSON_PROCESSOR_JS: &CStr =
 pub const IDR_CR_COMPONENTS_CR_LOTTIE_CR_LOTTIE_CSS_JS: &CStr =
     c"IDR_CR_COMPONENTS_CR_LOTTIE_CR_LOTTIE_CSS_JS";
 
-/// `"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_HTML_JS";
+/// `"IDR_D3_D3_MIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_D3_D3_MIN_JS: &CStr = c"IDR_D3_D3_MIN_JS";
 
-/// `"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_JS: &CStr =
-    c"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_JS";
+/// `"IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_BROWSER_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_BROWSER_PROXY_JS: &CStr =
+    c"IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_BROWSER_PROXY_JS";
 
-/// `"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_UTIL_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_UTIL_JS: &CStr =
-    c"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_UTIL_JS";
-
-/// `"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_CSS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_CSS_JS";
+/// `"IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_PAGE_IMAGE_SERVICE_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_PAGE_IMAGE_SERVICE_MOJOM_WEBUI_JS: &CStr =
+    c"IDR_CR_COMPONENTS_PAGE_IMAGE_SERVICE_PAGE_IMAGE_SERVICE_MOJOM_WEBUI_JS";
 
 /// `"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_DARK_MODE_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_DARK_MODE_SVG: &CStr =
@@ -4003,33 +3969,9 @@ pub const IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_CUSTOMIZE_COLOR_SCHEME_M
 pub const IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_CUSTOMIZE_COLOR_SCHEME_MODE_JS: &CStr =
     c"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_CUSTOMIZE_COLOR_SCHEME_MODE_JS";
 
-/// `"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_HTML_JS";
-
-/// `"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_JS: &CStr =
-    c"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_JS";
-
-/// `"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_OPTION_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_OPTION_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_OPTION_HTML_JS";
-
-/// `"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_OPTION_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_OPTION_JS: &CStr =
-    c"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_OPTION_JS";
-
 /// `"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_CUSTOMIZE_COLOR_SCHEME_MODE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_CUSTOMIZE_COLOR_SCHEME_MODE_CSS_JS: &CStr =
     c"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_CUSTOMIZE_COLOR_SCHEME_MODE_CSS_JS";
-
-/// `"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_CSS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_CSS_JS";
-
-/// `"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_OPTION_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_OPTION_CSS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_SEGMENTED_BUTTON_OPTION_CSS_JS";
 
 /// `"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_CUSTOMIZE_COLOR_SCHEME_MODE_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_CUSTOMIZE_COLOR_SCHEME_MODE_MOJOM_WEBUI_JS: &CStr = c"IDR_CR_COMPONENTS_CUSTOMIZE_COLOR_SCHEME_MODE_CUSTOMIZE_COLOR_SCHEME_MODE_MOJOM_WEBUI_JS";
@@ -4146,65 +4088,6 @@ pub const IDR_CR_COMPONENTS_HISTORY_CLUSTERS_HISTORY_CLUSTER_TYPES_MOJOM_WEBUI_J
 pub const IDR_CR_COMPONENTS_HISTORY_CLUSTERS_HISTORY_CLUSTERS_MOJOM_WEBUI_JS: &CStr =
     c"IDR_CR_COMPONENTS_HISTORY_CLUSTERS_HISTORY_CLUSTERS_MOJOM_WEBUI_JS";
 
-/// `"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_FILTER_CHIPS_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_FILTER_CHIPS_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_FILTER_CHIPS_HTML_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_FILTER_CHIPS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_FILTER_CHIPS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_FILTER_CHIPS_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_HTML_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_RESULT_IMAGE_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_RESULT_IMAGE_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_RESULT_IMAGE_HTML_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_RESULT_IMAGE_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_RESULT_IMAGE_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_RESULT_IMAGE_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_ICONS_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_ICONS_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_ICONS_HTML_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_FILTER_CHIPS_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_FILTER_CHIPS_CSS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_FILTER_CHIPS_CSS_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_CSS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_CSS_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_RESULT_IMAGE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_RESULT_IMAGE_CSS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_RESULT_IMAGE_CSS_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_MOJOM_WEBUI_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_MOJOM_WEBUI_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_CONSTANTS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_CONSTANTS_JS: &CStr = c"IDR_CR_COMPONENTS_HISTORY_CONSTANTS_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_FOREIGN_SESSIONS_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_FOREIGN_SESSIONS_MOJOM_WEBUI_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_FOREIGN_SESSIONS_MOJOM_WEBUI_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_HISTORY_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_HISTORY_MOJOM_WEBUI_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_HISTORY_MOJOM_WEBUI_JS";
-
-/// `"IDR_CR_COMPONENTS_HISTORY_HISTORY_CROSS_DEVICE_SIGNIN_PROMO_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HISTORY_HISTORY_CROSS_DEVICE_SIGNIN_PROMO_MOJOM_WEBUI_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HISTORY_HISTORY_CROSS_DEVICE_SIGNIN_PROMO_MOJOM_WEBUI_JS";
-
 /// `"IDR_CR_COMPONENTS_MANAGED_DIALOG_MANAGED_DIALOG_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_MANAGED_DIALOG_MANAGED_DIALOG_HTML_JS: &CStr =
     c"IDR_CR_COMPONENTS_MANAGED_DIALOG_MANAGED_DIALOG_HTML_JS";
@@ -4216,18 +4099,6 @@ pub const IDR_CR_COMPONENTS_MANAGED_DIALOG_MANAGED_DIALOG_JS: &CStr =
 /// `"IDR_CR_COMPONENTS_MANAGED_DIALOG_MANAGED_DIALOG_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_MANAGED_DIALOG_MANAGED_DIALOG_CSS_JS: &CStr =
     c"IDR_CR_COMPONENTS_MANAGED_DIALOG_MANAGED_DIALOG_CSS_JS";
-
-/// `"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_HTML_JS";
-
-/// `"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_JS: &CStr =
-    c"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_JS";
-
-/// `"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_CSS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_CSS_JS";
 
 /// `"IDR_CR_COMPONENTS_MOST_VISITED_COLLAPSE_CONTENT_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_MOST_VISITED_COLLAPSE_CONTENT_SVG: &CStr =
@@ -4268,6 +4139,105 @@ pub const IDR_CR_COMPONENTS_MOST_VISITED_TILE_SOURCE_MOJOM_WEBUI_JS: &CStr =
 /// `"IDR_CR_COMPONENTS_MOST_VISITED_MOST_VISITED_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_MOST_VISITED_MOST_VISITED_MOJOM_WEBUI_JS: &CStr =
     c"IDR_CR_COMPONENTS_MOST_VISITED_MOST_VISITED_MOJOM_WEBUI_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_HTML_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_HTML_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_COLOR_UTILS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_COLOR_UTILS_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_COLOR_UTILS_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_HTML_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_HTML_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_HTML_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_HTML_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_HTML_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_HTML_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_CSS_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_CSS_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_CSS_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_CSS_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_CSS_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_CSS_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_CSS_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_CSS_JS";
+
+/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_MOJOM_WEBUI_JS: &CStr =
+    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_MOJOM_WEBUI_JS";
+
+/// `"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_HTML_JS: &CStr =
+    c"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_HTML_JS";
+
+/// `"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_JS: &CStr =
+    c"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_JS";
+
+/// `"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_UTIL_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_UTIL_JS: &CStr =
+    c"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_UTIL_JS";
+
+/// `"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_CSS_JS: &CStr =
+    c"IDR_CR_COMPONENTS_CR_SHORTCUT_INPUT_CR_SHORTCUT_INPUT_CSS_JS";
+
+/// `"IDR_CR_COMPONENTS_HISTORY_CONSTANTS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_HISTORY_CONSTANTS_JS: &CStr = c"IDR_CR_COMPONENTS_HISTORY_CONSTANTS_JS";
+
+/// `"IDR_CR_COMPONENTS_HISTORY_FOREIGN_SESSIONS_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_HISTORY_FOREIGN_SESSIONS_MOJOM_WEBUI_JS: &CStr =
+    c"IDR_CR_COMPONENTS_HISTORY_FOREIGN_SESSIONS_MOJOM_WEBUI_JS";
+
+/// `"IDR_CR_COMPONENTS_HISTORY_HISTORY_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_HISTORY_HISTORY_MOJOM_WEBUI_JS: &CStr =
+    c"IDR_CR_COMPONENTS_HISTORY_HISTORY_MOJOM_WEBUI_JS";
+
+/// `"IDR_CR_COMPONENTS_HISTORY_HISTORY_CROSS_DEVICE_SIGNIN_PROMO_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_HISTORY_HISTORY_CROSS_DEVICE_SIGNIN_PROMO_MOJOM_WEBUI_JS: &CStr =
+    c"IDR_CR_COMPONENTS_HISTORY_HISTORY_CROSS_DEVICE_SIGNIN_PROMO_MOJOM_WEBUI_JS";
+
+/// `"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_HTML_JS: &CStr =
+    c"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_HTML_JS";
+
+/// `"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_JS: &CStr =
+    c"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_JS";
+
+/// `"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_CSS_JS: &CStr =
+    c"IDR_CR_COMPONENTS_MANAGED_FOOTNOTE_MANAGED_FOOTNOTE_CSS_JS";
 
 /// `"IDR_CR_COMPONENTS_SEARCHBOX_KEYWORD_MODE_MANAGER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_SEARCHBOX_KEYWORD_MODE_MANAGER_JS: &CStr =
@@ -4380,61 +4350,17 @@ pub const IDR_CR_COMPONENTS_SEARCHBOX_SEARCHBOX_MATCH_CSS_JS: &CStr =
 pub const IDR_CR_COMPONENTS_SEARCHBOX_SEARCHBOX_THUMBNAIL_CSS_JS: &CStr =
     c"IDR_CR_COMPONENTS_SEARCHBOX_SEARCHBOX_THUMBNAIL_CSS_JS";
 
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_HTML_JS";
+/// `"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_BROWSER_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_BROWSER_PROXY_JS: &CStr =
+    c"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_BROWSER_PROXY_JS";
 
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_JS";
+/// `"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLORS_CSS_UPDATER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLORS_CSS_UPDATER_JS: &CStr =
+    c"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLORS_CSS_UPDATER_JS";
 
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_COLOR_UTILS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_COLOR_UTILS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_COLOR_UTILS_JS";
-
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_HTML_JS";
-
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_JS";
-
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_HTML_JS";
-
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_JS";
-
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_HTML_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_HTML_JS";
-
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_JS";
-
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_CSS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_CHECK_MARK_WRAPPER_CSS_JS";
-
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_CSS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_CSS_JS";
-
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_CSS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_CSS_JS";
-
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_CSS_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_HUE_SLIDER_DIALOG_CSS_JS";
-
-/// `"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_MOJOM_WEBUI_JS: &CStr =
-    c"IDR_CR_COMPONENTS_THEME_COLOR_PICKER_THEME_COLOR_PICKER_MOJOM_WEBUI_JS";
+/// `"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLOR_CHANGE_LISTENER_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLOR_CHANGE_LISTENER_MOJOM_WEBUI_JS: &CStr =
+    c"IDR_CR_COMPONENTS_COLOR_CHANGE_LISTENER_COLOR_CHANGE_LISTENER_MOJOM_WEBUI_JS";
 
 /// `"IDR_CR_COMPONENTS_COMPOSEBOX_COMMON_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMMON_JS: &CStr = c"IDR_CR_COMPONENTS_COMPOSEBOX_COMMON_JS";
@@ -4446,6 +4372,14 @@ pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_HTML_JS: &CStr =
 /// `"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_JS: &CStr =
     c"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_JS";
+
+/// `"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_AIM_BUTTON_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_AIM_BUTTON_HTML_JS: &CStr =
+    c"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_AIM_BUTTON_HTML_JS";
+
+/// `"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_AIM_BUTTON_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_AIM_BUTTON_JS: &CStr =
+    c"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_AIM_BUTTON_JS";
 
 /// `"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_FAVICON_GROUP_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_FAVICON_GROUP_HTML_JS: &CStr =
@@ -4611,9 +4545,17 @@ pub const IDR_CR_COMPONENTS_COMPOSEBOX_THREADS_RAIL_JS: &CStr =
 pub const IDR_CR_COMPONENTS_COMPOSEBOX_WINDOW_PROXY_JS: &CStr =
     c"IDR_CR_COMPONENTS_COMPOSEBOX_WINDOW_PROXY_JS";
 
+/// `"IDR_CR_COMPONENTS_COMPOSEBOX_AIM_BUTTON_SHARED_VARS_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_COMPOSEBOX_AIM_BUTTON_SHARED_VARS_CSS_JS: &CStr =
+    c"IDR_CR_COMPONENTS_COMPOSEBOX_AIM_BUTTON_SHARED_VARS_CSS_JS";
+
 /// `"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_CSS_JS: &CStr =
     c"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_CSS_JS";
+
+/// `"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_AIM_BUTTON_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_AIM_BUTTON_CSS_JS: &CStr =
+    c"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_AIM_BUTTON_CSS_JS";
 
 /// `"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_FAVICON_GROUP_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_FAVICON_GROUP_CSS_JS: &CStr =
@@ -4626,6 +4568,10 @@ pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_SUBMIT_CSS_JS: &CStr =
 /// `"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_DROPDOWN_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_DROPDOWN_CSS_JS: &CStr =
     c"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_DROPDOWN_CSS_JS";
+
+/// `"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_ENERGY_STYLE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_ENERGY_STYLE_CSS_JS: &CStr =
+    c"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_ENERGY_STYLE_CSS_JS";
 
 /// `"IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_INPUT_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_INPUT_CSS_JS: &CStr =
@@ -4699,10 +4645,6 @@ pub const IDR_CR_COMPONENTS_COMPOSEBOX_COMPOSEBOX_MOJOM_WEBUI_JS: &CStr =
 pub const IDR_CR_COMPONENTS_HELP_BUBBLE_HELP_BUBBLE_ICONS_HTML_JS: &CStr =
     c"IDR_CR_COMPONENTS_HELP_BUBBLE_HELP_BUBBLE_ICONS_HTML_JS";
 
-/// `"IDR_CR_COMPONENTS_HELP_BUBBLE_CUSTOM_HELP_BUBBLE_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HELP_BUBBLE_CUSTOM_HELP_BUBBLE_PROXY_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HELP_BUBBLE_CUSTOM_HELP_BUBBLE_PROXY_JS";
-
 /// `"IDR_CR_COMPONENTS_HELP_BUBBLE_HELP_BUBBLE_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_HELP_BUBBLE_HELP_BUBBLE_HTML_JS: &CStr =
     c"IDR_CR_COMPONENTS_HELP_BUBBLE_HELP_BUBBLE_HTML_JS";
@@ -4734,10 +4676,6 @@ pub const IDR_CR_COMPONENTS_HELP_BUBBLE_NEW_BADGE_HTML_JS: &CStr =
 /// `"IDR_CR_COMPONENTS_HELP_BUBBLE_NEW_BADGE_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_HELP_BUBBLE_NEW_BADGE_JS: &CStr =
     c"IDR_CR_COMPONENTS_HELP_BUBBLE_NEW_BADGE_JS";
-
-/// `"IDR_CR_COMPONENTS_HELP_BUBBLE_HELP_BUBBLE_MIXIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_CR_COMPONENTS_HELP_BUBBLE_HELP_BUBBLE_MIXIN_JS: &CStr =
-    c"IDR_CR_COMPONENTS_HELP_BUBBLE_HELP_BUBBLE_MIXIN_JS";
 
 /// `"IDR_CR_COMPONENTS_HELP_BUBBLE_PDF_HELP_BUBBLE_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_HELP_BUBBLE_PDF_HELP_BUBBLE_PROXY_JS: &CStr =
@@ -4802,6 +4740,10 @@ pub const IDR_CR_COMPONENTS_SEARCH_AUDIO_WAVE_HTML_JS: &CStr =
 /// `"IDR_CR_COMPONENTS_SEARCH_AUDIO_WAVE_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_SEARCH_AUDIO_WAVE_JS: &CStr = c"IDR_CR_COMPONENTS_SEARCH_AUDIO_WAVE_JS";
 
+/// `"IDR_CR_COMPONENTS_SEARCH_AUTOCOMPLETE_MATCH_UTILS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_SEARCH_AUTOCOMPLETE_MATCH_UTILS_JS: &CStr =
+    c"IDR_CR_COMPONENTS_SEARCH_AUTOCOMPLETE_MATCH_UTILS_JS";
+
 /// `"IDR_CR_COMPONENTS_SEARCH_CONSTANTS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_SEARCH_CONSTANTS_JS: &CStr = c"IDR_CR_COMPONENTS_SEARCH_CONSTANTS_JS";
 
@@ -4812,6 +4754,14 @@ pub const IDR_CR_COMPONENTS_SEARCH_DRAG_DROP_HANDLER_JS: &CStr =
 /// `"IDR_CR_COMPONENTS_SEARCH_DRAG_DROP_HOST_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_SEARCH_DRAG_DROP_HOST_JS: &CStr =
     c"IDR_CR_COMPONENTS_SEARCH_DRAG_DROP_HOST_JS";
+
+/// `"IDR_CR_COMPONENTS_SEARCH_FORMATTED_STRING_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_SEARCH_FORMATTED_STRING_JS: &CStr =
+    c"IDR_CR_COMPONENTS_SEARCH_FORMATTED_STRING_JS";
+
+/// `"IDR_CR_COMPONENTS_SEARCH_MOJO_PLURAL_STRING_PROXY_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_SEARCH_MOJO_PLURAL_STRING_PROXY_JS: &CStr =
+    c"IDR_CR_COMPONENTS_SEARCH_MOJO_PLURAL_STRING_PROXY_JS";
 
 /// `"IDR_CR_COMPONENTS_SEARCH_RECORDING_WAVE_HTML_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_SEARCH_RECORDING_WAVE_HTML_JS: &CStr =
@@ -4832,6 +4782,10 @@ pub const IDR_CR_COMPONENTS_SEARCH_AUDIO_WAVE_CSS_JS: &CStr =
 /// `"IDR_CR_COMPONENTS_SEARCH_RECORDING_WAVE_CSS_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_SEARCH_RECORDING_WAVE_CSS_JS: &CStr =
     c"IDR_CR_COMPONENTS_SEARCH_RECORDING_WAVE_CSS_JS";
+
+/// `"IDR_CR_COMPONENTS_SEARCH_PLURAL_STRING_PROVIDER_MOJOM_WEBUI_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_CR_COMPONENTS_SEARCH_PLURAL_STRING_PROVIDER_MOJOM_WEBUI_JS: &CStr =
+    c"IDR_CR_COMPONENTS_SEARCH_PLURAL_STRING_PROVIDER_MOJOM_WEBUI_JS";
 
 /// `"IDR_SEARCHBOX_ICONS_ACCOUNT_CIRCLE_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_SEARCHBOX_ICONS_ACCOUNT_CIRCLE_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_ACCOUNT_CIRCLE_SVG";
@@ -4903,61 +4857,84 @@ pub const IDR_SEARCHBOX_ICONS_DINO_CR23_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DINO_
 /// `"IDR_SEARCHBOX_ICONS_DINO_CR23_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_SEARCHBOX_ICONS_DINO_CR23_OLD_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DINO_CR23_OLD_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_DOCS_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_DOCS_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_DOCS_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DOCK_TO_LEFT_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DOCK_TO_LEFT_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DOCK_TO_LEFT_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_DOCS_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_DOCS_OLD_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_DOCS_OLD_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DOCK_TO_RIGHT_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DOCK_TO_RIGHT_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DOCK_TO_RIGHT_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DOGFOOD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DOGFOOD_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DOGFOOD_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_OLD_SVG: &CStr =
-    c"IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_OLD_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DOT_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DOT_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DOT_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_FORM_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_FORM_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_FORM_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_DOCS_CUSTOM_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_DOCS_CUSTOM_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_DOCS_CUSTOM_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_FORM_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_FORM_OLD_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_FORM_OLD_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_DOCS_CUSTOM_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_DOCS_CUSTOM_OLD_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_DOCS_CUSTOM_OLD_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_CUSTOM_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_CUSTOM_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_CUSTOM_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_OLD_SVG: &CStr =
-    c"IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_OLD_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_CUSTOM_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_CUSTOM_OLD_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_FOLDER_CUSTOM_OLD_SVG";
+
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_FORM_CUSTOM_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_FORM_CUSTOM_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_FORM_CUSTOM_SVG";
+
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_FORM_CUSTOM_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_FORM_CUSTOM_OLD_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_FORM_CUSTOM_OLD_SVG";
+
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_CUSTOM_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_CUSTOM_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_CUSTOM_SVG";
+
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_CUSTOM_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_CUSTOM_OLD_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_IMAGE_CUSTOM_OLD_SVG";
 
 /// `"IDR_SEARCHBOX_ICONS_DRIVE_LOGO_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_SEARCHBOX_ICONS_DRIVE_LOGO_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_LOGO_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_PDF_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_PDF_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_PDF_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_PDF_CUSTOM_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_PDF_CUSTOM_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_PDF_CUSTOM_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_PDF_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_PDF_OLD_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_PDF_OLD_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_PDF_CUSTOM_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_PDF_CUSTOM_OLD_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_PDF_CUSTOM_OLD_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_CUSTOM_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_CUSTOM_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_CUSTOM_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_OLD_SVG: &CStr =
-    c"IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_OLD_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_CUSTOM_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_CUSTOM_OLD_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_SHEETS_CUSTOM_OLD_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_CUSTOM_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_CUSTOM_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_CUSTOM_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_OLD_SVG: &CStr =
-    c"IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_OLD_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_CUSTOM_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_CUSTOM_OLD_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_SLIDES_CUSTOM_OLD_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_CUSTOM_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_CUSTOM_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_CUSTOM_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_OLD_SVG: &CStr =
-    c"IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_OLD_SVG";
+/// `"IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_CUSTOM_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_CUSTOM_OLD_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_DRIVE_VIDEO_CUSTOM_OLD_SVG";
 
 /// `"IDR_SEARCHBOX_ICONS_ENTERPRISE_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_SEARCHBOX_ICONS_ENTERPRISE_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_ENTERPRISE_SVG";
@@ -5007,11 +4984,12 @@ pub const IDR_SEARCHBOX_ICONS_MAC_SHARE_CR23_OLD_SVG: &CStr =
 /// `"IDR_SEARCHBOX_ICONS_MIC_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_SEARCHBOX_ICONS_MIC_OLD_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_MIC_OLD_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_NOTE_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_NOTE_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_NOTE_SVG";
+/// `"IDR_SEARCHBOX_ICONS_NOTE_CUSTOM_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_NOTE_CUSTOM_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_NOTE_CUSTOM_SVG";
 
-/// `"IDR_SEARCHBOX_ICONS_NOTE_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
-pub const IDR_SEARCHBOX_ICONS_NOTE_OLD_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_NOTE_OLD_SVG";
+/// `"IDR_SEARCHBOX_ICONS_NOTE_CUSTOM_OLD_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_NOTE_CUSTOM_OLD_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_NOTE_CUSTOM_OLD_SVG";
 
 /// `"IDR_SEARCHBOX_ICONS_NOTES_SPARK_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_SEARCHBOX_ICONS_NOTES_SPARK_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_NOTES_SPARK_SVG";
@@ -5028,6 +5006,10 @@ pub const IDR_SEARCHBOX_ICONS_PAGE_CR23_OLD_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_P
 
 /// `"IDR_SEARCHBOX_ICONS_PAGE_SPARK_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_SEARCHBOX_ICONS_PAGE_SPARK_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_PAGE_SPARK_SVG";
+
+/// `"IDR_SEARCHBOX_ICONS_PROMPT_SUGGESTION_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_PROMPT_SUGGESTION_SVG: &CStr =
+    c"IDR_SEARCHBOX_ICONS_PROMPT_SUGGESTION_SVG";
 
 /// `"IDR_SEARCHBOX_ICONS_REPLY_ROTATED180_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_SEARCHBOX_ICONS_REPLY_ROTATED180_SVG: &CStr =
@@ -5130,6 +5112,9 @@ pub const IDR_SEARCHBOX_ICONS_CAMERA_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_CAMERA_S
 
 /// `"IDR_SEARCHBOX_ICONS_MIC_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_SEARCHBOX_ICONS_MIC_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_MIC_SVG";
+
+/// `"IDR_SEARCHBOX_ICONS_GOOGLE_LOGO_SVG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
+pub const IDR_SEARCHBOX_ICONS_GOOGLE_LOGO_SVG: &CStr = c"IDR_SEARCHBOX_ICONS_GOOGLE_LOGO_SVG";
 
 /// `"IDR_CR_COMPONENTS_SIGNIN_SIGNIN_JS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_resource_name`].
 pub const IDR_CR_COMPONENTS_SIGNIN_SIGNIN_JS: &CStr = c"IDR_CR_COMPONENTS_SIGNIN_SIGNIN_JS";
@@ -5441,6 +5426,12 @@ pub const IDS_FORM_SUBMIT_LABEL: &CStr = c"IDS_FORM_SUBMIT_LABEL";
 
 /// `"IDS_FORM_INPUT_ALT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FORM_INPUT_ALT: &CStr = c"IDS_FORM_INPUT_ALT";
+
+/// `"IDS_FORM_PASSWORD_SHOWN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_FORM_PASSWORD_SHOWN: &CStr = c"IDS_FORM_PASSWORD_SHOWN";
+
+/// `"IDS_FORM_PASSWORD_HIDDEN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_FORM_PASSWORD_HIDDEN: &CStr = c"IDS_FORM_PASSWORD_HIDDEN";
 
 /// `"IDS_FORM_RESET_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FORM_RESET_LABEL: &CStr = c"IDS_FORM_RESET_LABEL";
@@ -5764,9 +5755,6 @@ pub const IDS_MEDIA_TRACKS_OFF: &CStr = c"IDS_MEDIA_TRACKS_OFF";
 /// `"IDS_PLUGIN_INITIALIZATION_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PLUGIN_INITIALIZATION_ERROR: &CStr = c"IDS_PLUGIN_INITIALIZATION_ERROR";
 
-/// `"IDS_MEDIA_PLAYBACK_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_PLAYBACK_ERROR: &CStr = c"IDS_MEDIA_PLAYBACK_ERROR";
-
 /// `"IDS_XSLT_DEPRECATION_BANNER_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_XSLT_DEPRECATION_BANNER_TEXT: &CStr = c"IDS_XSLT_DEPRECATION_BANNER_TEXT";
 
@@ -5777,6 +5765,10 @@ pub const IDS_XSLT_DEPRECATION_BANNER_REMOVAL_LINK: &CStr =
 /// `"IDS_XSLT_DEPRECATION_BANNER_CAP_ALERT_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_XSLT_DEPRECATION_BANNER_CAP_ALERT_TEXT: &CStr =
     c"IDS_XSLT_DEPRECATION_BANNER_CAP_ALERT_TEXT";
+
+/// `"IDS_XSLT_DEPRECATION_BANNER_CAP_ALERT_HUB_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_XSLT_DEPRECATION_BANNER_CAP_ALERT_HUB_TEXT: &CStr =
+    c"IDS_XSLT_DEPRECATION_BANNER_CAP_ALERT_HUB_TEXT";
 
 /// `"IDS_XSLT_DEPRECATION_BANNER_CAP_ALERT_REMOVAL_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_XSLT_DEPRECATION_BANNER_CAP_ALERT_REMOVAL_LINK: &CStr =
@@ -5834,24 +5826,13 @@ pub const IDS_SETTINGS_SIGNED_OUT_USER_LABEL: &CStr = c"IDS_SETTINGS_SIGNED_OUT_
 pub const IDS_SETTINGS_AUTOFILL_AI_WHEN_ON_USE_TO_FILL: &CStr =
     c"IDS_SETTINGS_AUTOFILL_AI_WHEN_ON_USE_TO_FILL";
 
-/// `"IDS_SETTINGS_DEFAULT_BROWSER_DEFAULT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_DEFAULT_BROWSER_DEFAULT: &CStr = c"IDS_SETTINGS_DEFAULT_BROWSER_DEFAULT";
-
 /// `"IDS_SETTINGS_DEFAULT_BROWSER_DEFAULT_THANK_YOU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_DEFAULT_BROWSER_DEFAULT_THANK_YOU: &CStr =
     c"IDS_SETTINGS_DEFAULT_BROWSER_DEFAULT_THANK_YOU";
 
-/// `"IDS_SETTINGS_DEFAULT_BROWSER_MAKE_DEFAULT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_DEFAULT_BROWSER_MAKE_DEFAULT: &CStr =
-    c"IDS_SETTINGS_DEFAULT_BROWSER_MAKE_DEFAULT";
-
 /// `"IDS_SETTINGS_DEFAULT_BROWSER_MAKE_DEFAULT_USER_VALUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_DEFAULT_BROWSER_MAKE_DEFAULT_USER_VALUE: &CStr =
     c"IDS_SETTINGS_DEFAULT_BROWSER_MAKE_DEFAULT_USER_VALUE";
-
-/// `"IDS_SETTINGS_DEFAULT_BROWSER_MAKE_DEFAULT_AND_PIN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_DEFAULT_BROWSER_MAKE_DEFAULT_AND_PIN: &CStr =
-    c"IDS_SETTINGS_DEFAULT_BROWSER_MAKE_DEFAULT_AND_PIN";
 
 /// `"IDS_SETTINGS_DEFAULT_BROWSER_MAKE_DEFAULT_AND_PIN_USER_VALUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_DEFAULT_BROWSER_MAKE_DEFAULT_AND_PIN_USER_VALUE: &CStr =
@@ -5887,9 +5868,6 @@ pub const IDS_SETTINGS_RESTART_TO_APPLY_CHANGES: &CStr = c"IDS_SETTINGS_RESTART_
 
 /// `"IDS_SETTINGS_SIGNIN_ALLOWED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SIGNIN_ALLOWED: &CStr = c"IDS_SETTINGS_SIGNIN_ALLOWED";
-
-/// `"IDS_SETTINGS_SIGNIN_ALLOWED_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SIGNIN_ALLOWED_DESC: &CStr = c"IDS_SETTINGS_SIGNIN_ALLOWED_DESC";
 
 /// `"IDS_SETTINGS_SIGNIN_ALLOWED_DESC_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SIGNIN_ALLOWED_DESC_2: &CStr = c"IDS_SETTINGS_SIGNIN_ALLOWED_DESC_2";
@@ -5994,20 +5972,12 @@ pub const IDS_SETTINGS_SYNC_DISCONNECT_DELETE_PROFILE_WARNING_WITH_COUNTS_PLURAL
 pub const IDS_SETTINGS_SYNC_DISCONNECT_DELETE_PROFILE_WARNING_WITHOUT_COUNTS: &CStr =
     c"IDS_SETTINGS_SYNC_DISCONNECT_DELETE_PROFILE_WARNING_WITHOUT_COUNTS";
 
-/// `"IDS_SETTINGS_CUSTOMIZE_YOUR_CHROME_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CUSTOMIZE_YOUR_CHROME_PROFILE: &CStr =
-    c"IDS_SETTINGS_CUSTOMIZE_YOUR_CHROME_PROFILE";
-
 /// `"IDS_SETTING_NAME_YOUR_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTING_NAME_YOUR_PROFILE: &CStr = c"IDS_SETTING_NAME_YOUR_PROFILE";
 
 /// `"IDS_SETTINGS_PEOPLE_SIGN_IN_PROMPT_SECONDARY_WITH_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_PEOPLE_SIGN_IN_PROMPT_SECONDARY_WITH_ACCOUNT: &CStr =
     c"IDS_SETTINGS_PEOPLE_SIGN_IN_PROMPT_SECONDARY_WITH_ACCOUNT";
-
-/// `"IDS_SETTINGS_PEOPLE_EXPLICIT_SIGN_IN_PROMPT_SECONDARY_WITH_NO_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_EXPLICIT_SIGN_IN_PROMPT_SECONDARY_WITH_NO_ACCOUNT: &CStr =
-    c"IDS_SETTINGS_PEOPLE_EXPLICIT_SIGN_IN_PROMPT_SECONDARY_WITH_NO_ACCOUNT";
 
 /// `"IDS_SETTINGS_PEOPLE_EXPLICIT_SIGN_IN_PROMPT_SECONDARY_WITH_NO_ACCOUNT_WITH_BOOKMARKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_PEOPLE_EXPLICIT_SIGN_IN_PROMPT_SECONDARY_WITH_NO_ACCOUNT_WITH_BOOKMARKS:
@@ -6032,9 +6002,6 @@ pub const IDS_SETTINGS_PEOPLE_SIGNIN_SECTION_SIGNED_OUT_TITLE: &CStr =
 /// `"IDS_SETTINGS_SYNC_DATA_ENCRYPTED_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SYNC_DATA_ENCRYPTED_TEXT: &CStr = c"IDS_SETTINGS_SYNC_DATA_ENCRYPTED_TEXT";
 
-/// `"IDS_SETTINGS_SYNC_DISCONNECT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SYNC_DISCONNECT_TITLE: &CStr = c"IDS_SETTINGS_SYNC_DISCONNECT_TITLE";
-
 /// `"IDS_SETTINGS_SUGGEST_PREF_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SUGGEST_PREF_DESC: &CStr = c"IDS_SETTINGS_SUGGEST_PREF_DESC";
 
@@ -6053,10 +6020,6 @@ pub const IDS_SETTINGS_PERSONALIZE_GOOGLE_SERVICES_DESC_WITH_LINKED_SERVICES: &C
 /// `"IDS_SETTINGS_PERSONALIZE_GOOGLE_SERVICES_LINKED_SERVICES_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_PERSONALIZE_GOOGLE_SERVICES_LINKED_SERVICES_DESC: &CStr =
     c"IDS_SETTINGS_PERSONALIZE_GOOGLE_SERVICES_LINKED_SERVICES_DESC";
-
-/// `"IDS_SETTINGS_ERROR_PASSPHRASE_USER_ERROR_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ERROR_PASSPHRASE_USER_ERROR_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_ERROR_PASSPHRASE_USER_ERROR_DESCRIPTION";
 
 /// `"IDS_SETTINGS_ERROR_TRUSTED_VAULT_USER_ERROR_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ERROR_TRUSTED_VAULT_USER_ERROR_DESCRIPTION: &CStr =
@@ -6191,22 +6154,6 @@ pub const IDS_SETTINGS_SAFETY_HUB_UNUSED_SITE_PERMISSIONS_REMOVED_FOUR_OR_MORE_P
 pub const IDS_SETTINGS_SAFETY_HUB_ABUSIVE_NOTIFICATION_PERMISSIONS_SETTING_SUBLABEL: &CStr =
     c"IDS_SETTINGS_SAFETY_HUB_ABUSIVE_NOTIFICATION_PERMISSIONS_SETTING_SUBLABEL";
 
-/// `"IDS_SETTINGS_SECURITY_PASSWORDS_LEAK_DETECTION_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_PASSWORDS_LEAK_DETECTION_DESC: &CStr =
-    c"IDS_SETTINGS_SECURITY_PASSWORDS_LEAK_DETECTION_DESC";
-
-/// `"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_HOW_IT_WORKS_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_HOW_IT_WORKS_CONTENT: &CStr =
-    c"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_HOW_IT_WORKS_CONTENT";
-
-/// `"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_UNRECOGNIZED_SITES_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_UNRECOGNIZED_SITES_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_UNRECOGNIZED_SITES_DESCRIPTION";
-
-/// `"IDS_SETTINGS_SECURITY_BUNDLE_ENHANCED_BULLET_ONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_BUNDLE_ENHANCED_BULLET_ONE: &CStr =
-    c"IDS_SETTINGS_SECURITY_BUNDLE_ENHANCED_BULLET_ONE";
-
 /// `"IDS_SETTINGS_SECURE_CONNECTIONS_SECTION_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SECURE_CONNECTIONS_SECTION_DESCRIPTION: &CStr =
     c"IDS_SETTINGS_SECURE_CONNECTIONS_SECTION_DESCRIPTION";
@@ -6232,10 +6179,6 @@ pub const IDS_SETTINGS_SKILLS_SETTING_LABEL: &CStr = c"IDS_SETTINGS_SKILLS_SETTI
 /// `"IDS_SETTINGS_SKILLS_TOGGLE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SKILLS_TOGGLE_LABEL: &CStr = c"IDS_SETTINGS_SKILLS_TOGGLE_LABEL";
 
-/// `"IDS_SETTINGS_SYNC_SKILLS_SEPARATE_INFORMATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SYNC_SKILLS_SEPARATE_INFORMATION: &CStr =
-    c"IDS_SETTINGS_SYNC_SKILLS_SEPARATE_INFORMATION";
-
 /// `"IDS_SETTINGS_SKILLS_WHEN_ON_BULLET_TWO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SKILLS_WHEN_ON_BULLET_TWO: &CStr = c"IDS_SETTINGS_SKILLS_WHEN_ON_BULLET_TWO";
 
@@ -6249,6 +6192,34 @@ pub const IDS_SETTINGS_DICTATION_SETTING_SUBLABEL: &CStr =
 /// `"IDS_SETTINGS_DICTATION_SHORTCUT_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_DICTATION_SHORTCUT_SUBLABEL: &CStr =
     c"IDS_SETTINGS_DICTATION_SHORTCUT_SUBLABEL";
+
+/// `"IDS_SETTINGS_SYSTEM_FEATURE_ON_DEVICE_AI_ENABLED_SUB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SYSTEM_FEATURE_ON_DEVICE_AI_ENABLED_SUB_LABEL: &CStr =
+    c"IDS_SETTINGS_SYSTEM_FEATURE_ON_DEVICE_AI_ENABLED_SUB_LABEL";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_CAPABILITIES_SUB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_CAPABILITIES_SUB_LABEL: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_CAPABILITIES_SUB_LABEL";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_WHEN_ON_AUTO_UPDATES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_WHEN_ON_AUTO_UPDATES: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_WHEN_ON_AUTO_UPDATES";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_CONSIDER_WHEN_OFF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_CONSIDER_WHEN_OFF: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_CONSIDER_WHEN_OFF";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_CONSIDER_STORAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_CONSIDER_STORAGE: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_CONSIDER_STORAGE";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_TURN_OFF_DIALOG_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_TURN_OFF_DIALOG_BODY: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_TURN_OFF_DIALOG_BODY";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_MODELS_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_MODELS_DESCRIPTION: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_MODELS_DESCRIPTION";
 
 /// `"IDS_PRODUCT_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PRODUCT_NAME: &CStr = c"IDS_PRODUCT_NAME";
@@ -6277,6 +6248,14 @@ pub const IDS_TERMS_DIALOG_ACCESSIBILITY_LABEL: &CStr = c"IDS_TERMS_DIALOG_ACCES
 /// `"IDS_PRODUCT_LOGO_ENTERPRISE_ALT_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PRODUCT_LOGO_ENTERPRISE_ALT_TEXT: &CStr = c"IDS_PRODUCT_LOGO_ENTERPRISE_ALT_TEXT";
 
+/// `"IDS_SETTINGS_ACCOUNT_ROW_DESCRIPTION_WITH_MEMBERSHIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ACCOUNT_ROW_DESCRIPTION_WITH_MEMBERSHIP: &CStr =
+    c"IDS_SETTINGS_ACCOUNT_ROW_DESCRIPTION_WITH_MEMBERSHIP";
+
+/// `"IDS_SETTINGS_ACCOUNT_ROW_DESCRIPTION_SINGLE_LINE_WITH_MEMBERSHIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ACCOUNT_ROW_DESCRIPTION_SINGLE_LINE_WITH_MEMBERSHIP: &CStr =
+    c"IDS_SETTINGS_ACCOUNT_ROW_DESCRIPTION_SINGLE_LINE_WITH_MEMBERSHIP";
+
 /// `"IDS_ACCESSIBILITY_TOOLBAR_BTN_IDENTITY_DISC_WITH_NAME_AND_EMAIL_AI_TIER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCESSIBILITY_TOOLBAR_BTN_IDENTITY_DISC_WITH_NAME_AND_EMAIL_AI_TIER: &CStr =
     c"IDS_ACCESSIBILITY_TOOLBAR_BTN_IDENTITY_DISC_WITH_NAME_AND_EMAIL_AI_TIER";
@@ -6284,6 +6263,14 @@ pub const IDS_ACCESSIBILITY_TOOLBAR_BTN_IDENTITY_DISC_WITH_NAME_AND_EMAIL_AI_TIE
 /// `"IDS_ACCESSIBILITY_TOOLBAR_BTN_IDENTITY_DISC_WITH_NAME_AI_TIER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCESSIBILITY_TOOLBAR_BTN_IDENTITY_DISC_WITH_NAME_AI_TIER: &CStr =
     c"IDS_ACCESSIBILITY_TOOLBAR_BTN_IDENTITY_DISC_WITH_NAME_AI_TIER";
+
+/// `"IDS_ACCOUNT_SETTINGS_CARD_DESCRIPTION_WITH_MEMBERSHIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SETTINGS_CARD_DESCRIPTION_WITH_MEMBERSHIP: &CStr =
+    c"IDS_ACCOUNT_SETTINGS_CARD_DESCRIPTION_WITH_MEMBERSHIP";
+
+/// `"IDS_ACCOUNT_SETTINGS_CARD_DESCRIPTION_SINGLE_LINE_WITH_MEMBERSHIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SETTINGS_CARD_DESCRIPTION_SINGLE_LINE_WITH_MEMBERSHIP: &CStr =
+    c"IDS_ACCOUNT_SETTINGS_CARD_DESCRIPTION_SINGLE_LINE_WITH_MEMBERSHIP";
 
 /// `"IDS_TASK_MANAGER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TASK_MANAGER_TITLE: &CStr = c"IDS_TASK_MANAGER_TITLE";
@@ -6314,9 +6301,6 @@ pub const IDS_TASK_MANAGER_TASK_KILL_FAIL_ACCESSIBILITY_MESSAGE: &CStr =
 /// `"IDS_TASK_MANAGER_CATEGORY_TABS_AND_EXTENSIONS_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TASK_MANAGER_CATEGORY_TABS_AND_EXTENSIONS_NAME: &CStr =
     c"IDS_TASK_MANAGER_CATEGORY_TABS_AND_EXTENSIONS_NAME";
-
-/// `"IDS_TASK_MANAGER_CATEGORY_SYSTEM_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TASK_MANAGER_CATEGORY_SYSTEM_NAME: &CStr = c"IDS_TASK_MANAGER_CATEGORY_SYSTEM_NAME";
 
 /// `"IDS_TASK_MANAGER_CATEGORY_BROWSER_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TASK_MANAGER_CATEGORY_BROWSER_NAME: &CStr = c"IDS_TASK_MANAGER_CATEGORY_BROWSER_NAME";
@@ -6409,10 +6393,6 @@ pub const IDS_PREFERENCES_CORRUPT_ERROR: &CStr = c"IDS_PREFERENCES_CORRUPT_ERROR
 /// `"IDS_DESKTOP_SHORTCUT_COMMENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DESKTOP_SHORTCUT_COMMENT: &CStr = c"IDS_DESKTOP_SHORTCUT_COMMENT";
 
-/// `"IDS_PASSWORD_MANAGER_ONBOARDING_DETAILS_C"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORD_MANAGER_ONBOARDING_DETAILS_C: &CStr =
-    c"IDS_PASSWORD_MANAGER_ONBOARDING_DETAILS_C";
-
 /// `"IDS_PASSWORD_MANAGER_TITLE_BRAND"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORD_MANAGER_TITLE_BRAND: &CStr = c"IDS_PASSWORD_MANAGER_TITLE_BRAND";
 
@@ -6479,9 +6459,6 @@ pub const IDS_DEFAULT_BROWSER_SUCCESS_TOAST_BODY: &CStr = c"IDS_DEFAULT_BROWSER_
 pub const IDS_DEFAULT_BROWSER_BUBBLE_DIALOG_STEPS_PINNED_COMBINED: &CStr =
     c"IDS_DEFAULT_BROWSER_BUBBLE_DIALOG_STEPS_PINNED_COMBINED";
 
-/// `"IDS_PDF_GLIC_SUMMARIZE_IPH_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PDF_GLIC_SUMMARIZE_IPH_TEXT: &CStr = c"IDS_PDF_GLIC_SUMMARIZE_IPH_TEXT";
-
 /// `"IDS_PDF_GLIC_SUMMARIZE_IPH_TEXT_NEW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PDF_GLIC_SUMMARIZE_IPH_TEXT_NEW: &CStr = c"IDS_PDF_GLIC_SUMMARIZE_IPH_TEXT_NEW";
 
@@ -6513,9 +6490,6 @@ pub const IDS_PROMPT_MALICIOUS_DOWNLOAD_URL: &CStr = c"IDS_PROMPT_MALICIOUS_DOWN
 
 /// `"IDS_PROMPT_MALICIOUS_DOWNLOAD_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROMPT_MALICIOUS_DOWNLOAD_CONTENT: &CStr = c"IDS_PROMPT_MALICIOUS_DOWNLOAD_CONTENT";
-
-/// `"IDS_BLOCK_REASON_PROMPT_FOR_SCANNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BLOCK_REASON_PROMPT_FOR_SCANNING: &CStr = c"IDS_BLOCK_REASON_PROMPT_FOR_SCANNING";
 
 /// `"IDS_BLOCK_DOWNLOAD_REASON_DANGEROUS_FILETYPE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_BLOCK_DOWNLOAD_REASON_DANGEROUS_FILETYPE: &CStr =
@@ -6563,10 +6537,6 @@ pub const IDS_MISSING_GOOGLE_API_KEYS: &CStr = c"IDS_MISSING_GOOGLE_API_KEYS";
 
 /// `"IDS_EXTENSION_INSTALLED_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_INSTALLED_HEADING: &CStr = c"IDS_EXTENSION_INSTALLED_HEADING";
-
-/// `"IDS_EXTENSION_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSION_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX: &CStr =
-    c"IDS_EXTENSION_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX";
 
 /// `"IDS_EXTENSION_ALERT_ITEM_BLOCKLISTED_MALWARE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_ALERT_ITEM_BLOCKLISTED_MALWARE: &CStr =
@@ -6634,6 +6604,9 @@ pub const IDS_EXTENSIONS_ITEM_SHOW_ACCESS_REQUESTS_IN_TOOLBAR: &CStr =
 /// `"IDS_EXTENSIONS_INCOGNITO_WARNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_INCOGNITO_WARNING: &CStr = c"IDS_EXTENSIONS_INCOGNITO_WARNING";
 
+/// `"IDS_EXTENSIONS_ISOLATED_MODE_WARNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSIONS_ISOLATED_MODE_WARNING: &CStr = c"IDS_EXTENSIONS_ISOLATED_MODE_WARNING";
+
 /// `"IDS_EXTENSIONS_UNINSTALL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_UNINSTALL: &CStr = c"IDS_EXTENSIONS_UNINSTALL";
 
@@ -6643,14 +6616,6 @@ pub const IDS_EXTENSIONS_SHORTCUT_SCOPE_IN_CHROME: &CStr =
 
 /// `"IDS_PENDING_CHANGE_WARNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PENDING_CHANGE_WARNING: &CStr = c"IDS_PENDING_CHANGE_WARNING";
-
-/// `"IDS_EXTENSIONS_MULTIPLE_UNSUPPORTED_DISABLED_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_MULTIPLE_UNSUPPORTED_DISABLED_BODY: &CStr =
-    c"IDS_EXTENSIONS_MULTIPLE_UNSUPPORTED_DISABLED_BODY";
-
-/// `"IDS_EXTENSIONS_SINGLE_UNSUPPORTED_DISABLED_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_SINGLE_UNSUPPORTED_DISABLED_BODY: &CStr =
-    c"IDS_EXTENSIONS_SINGLE_UNSUPPORTED_DISABLED_BODY";
 
 /// `"IDS_ANCHORED_MESSAGE_MENU_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ANCHORED_MESSAGE_MENU_TOOLTIP: &CStr = c"IDS_ANCHORED_MESSAGE_MENU_TOOLTIP";
@@ -6688,18 +6653,11 @@ pub const IDS_VIEW_PASSWORDS: &CStr = c"IDS_VIEW_PASSWORDS";
 /// `"IDS_CHROME_SIGNIN_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CHROME_SIGNIN_TITLE: &CStr = c"IDS_CHROME_SIGNIN_TITLE";
 
-/// `"IDS_PROFILES_DICE_SYNC_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROFILES_DICE_SYNC_PROMO: &CStr = c"IDS_PROFILES_DICE_SYNC_PROMO";
-
 /// `"IDS_SYNC_WRONG_EMAIL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_WRONG_EMAIL: &CStr = c"IDS_SYNC_WRONG_EMAIL";
 
 /// `"IDS_SYNC_USED_PROFILE_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_USED_PROFILE_ERROR: &CStr = c"IDS_SYNC_USED_PROFILE_ERROR";
-
-/// `"IDS_SESSION_RESTORE_TURN_OFF_RESTORE_FROM_SESSION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SESSION_RESTORE_TURN_OFF_RESTORE_FROM_SESSION: &CStr =
-    c"IDS_SESSION_RESTORE_TURN_OFF_RESTORE_FROM_SESSION";
 
 /// `"IDS_SESSION_RESTORE_TURN_OFF_RESTORE_FROM_RESTART"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SESSION_RESTORE_TURN_OFF_RESTORE_FROM_RESTART: &CStr =
@@ -6723,17 +6681,6 @@ pub const IDS_AI_SIGNIN_PROMO_SUBTITLE: &CStr = c"IDS_AI_SIGNIN_PROMO_SUBTITLE";
 
 /// `"IDS_AI_SIGNIN_PROMO_AVATAR_PILL_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AI_SIGNIN_PROMO_AVATAR_PILL_TEXT: &CStr = c"IDS_AI_SIGNIN_PROMO_AVATAR_PILL_TEXT";
-
-/// `"IDS_ENTERPRISE_SIGNIN_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ENTERPRISE_SIGNIN_TITLE: &CStr = c"IDS_ENTERPRISE_SIGNIN_TITLE";
-
-/// `"IDS_ENTERPRISE_SIGNIN_EXPLANATION_WITHOUT_PROFILE_CREATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ENTERPRISE_SIGNIN_EXPLANATION_WITHOUT_PROFILE_CREATION: &CStr =
-    c"IDS_ENTERPRISE_SIGNIN_EXPLANATION_WITHOUT_PROFILE_CREATION";
-
-/// `"IDS_ENTERPRISE_SIGNIN_EXPLANATION_WITH_PROFILE_CREATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ENTERPRISE_SIGNIN_EXPLANATION_WITH_PROFILE_CREATION: &CStr =
-    c"IDS_ENTERPRISE_SIGNIN_EXPLANATION_WITH_PROFILE_CREATION";
 
 /// `"IDS_ENTERPRISE_VALUE_PROPOSITION_PROFILE_REQUIRED_BY_ORG_KNOWN_DOMAIN_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_VALUE_PROPOSITION_PROFILE_REQUIRED_BY_ORG_KNOWN_DOMAIN_TITLE: &CStr =
@@ -6795,12 +6742,6 @@ pub const IDS_NTP_CUSTOMIZE_CHROME_RESET_TO_CLASSIC_CHROME_LABEL: &CStr =
 /// `"IDS_NTP_CUSTOMIZATION_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOMIZATION_PROMO: &CStr = c"IDS_NTP_CUSTOMIZATION_PROMO";
 
-/// `"IDS_NTP_MOBILE_PROMO_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MOBILE_PROMO_TITLE: &CStr = c"IDS_NTP_MOBILE_PROMO_TITLE";
-
-/// `"IDS_NTP_MOBILE_PROMO_PASSWORDS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MOBILE_PROMO_PASSWORDS_TITLE: &CStr = c"IDS_NTP_MOBILE_PROMO_PASSWORDS_TITLE";
-
 /// `"IDS_IPH_CUSTOMIZE_CHROME_AUTO_OPEN_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IPH_CUSTOMIZE_CHROME_AUTO_OPEN_BODY: &CStr =
     c"IDS_IPH_CUSTOMIZE_CHROME_AUTO_OPEN_BODY";
@@ -6847,10 +6788,6 @@ pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_SWITCH_BUBBLE_DESC_V2: &CStr =
 pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_SWITCH_BUBBLE_DESC_V2_SUPERVISED: &CStr =
     c"IDS_SIGNIN_DICE_WEB_INTERCEPT_SWITCH_BUBBLE_DESC_V2_SUPERVISED";
 
-/// `"IDS_SIGNIN_DICE_WEB_INTERCEPT_CONSUMER_BUBBLE_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_CONSUMER_BUBBLE_DESC: &CStr =
-    c"IDS_SIGNIN_DICE_WEB_INTERCEPT_CONSUMER_BUBBLE_DESC";
-
 /// `"IDS_SIGNIN_DICE_WEB_INTERCEPT_CREATE_BUBBLE_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_CREATE_BUBBLE_DESC: &CStr =
     c"IDS_SIGNIN_DICE_WEB_INTERCEPT_CREATE_BUBBLE_DESC";
@@ -6895,6 +6832,17 @@ pub const IDS_ACCOUNT_PREVIEW_PROFILE_SEPARATION_SUBTITLE_READING_LIST: &CStr =
 pub const IDS_ACCOUNT_PREVIEW_PROFILE_SEPARATION_SUBTITLE_EXTENSIONS: &CStr =
     c"IDS_ACCOUNT_PREVIEW_PROFILE_SEPARATION_SUBTITLE_EXTENSIONS";
 
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_TITLE: &CStr = c"IDS_ACCOUNT_SWITCHING_BUBBLE_TITLE";
+
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_INTRO_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_INTRO_DESC: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_BUBBLE_INTRO_DESC";
+
+/// `"IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_BODY: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_BODY";
+
 /// `"IDS_ACCOUNT_PREVIEW_SETTINGS_PROMO_SUBTITLE_PASSWORDS_WITH_DEVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCOUNT_PREVIEW_SETTINGS_PROMO_SUBTITLE_PASSWORDS_WITH_DEVICE: &CStr =
     c"IDS_ACCOUNT_PREVIEW_SETTINGS_PROMO_SUBTITLE_PASSWORDS_WITH_DEVICE";
@@ -6935,10 +6883,6 @@ pub const IDS_ACCOUNT_PREVIEW_SETTINGS_PROMO_SUBTITLE_READING_LIST: &CStr =
 pub const IDS_ACCOUNT_PREVIEW_SETTINGS_PROMO_SUBTITLE_EXTENSIONS: &CStr =
     c"IDS_ACCOUNT_PREVIEW_SETTINGS_PROMO_SUBTITLE_EXTENSIONS";
 
-/// `"IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_SUBTITLE: &CStr =
-    c"IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_SUBTITLE";
-
 /// `"IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_SUBTITLE_WITH_BOOKMARKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_SUBTITLE_WITH_BOOKMARKS: &CStr =
     c"IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_SUBTITLE_WITH_BOOKMARKS";
@@ -6957,10 +6901,6 @@ pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_IPH_TEXT_SIGNIN_REM
 /// `"IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_NO_UNSYNCED_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_NO_UNSYNCED_TITLE: &CStr =
     c"IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_NO_UNSYNCED_TITLE";
-
-/// `"IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_NO_UNSYNCED_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_NO_UNSYNCED_BODY: &CStr =
-    c"IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_NO_UNSYNCED_BODY";
 
 /// `"IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_NO_UNSYNCED_DATA_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_NO_UNSYNCED_DATA_BODY: &CStr =
@@ -6981,10 +6921,6 @@ pub const IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_UNSYNCED_BODY: &CStr =
 /// `"IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_UNSYNCED_BODY_WITH_COUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_UNSYNCED_BODY_WITH_COUNT: &CStr =
     c"IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_UNSYNCED_BODY_WITH_COUNT";
-
-/// `"IDS_CLOSE_WARNING_FOR_CLEAR_COOKIES_ON_EXIT_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CLOSE_WARNING_FOR_CLEAR_COOKIES_ON_EXIT_TEXT: &CStr =
-    c"IDS_CLOSE_WARNING_FOR_CLEAR_COOKIES_ON_EXIT_TEXT";
 
 /// `"IDS_AVATAR_BUTTON_INTERCEPT_BUBBLE_CHROME_SIGNIN_ACCESSIBILITY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AVATAR_BUTTON_INTERCEPT_BUBBLE_CHROME_SIGNIN_ACCESSIBILITY_LABEL: &CStr =
@@ -7049,6 +6985,14 @@ pub const IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_TITLE: &CStr =
 pub const IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_QR_CODE_ALT_TEXT: &CStr =
     c"IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_QR_CODE_ALT_TEXT";
 
+/// `"IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_SUBTITLE_BOOKMARKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_SUBTITLE_BOOKMARKS: &CStr =
+    c"IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_SUBTITLE_BOOKMARKS";
+
+/// `"IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_SUBTITLE_PASSWORDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_SUBTITLE_PASSWORDS: &CStr =
+    c"IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_SUBTITLE_PASSWORDS";
+
 /// `"IDS_APP_ALSO_DELETE_APPS_DATA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APP_ALSO_DELETE_APPS_DATA: &CStr = c"IDS_APP_ALSO_DELETE_APPS_DATA";
 
@@ -7078,41 +7022,6 @@ pub const IDS_WEBUSB_SYSTEM_TRAY_ICON_TITLE: &CStr = c"IDS_WEBUSB_SYSTEM_TRAY_IC
 
 /// `"IDS_PROFILE_IN_USE_POSIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_IN_USE_POSIX: &CStr = c"IDS_PROFILE_IN_USE_POSIX";
-
-/// `"IDS_LOGIN_POD_USER_REMOVE_WARNING_SYNC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LOGIN_POD_USER_REMOVE_WARNING_SYNC: &CStr = c"IDS_LOGIN_POD_USER_REMOVE_WARNING_SYNC";
-
-/// `"IDS_USER_MANAGER_TUTORIAL_SLIDE_INTRO_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_USER_MANAGER_TUTORIAL_SLIDE_INTRO_TITLE: &CStr =
-    c"IDS_USER_MANAGER_TUTORIAL_SLIDE_INTRO_TITLE";
-
-/// `"IDS_USER_MANAGER_TUTORIAL_SLIDE_INTRO_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_USER_MANAGER_TUTORIAL_SLIDE_INTRO_TEXT: &CStr =
-    c"IDS_USER_MANAGER_TUTORIAL_SLIDE_INTRO_TEXT";
-
-/// `"IDS_USER_MANAGER_TUTORIAL_SLIDE_YOUR_CHROME_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_USER_MANAGER_TUTORIAL_SLIDE_YOUR_CHROME_TITLE: &CStr =
-    c"IDS_USER_MANAGER_TUTORIAL_SLIDE_YOUR_CHROME_TITLE";
-
-/// `"IDS_USER_MANAGER_TUTORIAL_SLIDE_YOUR_CHROME_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_USER_MANAGER_TUTORIAL_SLIDE_YOUR_CHROME_TEXT: &CStr =
-    c"IDS_USER_MANAGER_TUTORIAL_SLIDE_YOUR_CHROME_TEXT";
-
-/// `"IDS_USER_MANAGER_TUTORIAL_SLIDE_GUEST_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_USER_MANAGER_TUTORIAL_SLIDE_GUEST_TEXT: &CStr =
-    c"IDS_USER_MANAGER_TUTORIAL_SLIDE_GUEST_TEXT";
-
-/// `"IDS_USER_MANAGER_TUTORIAL_SLIDE_FRIENDS_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_USER_MANAGER_TUTORIAL_SLIDE_FRIENDS_TEXT: &CStr =
-    c"IDS_USER_MANAGER_TUTORIAL_SLIDE_FRIENDS_TEXT";
-
-/// `"IDS_USER_MANAGER_TUTORIAL_SLIDE_OUTRO_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_USER_MANAGER_TUTORIAL_SLIDE_OUTRO_TEXT: &CStr =
-    c"IDS_USER_MANAGER_TUTORIAL_SLIDE_OUTRO_TEXT";
-
-/// `"IDS_USER_MANAGER_TUTORIAL_SLIDE_OUTRO_ADD_USER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_USER_MANAGER_TUTORIAL_SLIDE_OUTRO_ADD_USER: &CStr =
-    c"IDS_USER_MANAGER_TUTORIAL_SLIDE_OUTRO_ADD_USER";
 
 /// `"IDS_TUTORIAL_PASSWORD_MANAGER_OPEN_APP_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TUTORIAL_PASSWORD_MANAGER_OPEN_APP_MENU: &CStr =
@@ -7185,6 +7094,13 @@ pub const IDS_UPDATE_RECOMMENDED_DIALOG_TITLE: &CStr = c"IDS_UPDATE_RECOMMENDED_
 /// `"IDS_UPDATE_RECOMMENDED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_UPDATE_RECOMMENDED: &CStr = c"IDS_UPDATE_RECOMMENDED";
 
+/// `"IDS_UPDATE_RECOMMENDED_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_UPDATE_RECOMMENDED_ISOLATED: &CStr = c"IDS_UPDATE_RECOMMENDED_ISOLATED";
+
+/// `"IDS_UPDATE_RECOMMENDED_INCOGNITO_AND_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_UPDATE_RECOMMENDED_INCOGNITO_AND_ISOLATED: &CStr =
+    c"IDS_UPDATE_RECOMMENDED_INCOGNITO_AND_ISOLATED";
+
 /// `"IDS_RELAUNCH_AND_UPDATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_RELAUNCH_AND_UPDATE: &CStr = c"IDS_RELAUNCH_AND_UPDATE";
 
@@ -7194,6 +7110,13 @@ pub const IDS_UPDATE_RECOMMENDED_DIALOG_TITLE_ALT: &CStr =
 
 /// `"IDS_UPDATE_RECOMMENDED_ALT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_UPDATE_RECOMMENDED_ALT: &CStr = c"IDS_UPDATE_RECOMMENDED_ALT";
+
+/// `"IDS_UPDATE_RECOMMENDED_ALT_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_UPDATE_RECOMMENDED_ALT_ISOLATED: &CStr = c"IDS_UPDATE_RECOMMENDED_ALT_ISOLATED";
+
+/// `"IDS_UPDATE_RECOMMENDED_ALT_INCOGNITO_AND_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_UPDATE_RECOMMENDED_ALT_INCOGNITO_AND_ISOLATED: &CStr =
+    c"IDS_UPDATE_RECOMMENDED_ALT_INCOGNITO_AND_ISOLATED";
 
 /// `"IDS_REINSTALL_APP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_REINSTALL_APP: &CStr = c"IDS_REINSTALL_APP";
@@ -7219,28 +7142,12 @@ pub const IDS_SYNC_ERROR_PASSPHRASE_USER_MENU_ERROR_DESCRIPTION: &CStr =
 pub const IDS_SYNC_ERROR_TRUSTED_VAULT_USER_MENU_ERROR_DESCRIPTION: &CStr =
     c"IDS_SYNC_ERROR_TRUSTED_VAULT_USER_MENU_ERROR_DESCRIPTION";
 
-/// `"IDS_SYNC_ERROR_UPGRADE_CLIENT_USER_MENU_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_ERROR_UPGRADE_CLIENT_USER_MENU_TITLE: &CStr =
-    c"IDS_SYNC_ERROR_UPGRADE_CLIENT_USER_MENU_TITLE";
-
 /// `"IDS_SYNC_ERROR_UPGRADE_CLIENT_USER_MENU_ERROR_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_ERROR_UPGRADE_CLIENT_USER_MENU_ERROR_DESCRIPTION: &CStr =
     c"IDS_SYNC_ERROR_UPGRADE_CLIENT_USER_MENU_ERROR_DESCRIPTION";
 
-/// `"IDS_SYNC_UPGRADE_CLIENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_UPGRADE_CLIENT: &CStr = c"IDS_SYNC_UPGRADE_CLIENT";
-
 /// `"IDS_SYNC_UPGRADE_CLIENT_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_UPGRADE_CLIENT_BUTTON: &CStr = c"IDS_SYNC_UPGRADE_CLIENT_BUTTON";
-
-/// `"IDS_RECOVERY_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RECOVERY_BUBBLE_TITLE: &CStr = c"IDS_RECOVERY_BUBBLE_TITLE";
-
-/// `"IDS_RUN_RECOVERY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RUN_RECOVERY: &CStr = c"IDS_RUN_RECOVERY";
-
-/// `"IDS_RECOVERY_BUBBLE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RECOVERY_BUBBLE_TEXT: &CStr = c"IDS_RECOVERY_BUBBLE_TEXT";
 
 /// `"IDS_CRITICAL_NOTIFICATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CRITICAL_NOTIFICATION_TITLE: &CStr = c"IDS_CRITICAL_NOTIFICATION_TITLE";
@@ -7311,26 +7218,139 @@ pub const IDS_SIDE_PANEL_LENS_OVERLAY_PINNABLE_FOLLOWUP_IPH: &CStr =
 pub const IDS_SIDE_PANEL_LENS_OVERLAY_PINNABLE_FOLLOWUP_IPH_SCREENREADER: &CStr =
     c"IDS_SIDE_PANEL_LENS_OVERLAY_PINNABLE_FOLLOWUP_IPH_SCREENREADER";
 
+/// `"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_HEADER: &CStr =
+    c"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_HEADER";
+
+/// `"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_TEXT: &CStr =
+    c"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_TEXT";
+
 /// `"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH: &CStr =
     c"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH";
+
+/// `"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_SIDE_PANEL: &CStr =
+    c"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_SIDE_PANEL";
+
+/// `"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_IN_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_IN_SIDE_PANEL: &CStr =
+    c"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_IN_SIDE_PANEL";
+
+/// `"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_IN_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_IN_CHROME: &CStr =
+    c"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_IN_CHROME";
+
+/// `"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_PANEL: &CStr =
+    c"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_PANEL";
+
+/// `"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_PIN_TO_TOOLBAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_PIN_TO_TOOLBAR: &CStr =
+    c"IDS_SIDE_PANEL_CONTEXTUAL_TASKS_PINNABLE_IPH_PIN_TO_TOOLBAR";
 
 /// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH: &CStr =
     c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH";
 
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_IN_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_IN_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_IN_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_IN_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_IN_CHROME: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_IN_CHROME";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_PANEL";
+
 /// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER: &CStr =
     c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER";
 
-/// `"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP1: &CStr = c"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP1";
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_SIDE_PANEL";
 
-/// `"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP2: &CStr = c"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP2";
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_IN_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_IN_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_IN_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_IN_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_IN_CHROME: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_IN_CHROME";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH";
+
+/// `"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_IN_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_IN_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_IN_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_IN_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_IN_CHROME: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_IN_CHROME";
+
+/// `"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER";
+
+/// `"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_IN_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_IN_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_IN_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_IN_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_IN_CHROME: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_IN_CHROME";
+
+/// `"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_PANEL";
 
 /// `"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3: &CStr = c"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3";
+
+/// `"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_SIDE_PANEL: &CStr =
+    c"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_SIDE_PANEL";
+
+/// `"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_IN_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_IN_SIDE_PANEL: &CStr =
+    c"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_IN_SIDE_PANEL";
+
+/// `"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_IN_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_IN_CHROME: &CStr =
+    c"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_IN_CHROME";
+
+/// `"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_PANEL: &CStr =
+    c"IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP3_PANEL";
+
+/// `"IDS_TUTORIAL_CONTEXTUAL_TASKS_SUCCESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TUTORIAL_CONTEXTUAL_TASKS_SUCCESS: &CStr = c"IDS_TUTORIAL_CONTEXTUAL_TASKS_SUCCESS";
 
 /// `"IDS_LENS_OVERLAY_COPY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_OVERLAY_COPY: &CStr = c"IDS_LENS_OVERLAY_COPY";
@@ -7384,25 +7404,11 @@ pub const IDS_LENS_OVERLAY_SELECT_TEXT: &CStr = c"IDS_LENS_OVERLAY_SELECT_TEXT";
 /// `"IDS_LENS_OVERLAY_COPY_AS_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_OVERLAY_COPY_AS_IMAGE: &CStr = c"IDS_LENS_OVERLAY_COPY_AS_IMAGE";
 
-/// `"IDS_LENS_OVERLAY_SAVE_AS_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LENS_OVERLAY_SAVE_AS_IMAGE: &CStr = c"IDS_LENS_OVERLAY_SAVE_AS_IMAGE";
-
 /// `"IDS_LENS_OVERLAY_LEARN_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_OVERLAY_LEARN_MORE: &CStr = c"IDS_LENS_OVERLAY_LEARN_MORE";
 
-/// `"IDS_LENS_OVERLAY_INITIAL_TOAST_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LENS_OVERLAY_INITIAL_TOAST_LABEL: &CStr = c"IDS_LENS_OVERLAY_INITIAL_TOAST_LABEL";
-
-/// `"IDS_LENS_OVERLAY_COBROWSE_INITIAL_TOAST_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LENS_OVERLAY_COBROWSE_INITIAL_TOAST_LABEL: &CStr =
-    c"IDS_LENS_OVERLAY_COBROWSE_INITIAL_TOAST_LABEL";
-
 /// `"IDS_LENS_OVERLAY_INITIAL_TOAST_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_OVERLAY_INITIAL_TOAST_MESSAGE: &CStr = c"IDS_LENS_OVERLAY_INITIAL_TOAST_MESSAGE";
-
-/// `"IDS_LENS_OVERLAY_INITIAL_TOAST_LABEL_SIMPLIFIED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LENS_OVERLAY_INITIAL_TOAST_LABEL_SIMPLIFIED: &CStr =
-    c"IDS_LENS_OVERLAY_INITIAL_TOAST_LABEL_SIMPLIFIED";
 
 /// `"IDS_LENS_OVERLAY_INITIAL_TOAST_MESSAGE_SIMPLIFIED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_OVERLAY_INITIAL_TOAST_MESSAGE_SIMPLIFIED: &CStr =
@@ -7436,10 +7442,6 @@ pub const IDS_LENS_OVERLAY_CURSOR_TOOLTIP_CLICK_MESSAGE: &CStr =
 pub const IDS_LENS_OVERLAY_CURSOR_TOOLTIP_LIVE_PAGE_MESSAGE: &CStr =
     c"IDS_LENS_OVERLAY_CURSOR_TOOLTIP_LIVE_PAGE_MESSAGE";
 
-/// `"IDS_LENS_OVERLAY_AUTO_DETECT_LANGUAGE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LENS_OVERLAY_AUTO_DETECT_LANGUAGE_LABEL: &CStr =
-    c"IDS_LENS_OVERLAY_AUTO_DETECT_LANGUAGE_LABEL";
-
 /// `"IDS_LENS_OVERLAY_TRANSLATE_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_OVERLAY_TRANSLATE_BUTTON_LABEL: &CStr =
     c"IDS_LENS_OVERLAY_TRANSLATE_BUTTON_LABEL";
@@ -7458,9 +7460,6 @@ pub const IDS_LENS_OVERLAY_RECENT_LANGUAGES_LABEL: &CStr =
 
 /// `"IDS_LENS_OVERLAY_ALL_LANGUAGES_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_OVERLAY_ALL_LANGUAGES_LABEL: &CStr = c"IDS_LENS_OVERLAY_ALL_LANGUAGES_LABEL";
-
-/// `"IDS_LENS_OVERLAY_DETECTED_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LENS_OVERLAY_DETECTED_LABEL: &CStr = c"IDS_LENS_OVERLAY_DETECTED_LABEL";
 
 /// `"IDS_LENS_OVERLAY_DETECT_LANGUAGE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_OVERLAY_DETECT_LANGUAGE_LABEL: &CStr = c"IDS_LENS_OVERLAY_DETECT_LANGUAGE_LABEL";
@@ -7507,24 +7506,13 @@ pub const IDS_LENS_OVERLAY_BOTTOM_LEFT_CORNER_SLIDER_ACCESSIBILITY_LABEL: &CStr 
 pub const IDS_LENS_OVERLAY_SEARCH_SCREENSHOT_ACCESSIBILITY_LABEL: &CStr =
     c"IDS_LENS_OVERLAY_SEARCH_SCREENSHOT_ACCESSIBILITY_LABEL";
 
-/// `"IDS_CONTENT_CONTEXT_LENS_OVERLAY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_LENS_OVERLAY: &CStr = c"IDS_CONTENT_CONTEXT_LENS_OVERLAY";
-
 /// `"IDS_CONTENT_LENS_OVERLAY_ENTRYPOINT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_LENS_OVERLAY_ENTRYPOINT_LABEL: &CStr =
     c"IDS_CONTENT_LENS_OVERLAY_ENTRYPOINT_LABEL";
 
-/// `"IDS_CONTENT_LENS_OVERLAY_HOMEWORK_ENTRYPOINT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_LENS_OVERLAY_HOMEWORK_ENTRYPOINT_LABEL: &CStr =
-    c"IDS_CONTENT_LENS_OVERLAY_HOMEWORK_ENTRYPOINT_LABEL";
-
 /// `"IDS_CONTENT_LENS_OVERLAY_ASK_GOOGLE_ENTRYPOINT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_LENS_OVERLAY_ASK_GOOGLE_ENTRYPOINT_LABEL: &CStr =
     c"IDS_CONTENT_LENS_OVERLAY_ASK_GOOGLE_ENTRYPOINT_LABEL";
-
-/// `"IDS_SIDE_PANEL_LENS_OVERLAY_TOOLBAR_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIDE_PANEL_LENS_OVERLAY_TOOLBAR_TOOLTIP: &CStr =
-    c"IDS_SIDE_PANEL_LENS_OVERLAY_TOOLBAR_TOOLTIP";
 
 /// `"IDS_LENS_OVERLAY_IMAGE_ENTRYPOINT_LABEL_ALT3"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_OVERLAY_IMAGE_ENTRYPOINT_LABEL_ALT3: &CStr =
@@ -7605,41 +7593,16 @@ pub const IDS_LENS_PERMISSION_BUBBLE_DIALOG_GOT_IT: &CStr =
 pub const IDS_LENS_PERMISSION_BUBBLE_DIALOG_REMIND_ME_LATER: &CStr =
     c"IDS_LENS_PERMISSION_BUBBLE_DIALOG_REMIND_ME_LATER";
 
-/// `"IDS_SHOW_LENS_OVERLAY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SHOW_LENS_OVERLAY: &CStr = c"IDS_SHOW_LENS_OVERLAY";
-
 /// `"IDS_CONTEXT_MENU_SHOW_GOOGLE_LENS_SHORTCUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTEXT_MENU_SHOW_GOOGLE_LENS_SHORTCUT: &CStr =
     c"IDS_CONTEXT_MENU_SHOW_GOOGLE_LENS_SHORTCUT";
 
-/// `"IDS_LENS_CONTEXTUAL_SEARCH_DEFAULT_QUERY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LENS_CONTEXTUAL_SEARCH_DEFAULT_QUERY: &CStr =
-    c"IDS_LENS_CONTEXTUAL_SEARCH_DEFAULT_QUERY";
-
-/// `"IDS_LENS_CONTEXTUAL_SEARCH_ZERO_STATE_QUERY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LENS_CONTEXTUAL_SEARCH_ZERO_STATE_QUERY: &CStr =
-    c"IDS_LENS_CONTEXTUAL_SEARCH_ZERO_STATE_QUERY";
-
 /// `"IDS_LENS_COMPOSEBOX_HINT_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_COMPOSEBOX_HINT_TEXT: &CStr = c"IDS_LENS_COMPOSEBOX_HINT_TEXT";
-
-/// `"IDS_LENS_COMPOSEBOX_HINT_TEXT_SEARCH_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LENS_COMPOSEBOX_HINT_TEXT_SEARCH_PAGE: &CStr =
-    c"IDS_LENS_COMPOSEBOX_HINT_TEXT_SEARCH_PAGE";
 
 /// `"IDS_LENS_COMPOSEBOX_HINT_TEXT_SELECT_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_COMPOSEBOX_HINT_TEXT_SELECT_PAGE: &CStr =
     c"IDS_LENS_COMPOSEBOX_HINT_TEXT_SELECT_PAGE";
-
-/// `"IDS_LENS_COMPOSEBOX_HINT_TEXT_ASK_ANYTHING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LENS_COMPOSEBOX_HINT_TEXT_ASK_ANYTHING: &CStr =
-    c"IDS_LENS_COMPOSEBOX_HINT_TEXT_ASK_ANYTHING";
-
-/// `"IDS_AI_MODE_ASK_ABOUT_THIS_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AI_MODE_ASK_ABOUT_THIS_TAB: &CStr = c"IDS_AI_MODE_ASK_ABOUT_THIS_TAB";
-
-/// `"IDS_AI_MODE_NEW_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AI_MODE_NEW_SEARCH: &CStr = c"IDS_AI_MODE_NEW_SEARCH";
 
 /// `"IDS_RELAUNCH_RECOMMENDED_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_RELAUNCH_RECOMMENDED_TITLE: &CStr = c"IDS_RELAUNCH_RECOMMENDED_TITLE";
@@ -7647,9 +7610,23 @@ pub const IDS_RELAUNCH_RECOMMENDED_TITLE: &CStr = c"IDS_RELAUNCH_RECOMMENDED_TIT
 /// `"IDS_RELAUNCH_RECOMMENDED_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_RELAUNCH_RECOMMENDED_BODY: &CStr = c"IDS_RELAUNCH_RECOMMENDED_BODY";
 
+/// `"IDS_RELAUNCH_RECOMMENDED_BODY_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_RELAUNCH_RECOMMENDED_BODY_ISOLATED: &CStr = c"IDS_RELAUNCH_RECOMMENDED_BODY_ISOLATED";
+
+/// `"IDS_RELAUNCH_RECOMMENDED_BODY_INCOGNITO_AND_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_RELAUNCH_RECOMMENDED_BODY_INCOGNITO_AND_ISOLATED: &CStr =
+    c"IDS_RELAUNCH_RECOMMENDED_BODY_INCOGNITO_AND_ISOLATED";
+
 /// `"IDS_RELAUNCH_RECOMMENDED_SCHEDULED_IDLE_TOAST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_RELAUNCH_RECOMMENDED_SCHEDULED_IDLE_TOAST: &CStr =
     c"IDS_RELAUNCH_RECOMMENDED_SCHEDULED_IDLE_TOAST";
+
+/// `"IDS_RELAUNCH_RECOMMENDED_SCHEDULED_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_RELAUNCH_RECOMMENDED_SCHEDULED_TITLE: &CStr =
+    c"IDS_RELAUNCH_RECOMMENDED_SCHEDULED_TITLE";
+
+/// `"IDS_RELAUNCH_RECOMMENDED_BODY_SCHEDULE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_RELAUNCH_RECOMMENDED_BODY_SCHEDULE: &CStr = c"IDS_RELAUNCH_RECOMMENDED_BODY_SCHEDULE";
 
 /// `"IDS_RELAUNCH_REQUIRED_TITLE_DAYS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_RELAUNCH_REQUIRED_TITLE_DAYS: &CStr = c"IDS_RELAUNCH_REQUIRED_TITLE_DAYS";
@@ -7666,9 +7643,24 @@ pub const IDS_RELAUNCH_REQUIRED_TITLE_SECONDS: &CStr = c"IDS_RELAUNCH_REQUIRED_T
 /// `"IDS_RELAUNCH_REQUIRED_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_RELAUNCH_REQUIRED_BODY: &CStr = c"IDS_RELAUNCH_REQUIRED_BODY";
 
+/// `"IDS_RELAUNCH_REQUIRED_BODY_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_RELAUNCH_REQUIRED_BODY_ISOLATED: &CStr = c"IDS_RELAUNCH_REQUIRED_BODY_ISOLATED";
+
+/// `"IDS_RELAUNCH_REQUIRED_BODY_INCOGNITO_AND_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_RELAUNCH_REQUIRED_BODY_INCOGNITO_AND_ISOLATED: &CStr =
+    c"IDS_RELAUNCH_REQUIRED_BODY_INCOGNITO_AND_ISOLATED";
+
 /// `"IDS_ADVANCED_PROTECTION_RELAUNCH_REQUIRED_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ADVANCED_PROTECTION_RELAUNCH_REQUIRED_BODY: &CStr =
     c"IDS_ADVANCED_PROTECTION_RELAUNCH_REQUIRED_BODY";
+
+/// `"IDS_ADVANCED_PROTECTION_RELAUNCH_REQUIRED_BODY_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ADVANCED_PROTECTION_RELAUNCH_REQUIRED_BODY_ISOLATED: &CStr =
+    c"IDS_ADVANCED_PROTECTION_RELAUNCH_REQUIRED_BODY_ISOLATED";
+
+/// `"IDS_ADVANCED_PROTECTION_RELAUNCH_REQUIRED_BODY_INCOGNITO_AND_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ADVANCED_PROTECTION_RELAUNCH_REQUIRED_BODY_INCOGNITO_AND_ISOLATED: &CStr =
+    c"IDS_ADVANCED_PROTECTION_RELAUNCH_REQUIRED_BODY_INCOGNITO_AND_ISOLATED";
 
 /// `"IDS_ENTERPRISE_STARTUP_CLOUD_POLICY_ENROLLMENT_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_STARTUP_CLOUD_POLICY_ENROLLMENT_TOOLTIP: &CStr =
@@ -7718,9 +7710,6 @@ pub const IDS_IDLE_TIMEOUT_CLOSE_AND_CLEAR_BODY: &CStr = c"IDS_IDLE_TIMEOUT_CLOS
 /// `"IDS_IDLE_DISMISS_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IDLE_DISMISS_BUTTON: &CStr = c"IDS_IDLE_DISMISS_BUTTON";
 
-/// `"IDS_HATS_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HATS_BUBBLE_TITLE: &CStr = c"IDS_HATS_BUBBLE_TITLE";
-
 /// `"IDS_EXTENSION_PERMISSIONS_BLOCKED_BY_PARENT_PROMPT_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_PERMISSIONS_BLOCKED_BY_PARENT_PROMPT_MESSAGE: &CStr =
     c"IDS_EXTENSION_PERMISSIONS_BLOCKED_BY_PARENT_PROMPT_MESSAGE";
@@ -7741,14 +7730,6 @@ pub const IDS_PROFILE_PICKER_MAIN_VIEW_SUBTITLE: &CStr = c"IDS_PROFILE_PICKER_MA
 /// `"IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_PROFILE_TYPE_CHOICE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_PROFILE_TYPE_CHOICE_TITLE: &CStr =
     c"IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_PROFILE_TYPE_CHOICE_TITLE";
-
-/// `"IDS_PROFILE_PICKER_IPH_FOR_PROFILES_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROFILE_PICKER_IPH_FOR_PROFILES_TEXT: &CStr =
-    c"IDS_PROFILE_PICKER_IPH_FOR_PROFILES_TEXT";
-
-/// `"IDS_PROFILE_PICKER_IPH_FOR_ADD_PROFILE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROFILE_PICKER_IPH_FOR_ADD_PROFILE_TEXT: &CStr =
-    c"IDS_PROFILE_PICKER_IPH_FOR_ADD_PROFILE_TEXT";
 
 /// `"IDS_PROFILE_PICKER_PROFILE_SWITCH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_PICKER_PROFILE_SWITCH_TITLE: &CStr =
@@ -7786,12 +7767,6 @@ pub const IDS_FRE_DEFAULT_BROWSER_AND_PINNING_SUBTITLE: &CStr =
 pub const IDS_FRE_DEFAULT_BROWSER_ILLUSTRATION_ALT_TEXT: &CStr =
     c"IDS_FRE_DEFAULT_BROWSER_ILLUSTRATION_ALT_TEXT";
 
-/// `"IDS_APP_MENU_TOOLTIP_DEFAULT_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_MENU_TOOLTIP_DEFAULT_PROMPT: &CStr = c"IDS_APP_MENU_TOOLTIP_DEFAULT_PROMPT";
-
-/// `"IDS_APP_MENU_BUTTON_DEFAULT_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_MENU_BUTTON_DEFAULT_PROMPT: &CStr = c"IDS_APP_MENU_BUTTON_DEFAULT_PROMPT";
-
 /// `"IDS_SET_BROWSER_AS_DEFAULT_MENU_ITEM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SET_BROWSER_AS_DEFAULT_MENU_ITEM: &CStr = c"IDS_SET_BROWSER_AS_DEFAULT_MENU_ITEM";
 
@@ -7811,14 +7786,6 @@ pub const IDS_PROFILE_SWITCH_PROMO_SCREENREADER: &CStr = c"IDS_PROFILE_SWITCH_PR
 /// `"IDS_PASSWORD_MANAGER_IPH_BODY_WEB_APP_PROFILE_SWITCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORD_MANAGER_IPH_BODY_WEB_APP_PROFILE_SWITCH: &CStr =
     c"IDS_PASSWORD_MANAGER_IPH_BODY_WEB_APP_PROFILE_SWITCH";
-
-/// `"IDS_SIGNOUT_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNOUT_IPH_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIGNOUT_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNOUT_IPH_TEXT: &CStr =
-    c"IDS_SIGNOUT_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNOUT_IPH_TEXT";
-
-/// `"IDS_SIGNOUT_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNOUT_IPH_TEXT_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIGNOUT_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNOUT_IPH_TEXT_SCREENREADER: &CStr =
-    c"IDS_SIGNOUT_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNOUT_IPH_TEXT_SCREENREADER";
 
 /// `"IDS_FEATURE_SHOWCASE_PASSWORD_MANAGER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FEATURE_SHOWCASE_PASSWORD_MANAGER_TITLE: &CStr =
@@ -7867,10 +7834,6 @@ pub const IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_MESSAGE_TITLE: &CStr =
 /// `"IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_MESSAGE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_MESSAGE_DESCRIPTION: &CStr =
     c"IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_MESSAGE_DESCRIPTION";
-
-/// `"IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_MESSAGE_DESCRIPTION_UPDATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_MESSAGE_DESCRIPTION_UPDATED: &CStr =
-    c"IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_MESSAGE_DESCRIPTION_UPDATED";
 
 /// `"IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_MESSAGE_ACCEPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_MESSAGE_ACCEPT: &CStr =
@@ -7967,29 +7930,11 @@ pub const IDS_GLIC_STATUS_ICON_TOOLTIP_CLOSE_DEV: &CStr = c"IDS_GLIC_STATUS_ICON
 pub const IDS_GLIC_STATUS_ICON_TOOLTIP_CLOSE_BETA: &CStr =
     c"IDS_GLIC_STATUS_ICON_TOOLTIP_CLOSE_BETA";
 
-/// `"IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE: &CStr = c"IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE";
-
-/// `"IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_CANARY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_CANARY: &CStr =
-    c"IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_CANARY";
-
-/// `"IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_DEV"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_DEV: &CStr =
-    c"IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_DEV";
-
-/// `"IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_BETA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_BETA: &CStr =
-    c"IDS_GLIC_STATUS_ICON_TOOLTIP_TOGGLE_BETA";
-
 /// `"IDS_GLIC_STATUS_ICON_MENU_SHOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_STATUS_ICON_MENU_SHOW: &CStr = c"IDS_GLIC_STATUS_ICON_MENU_SHOW";
 
 /// `"IDS_GLIC_STATUS_ICON_MENU_CLOSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_STATUS_ICON_MENU_CLOSE: &CStr = c"IDS_GLIC_STATUS_ICON_MENU_CLOSE";
-
-/// `"IDS_GLIC_STATUS_ICON_MENU_TOGGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLIC_STATUS_ICON_MENU_TOGGLE: &CStr = c"IDS_GLIC_STATUS_ICON_MENU_TOGGLE";
 
 /// `"IDS_GLIC_INELIGIBLE_PROFILE_NOTICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_INELIGIBLE_PROFILE_NOTICE: &CStr = c"IDS_GLIC_INELIGIBLE_PROFILE_NOTICE";
@@ -8016,6 +7961,30 @@ pub const IDS_SETTINGS_GLIC_OS_WIDGET_TOGGLE_SHORTCUT_EXCLUDED: &CStr =
 
 /// `"IDS_SETTINGS_GEIC_SECTION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_GEIC_SECTION_TITLE: &CStr = c"IDS_SETTINGS_GEIC_SECTION_TITLE";
+
+/// `"IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_TOGGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_TOGGLE: &CStr =
+    c"IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_TOGGLE";
+
+/// `"IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_TOGGLE_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_TOGGLE_SUBLABEL: &CStr =
+    c"IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_TOGGLE_SUBLABEL";
+
+/// `"IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_BUTTON: &CStr =
+    c"IDS_SETTINGS_GEIC_ENABLED_BY_DEVICE_POLICY_BUTTON";
+
+/// `"IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_TOGGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_TOGGLE: &CStr =
+    c"IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_TOGGLE";
+
+/// `"IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_TOGGLE_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_TOGGLE_SUBLABEL: &CStr =
+    c"IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_TOGGLE_SUBLABEL";
+
+/// `"IDS_SETTINGS_GEIC_DEFAULT_MANAGEMENT_DOMAIN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GEIC_DEFAULT_MANAGEMENT_DOMAIN: &CStr =
+    c"IDS_SETTINGS_GEIC_DEFAULT_MANAGEMENT_DOMAIN";
 
 /// `"IDS_OMNIBOX_EVERYWHERE_STATUS_ICON_MENU_TOGGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_EVERYWHERE_STATUS_ICON_MENU_TOGGLE: &CStr =
@@ -8114,10 +8083,6 @@ pub const IDS_GLIC_CONTEXTUAL_CUEING_ANNOUNCEMENT: &CStr =
 pub const IDS_EXTENSION_INSTALLED_PROMO_EXPLICIT_SIGNIN_MESSAGE: &CStr =
     c"IDS_EXTENSION_INSTALLED_PROMO_EXPLICIT_SIGNIN_MESSAGE";
 
-/// `"IDS_BOOKMARK_INSTALLED_PROMO_EXPLICIT_SIGNIN_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BOOKMARK_INSTALLED_PROMO_EXPLICIT_SIGNIN_MESSAGE: &CStr =
-    c"IDS_BOOKMARK_INSTALLED_PROMO_EXPLICIT_SIGNIN_MESSAGE";
-
 /// `"IDS_BOOKMARK_INSTALLED_BUBBLE_PROMO_EXPLICIT_SIGNIN_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_BOOKMARK_INSTALLED_BUBBLE_PROMO_EXPLICIT_SIGNIN_MESSAGE: &CStr =
     c"IDS_BOOKMARK_INSTALLED_BUBBLE_PROMO_EXPLICIT_SIGNIN_MESSAGE";
@@ -8139,6 +8104,10 @@ pub const IDS_DICTATION_CONTEXT_MENU_STRING: &CStr = c"IDS_DICTATION_CONTEXT_MEN
 
 /// `"IDS_DICTATION_ONBOARDING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DICTATION_ONBOARDING_TITLE: &CStr = c"IDS_DICTATION_ONBOARDING_TITLE";
+
+/// `"IDS_DICTATION_ONBOARDING_BULLET_DATA_SHARING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DICTATION_ONBOARDING_BULLET_DATA_SHARING: &CStr =
+    c"IDS_DICTATION_ONBOARDING_BULLET_DATA_SHARING";
 
 /// `"IDS_DICTATION_ONBOARDING_BULLET_MICROPHONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DICTATION_ONBOARDING_BULLET_MICROPHONE: &CStr =
@@ -8211,50 +8180,6 @@ pub const IDS_IOS_DESKTOP_TAB_GROUPS_PROMO_BUBBLE_DESCRIPTION_QR: &CStr =
 pub const IDS_IOS_DESKTOP_TAB_GROUPS_REMINDER_CONFIRMATION: &CStr =
     c"IDS_IOS_DESKTOP_TAB_GROUPS_REMINDER_CONFIRMATION";
 
-/// `"IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_DESCRIPTION_QR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_DESCRIPTION_QR: &CStr =
-    c"IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_DESCRIPTION_QR";
-
-/// `"IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_TITLE_QR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_TITLE_QR: &CStr =
-    c"IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_TITLE_QR";
-
-/// `"IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_DESCRIPTION_REMINDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_DESCRIPTION_REMINDER: &CStr =
-    c"IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_DESCRIPTION_REMINDER";
-
-/// `"IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_TITLE_REMINDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_TITLE_REMINDER: &CStr =
-    c"IDS_IOS_DESKTOP_AI_PROMO_BUBBLE_TITLE_REMINDER";
-
-/// `"IDS_IOS_DESKTOP_AI_PROMO_NOTIFICATION_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_AI_PROMO_NOTIFICATION_BODY: &CStr =
-    c"IDS_IOS_DESKTOP_AI_PROMO_NOTIFICATION_BODY";
-
-/// `"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_DESCRIPTION_QR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_DESCRIPTION_QR: &CStr =
-    c"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_DESCRIPTION_QR";
-
-/// `"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_TITLE_QR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_TITLE_QR: &CStr =
-    c"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_TITLE_QR";
-
-/// `"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_DESCRIPTION_REMINDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_DESCRIPTION_REMINDER: &CStr =
-    c"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_DESCRIPTION_REMINDER";
-
-/// `"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_TITLE_REMINDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_TITLE_REMINDER: &CStr =
-    c"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_BUBBLE_TITLE_REMINDER";
-
-/// `"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_NOTIFICATION_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_NOTIFICATION_BODY: &CStr =
-    c"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_NOTIFICATION_BODY";
-
-/// `"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_NOTIFICATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_NOTIFICATION_TITLE: &CStr =
-    c"IDS_IOS_DESKTOP_BEST_OF_GOOGLE_PROMO_NOTIFICATION_TITLE";
-
 /// `"IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_DESCRIPTION_QR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_DESCRIPTION_QR: &CStr =
     c"IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_DESCRIPTION_QR";
@@ -8271,53 +8196,9 @@ pub const IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_DESCRIPTION_REMINDER: &CStr =
 pub const IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_TITLE_REMINDER: &CStr =
     c"IDS_IOS_DESKTOP_SAFETY_PROMO_BUBBLE_TITLE_REMINDER";
 
-/// `"IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_BODY: &CStr =
-    c"IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_BODY";
-
-/// `"IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_TITLE: &CStr =
-    c"IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_TITLE";
-
-/// `"IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_DESCRIPTION_QR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_DESCRIPTION_QR: &CStr =
-    c"IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_DESCRIPTION_QR";
-
-/// `"IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_TITLE_QR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_TITLE_QR: &CStr =
-    c"IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_TITLE_QR";
-
-/// `"IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_DESCRIPTION_REMINDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_DESCRIPTION_REMINDER: &CStr =
-    c"IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_DESCRIPTION_REMINDER";
-
-/// `"IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_TITLE_REMINDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_TITLE_REMINDER: &CStr =
-    c"IDS_IOS_DESKTOP_SHOPPING_PROMO_BUBBLE_TITLE_REMINDER";
-
-/// `"IDS_IOS_DESKTOP_SHOPPING_PROMO_NOTIFICATION_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_SHOPPING_PROMO_NOTIFICATION_BODY: &CStr =
-    c"IDS_IOS_DESKTOP_SHOPPING_PROMO_NOTIFICATION_BODY";
-
-/// `"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_DESCRIPTION_QR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_DESCRIPTION_QR: &CStr =
-    c"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_DESCRIPTION_QR";
-
-/// `"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_TITLE_QR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_TITLE_QR: &CStr =
-    c"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_TITLE_QR";
-
-/// `"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_DESCRIPTION_REMINDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_DESCRIPTION_REMINDER: &CStr =
-    c"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_DESCRIPTION_REMINDER";
-
-/// `"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_TITLE_REMINDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_TITLE_REMINDER: &CStr =
-    c"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_BUBBLE_TITLE_REMINDER";
-
-/// `"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_NOTIFICATION_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_NOTIFICATION_BODY: &CStr =
-    c"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_NOTIFICATION_BODY";
+/// `"IDS_IOS_DESKTOP_SAFETY_PROMO_REMINDER_CONFIRMATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_IOS_DESKTOP_SAFETY_PROMO_REMINDER_CONFIRMATION: &CStr =
+    c"IDS_IOS_DESKTOP_SAFETY_PROMO_REMINDER_CONFIRMATION";
 
 /// `"IDS_DEFAULT_SEARCH_ENGINE_RESET_NOTIFICATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEFAULT_SEARCH_ENGINE_RESET_NOTIFICATION_TITLE: &CStr =
@@ -8361,9 +8242,96 @@ pub const IDS_SEND_TAB_TO_SELF_SIGN_IN_PROMO_TITLE: &CStr =
 pub const IDS_SEND_TAB_TO_SELF_SIGN_IN_PROMO_BUTTON_LABEL: &CStr =
     c"IDS_SEND_TAB_TO_SELF_SIGN_IN_PROMO_BUTTON_LABEL";
 
+/// `"IDS_SEND_TAB_TO_SELF_NO_TARGET_DEVICE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SEND_TAB_TO_SELF_NO_TARGET_DEVICE_LABEL: &CStr =
+    c"IDS_SEND_TAB_TO_SELF_NO_TARGET_DEVICE_LABEL";
+
+/// `"IDS_DELIGHT_DINO_BOOKMARK_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DELIGHT_DINO_BOOKMARK_IPH_BODY: &CStr = c"IDS_DELIGHT_DINO_BOOKMARK_IPH_BODY";
+
+/// `"IDS_DELIGHT_DINO_BOOKMARK_IPH_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DELIGHT_DINO_BOOKMARK_IPH_SCREENREADER: &CStr =
+    c"IDS_DELIGHT_DINO_BOOKMARK_IPH_SCREENREADER";
+
+/// `"IDS_DELIGHT_DINO_BOOKMARK_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DELIGHT_DINO_BOOKMARK_TITLE: &CStr = c"IDS_DELIGHT_DINO_BOOKMARK_TITLE";
+
+/// `"IDS_CONTEXT_MENU_SEND_TAB_TO_SELF_SIGN_IN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXT_MENU_SEND_TAB_TO_SELF_SIGN_IN: &CStr =
+    c"IDS_CONTEXT_MENU_SEND_TAB_TO_SELF_SIGN_IN";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_IN_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_IN_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_IN_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_IN_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_IN_CHROME: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_IN_CHROME";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CLOSE_TOOL_TIP_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP";
+
+/// `"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_IN_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_IN_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_IN_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_IN_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_IN_CHROME: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_IN_CHROME";
+
+/// `"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_REOPEN_TOOL_TIP_PANEL";
+
 /// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_REMOVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_REMOVE: &CStr =
     c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_REMOVE";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_CLOSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_CLOSE: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_CLOSE";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_DISMISS_ACTIVE_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_DISMISS_ACTIVE_SEARCH: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_DISMISS_ACTIVE_SEARCH";
+
+/// `"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_DISMISS_ACTIVE_SEARCH_IN_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_DISMISS_ACTIVE_SEARCH_IN_TAB: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_EPHEMERAL_BUTTON_CONTEXT_MENU_DISMISS_ACTIVE_SEARCH_IN_TAB";
+
+/// `"IDS_TAB_CXMENU_GOOGLE_SEARCH_SHARE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_CXMENU_GOOGLE_SEARCH_SHARE: &CStr = c"IDS_TAB_CXMENU_GOOGLE_SEARCH_SHARE";
+
+/// `"IDS_TAB_CXMENU_GOOGLE_SEARCH_START_NEW_THREAD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_CXMENU_GOOGLE_SEARCH_START_NEW_THREAD: &CStr =
+    c"IDS_TAB_CXMENU_GOOGLE_SEARCH_START_NEW_THREAD";
+
+/// `"IDS_TAB_CXMENU_GOOGLE_SEARCH_UNSHARE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_CXMENU_GOOGLE_SEARCH_UNSHARE: &CStr = c"IDS_TAB_CXMENU_GOOGLE_SEARCH_UNSHARE";
+
+/// `"IDS_TOOLTIP_TAB_ALERT_STATE_GOOGLE_SEARCH_SHARING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TOOLTIP_TAB_ALERT_STATE_GOOGLE_SEARCH_SHARING: &CStr =
+    c"IDS_TOOLTIP_TAB_ALERT_STATE_GOOGLE_SEARCH_SHARING";
+
+/// `"IDS_TAB_AX_LABEL_GOOGLE_SEARCH_SHARING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_AX_LABEL_GOOGLE_SEARCH_SHARING: &CStr = c"IDS_TAB_AX_LABEL_GOOGLE_SEARCH_SHARING";
 
 /// `"IDS_ENTERPRISE_DEVICE_SIGNALS_DISCLAIMER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_DEVICE_SIGNALS_DISCLAIMER_TITLE: &CStr =
@@ -8432,6 +8400,14 @@ pub const IDS_IOS_DESKTOP_SAFE_BROWSING_PROMO_NOTIFICATION_TITLE: &CStr =
 /// `"IDS_IOS_DESKTOP_LENS_PROMO_NOTIFICATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IOS_DESKTOP_LENS_PROMO_NOTIFICATION_TITLE: &CStr =
     c"IDS_IOS_DESKTOP_LENS_PROMO_NOTIFICATION_TITLE";
+
+/// `"IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_BODY: &CStr =
+    c"IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_BODY";
+
+/// `"IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_TITLE: &CStr =
+    c"IDS_IOS_DESKTOP_SAFETY_PROMO_NOTIFICATION_TITLE";
 
 /// `"IDS_ASH_ARC_APP_COMPAT_DISABLED_COMPAT_MODE_BUTTON_TOOLTIP_PHONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ASH_ARC_APP_COMPAT_DISABLED_COMPAT_MODE_BUTTON_TOOLTIP_PHONE: &CStr =
@@ -8617,6 +8593,10 @@ pub const IDS_AUTOFILL_SAVE_CARD_BUBBLE_LOCAL_SAVE_ACCEPT: &CStr =
 pub const IDS_AUTOFILL_SAVE_CARD_BUBBLE_UPLOAD_SAVE_ACCEPT: &CStr =
     c"IDS_AUTOFILL_SAVE_CARD_BUBBLE_UPLOAD_SAVE_ACCEPT";
 
+/// `"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_BUBBLE_UPLOAD_SAVE_ACCEPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_BUBBLE_UPLOAD_SAVE_ACCEPT: &CStr =
+    c"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_BUBBLE_UPLOAD_SAVE_ACCEPT";
+
 /// `"IDS_AUTOFILL_SAVE_CARD_PROMPT_CONTINUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_SAVE_CARD_PROMPT_CONTINUE: &CStr = c"IDS_AUTOFILL_SAVE_CARD_PROMPT_CONTINUE";
 
@@ -8660,6 +8640,10 @@ pub const IDS_AUTOFILL_SAVE_CARD_IN_GOOGLE_WALLET_PROMPT_TITLE: &CStr =
 pub const IDS_AUTOFILL_SAVE_CVC_PROMPT_TITLE_TO_CLOUD: &CStr =
     c"IDS_AUTOFILL_SAVE_CVC_PROMPT_TITLE_TO_CLOUD";
 
+/// `"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_PROMPT_UPLOAD_SAVE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_PROMPT_UPLOAD_SAVE_TITLE: &CStr =
+    c"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_PROMPT_UPLOAD_SAVE_TITLE";
+
 /// `"IDS_AUTOFILL_SAVE_CARD_PROMPT_CARD_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_SAVE_CARD_PROMPT_CARD_DESCRIPTION: &CStr =
     c"IDS_AUTOFILL_SAVE_CARD_PROMPT_CARD_DESCRIPTION";
@@ -8688,6 +8672,10 @@ pub const IDS_AUTOFILL_SAVE_CVC_PROMPT_EXPLANATION_UPLOAD: &CStr =
 /// `"IDS_AUTOFILL_SAVE_CVC_TO_WALLET_PROMPT_EXPLANATION_UPLOAD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_SAVE_CVC_TO_WALLET_PROMPT_EXPLANATION_UPLOAD: &CStr =
     c"IDS_AUTOFILL_SAVE_CVC_TO_WALLET_PROMPT_EXPLANATION_UPLOAD";
+
+/// `"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_PROMPT_UPLOAD_SAVE_EXPLANATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_PROMPT_UPLOAD_SAVE_EXPLANATION: &CStr =
+    c"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_PROMPT_UPLOAD_SAVE_EXPLANATION";
 
 /// `"IDS_AUTOFILL_SAVE_CARD_PROMPT_UPLOAD_EXPLANATION_SECURITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_SAVE_CARD_PROMPT_UPLOAD_EXPLANATION_SECURITY: &CStr =
@@ -9680,14 +9668,6 @@ pub const IDS_AUTOFILL_SETTINGS_PAGE_BENEFITS_TERMS_TAG_FOR_CREDIT_CARD_LIST_ENT
 pub const IDS_AUTOFILL_SETTINGS_PAGE_BENEFITS_TERMS_ARIA_LABEL: &CStr =
     c"IDS_AUTOFILL_SETTINGS_PAGE_BENEFITS_TERMS_ARIA_LABEL";
 
-/// `"IDS_AUTOFILL_CARD_LINKED_OFFER_REMINDER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_CARD_LINKED_OFFER_REMINDER_TITLE: &CStr =
-    c"IDS_AUTOFILL_CARD_LINKED_OFFER_REMINDER_TITLE";
-
-/// `"IDS_AUTOFILL_OFFERS_REMINDER_POSITIVE_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_OFFERS_REMINDER_POSITIVE_BUTTON_LABEL: &CStr =
-    c"IDS_AUTOFILL_OFFERS_REMINDER_POSITIVE_BUTTON_LABEL";
-
 /// `"IDS_AUTOFILL_PROMO_CODE_SUGGESTION_CODE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_PROMO_CODE_SUGGESTION_CODE_LABEL: &CStr =
     c"IDS_AUTOFILL_PROMO_CODE_SUGGESTION_CODE_LABEL";
@@ -9710,29 +9690,13 @@ pub const IDS_AUTOFILL_WALLET_DIRECT_OFFERS_IPH_BUBBLE_LABEL_SCREENREADER: &CStr
 pub const IDS_AUTOFILL_OFFERS_REMINDER_ICON_TOOLTIP_TEXT: &CStr =
     c"IDS_AUTOFILL_OFFERS_REMINDER_ICON_TOOLTIP_TEXT";
 
-/// `"IDS_AUTOFILL_OFFERS_REMINDER_DESCRIPTION_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_OFFERS_REMINDER_DESCRIPTION_TEXT: &CStr =
-    c"IDS_AUTOFILL_OFFERS_REMINDER_DESCRIPTION_TEXT";
-
-/// `"IDS_AUTOFILL_GPAY_PROMO_CODE_OFFERS_REMINDER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_GPAY_PROMO_CODE_OFFERS_REMINDER_TITLE: &CStr =
-    c"IDS_AUTOFILL_GPAY_PROMO_CODE_OFFERS_REMINDER_TITLE";
-
-/// `"IDS_AUTOFILL_PROMO_CODE_OFFER_BUTTON_TOOLTIP_NORMAL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_PROMO_CODE_OFFER_BUTTON_TOOLTIP_NORMAL: &CStr =
-    c"IDS_AUTOFILL_PROMO_CODE_OFFER_BUTTON_TOOLTIP_NORMAL";
-
-/// `"IDS_AUTOFILL_PROMO_CODE_OFFER_BUTTON_TOOLTIP_CLICKED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_PROMO_CODE_OFFER_BUTTON_TOOLTIP_CLICKED: &CStr =
-    c"IDS_AUTOFILL_PROMO_CODE_OFFER_BUTTON_TOOLTIP_CLICKED";
-
-/// `"IDS_AUTOFILL_GPAY_PROMO_CODE_OFFERS_REMINDER_VALUE_PROP_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_GPAY_PROMO_CODE_OFFERS_REMINDER_VALUE_PROP_TEXT: &CStr =
-    c"IDS_AUTOFILL_GPAY_PROMO_CODE_OFFERS_REMINDER_VALUE_PROP_TEXT";
-
 /// `"IDS_AUTOFILL_WALLET_DIRECT_OFFER_REMINDER_BODY_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_WALLET_DIRECT_OFFER_REMINDER_BODY_TEXT: &CStr =
     c"IDS_AUTOFILL_WALLET_DIRECT_OFFER_REMINDER_BODY_TEXT";
+
+/// `"IDS_AUTOFILL_WALLET_DIRECT_OFFER_REMINDER_BODY_TEXT_WITH_MANAGE_OFFERS_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_WALLET_DIRECT_OFFER_REMINDER_BODY_TEXT_WITH_MANAGE_OFFERS_LINK: &CStr =
+    c"IDS_AUTOFILL_WALLET_DIRECT_OFFER_REMINDER_BODY_TEXT_WITH_MANAGE_OFFERS_LINK";
 
 /// `"IDS_AUTOFILL_PAYMENTS_OTP_VERIFICATION_DIALOG_CANT_FIND_CODE_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_PAYMENTS_OTP_VERIFICATION_DIALOG_CANT_FIND_CODE_MESSAGE: &CStr =
@@ -9785,6 +9749,10 @@ pub const IDS_AUTOFILL_CHURNED_USERS_MESSAGE_TITLE: &CStr =
 /// `"IDS_AUTOFILL_CHURNED_USERS_MESSAGE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_CHURNED_USERS_MESSAGE_DESCRIPTION: &CStr =
     c"IDS_AUTOFILL_CHURNED_USERS_MESSAGE_DESCRIPTION";
+
+/// `"IDS_AUTOFILL_CHURNED_USERS_SNACKBAR_ACTION_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_CHURNED_USERS_SNACKBAR_ACTION_TEXT: &CStr =
+    c"IDS_AUTOFILL_CHURNED_USERS_SNACKBAR_ACTION_TEXT";
 
 /// `"IDS_AUTOFILL_CHURNED_USERS_CONFIRMATION_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_CHURNED_USERS_CONFIRMATION_BUBBLE_TITLE: &CStr =
@@ -9934,6 +9902,22 @@ pub const IDS_AUTOFILL_VIRTUAL_CARD_ENROLL_CONFIRMATION_FAILURE_DESCRIPTION_TEXT
 pub const IDS_AUTOFILL_SAVE_CARD_AND_VIRTUAL_CARD_ENROLL_CONFIRMATION_BUTTON_TEXT: &CStr =
     c"IDS_AUTOFILL_SAVE_CARD_AND_VIRTUAL_CARD_ENROLL_CONFIRMATION_BUTTON_TEXT";
 
+/// `"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_SUCCESS_TITLE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_SUCCESS_TITLE_TEXT: &CStr =
+    c"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_SUCCESS_TITLE_TEXT";
+
+/// `"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_SUCCESS_DESCRIPTION_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_SUCCESS_DESCRIPTION_TEXT: &CStr =
+    c"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_SUCCESS_DESCRIPTION_TEXT";
+
+/// `"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_FAILURE_TITLE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_FAILURE_TITLE_TEXT: &CStr =
+    c"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_FAILURE_TITLE_TEXT";
+
+/// `"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_FAILURE_DESCRIPTION_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_FAILURE_DESCRIPTION_TEXT: &CStr =
+    c"IDS_AUTOFILL_SAVE_CARDHOLDER_NAME_CONFIRMATION_FAILURE_DESCRIPTION_TEXT";
+
 /// `"IDS_AUTOFILL_PAYMENT_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_PAYMENT_TEXT: &CStr = c"IDS_AUTOFILL_PAYMENT_TEXT";
 
@@ -9993,14 +9977,6 @@ pub const IDS_AUTOFILL_REMOVE_ACCOUNT_NAME_AND_EMAIL_PROFILE_SUGGESTION_CONFIRMA
 /// `"IDS_AUTOFILL_REMOVE_ACCOUNT_NAME_AND_EMAIL_PROFILE_SUGGESTION_CONFIRMATION_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_REMOVE_ACCOUNT_NAME_AND_EMAIL_PROFILE_SUGGESTION_CONFIRMATION_BODY: &CStr =
     c"IDS_AUTOFILL_REMOVE_ACCOUNT_NAME_AND_EMAIL_PROFILE_SUGGESTION_CONFIRMATION_BODY";
-
-/// `"IDS_AUTOFILL_REMOVE_VERIFIED_EMAIL_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_REMOVE_VERIFIED_EMAIL_TITLE: &CStr =
-    c"IDS_AUTOFILL_REMOVE_VERIFIED_EMAIL_TITLE";
-
-/// `"IDS_AUTOFILL_REMOVE_VERIFIED_EMAIL_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_REMOVE_VERIFIED_EMAIL_BODY: &CStr =
-    c"IDS_AUTOFILL_REMOVE_VERIFIED_EMAIL_BODY";
 
 /// `"IDS_AUTOFILL_REMOVE_SUGGESTION_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_REMOVE_SUGGESTION_BUTTON: &CStr = c"IDS_AUTOFILL_REMOVE_SUGGESTION_BUTTON";
@@ -10206,6 +10182,14 @@ pub const IDS_AUTOFILL_IPH_ACCOUNT_NAME_EMAIL_SUGGESTION_SCREENREADER: &CStr =
 pub const IDS_AUTOFILL_IPH_ACCOUNT_NAME_EMAIL_SUGGESTION_TITLE: &CStr =
     c"IDS_AUTOFILL_IPH_ACCOUNT_NAME_EMAIL_SUGGESTION_TITLE";
 
+/// `"IDS_AUTOFILL_IPH_AMBIENT_AUTOFILL_SPII_DISCLAIMER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_IPH_AMBIENT_AUTOFILL_SPII_DISCLAIMER: &CStr =
+    c"IDS_AUTOFILL_IPH_AMBIENT_AUTOFILL_SPII_DISCLAIMER";
+
+/// `"IDS_AUTOFILL_IPH_AMBIENT_AUTOFILL_SPII_DISCLAIMER_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_IPH_AMBIENT_AUTOFILL_SPII_DISCLAIMER_SCREENREADER: &CStr =
+    c"IDS_AUTOFILL_IPH_AMBIENT_AUTOFILL_SPII_DISCLAIMER_SCREENREADER";
+
 /// `"IDS_AUTOFILL_CREDIT_CARD_EXPIRATION_DATE_ABBR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_CREDIT_CARD_EXPIRATION_DATE_ABBR: &CStr =
     c"IDS_AUTOFILL_CREDIT_CARD_EXPIRATION_DATE_ABBR";
@@ -10331,15 +10315,36 @@ pub const IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_SECTION_TITLE: &CStr =
 pub const IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_EMPTY_LABEL: &CStr =
     c"IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_EMPTY_LABEL";
 
-/// `"IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_SUMMARY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_SUMMARY: &CStr =
-    c"IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_SUMMARY";
+/// `"IDS_AUTOFILL_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION: &CStr =
+    c"IDS_AUTOFILL_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION";
+
+/// `"IDS_AUTOFILL_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_TITLE: &CStr =
+    c"IDS_AUTOFILL_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_TITLE";
+
+/// `"IDS_AUTOFILL_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_BODY: &CStr =
+    c"IDS_AUTOFILL_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_BODY";
+
+/// `"IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_WHEN_ON_CONFIRM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_WHEN_ON_CONFIRM: &CStr =
+    c"IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_WHEN_ON_CONFIRM";
+
+/// `"IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_CONSIDER_SUPPORTED_SITES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_CONSIDER_SUPPORTED_SITES: &CStr =
+    c"IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_CONSIDER_SUPPORTED_SITES";
+
+/// `"IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_CONSIDER_PER_EMAIL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_CONSIDER_PER_EMAIL: &CStr =
+    c"IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_CONSIDER_PER_EMAIL";
+
+/// `"IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_CONSIDER_SIGNED_IN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_CONSIDER_SIGNED_IN: &CStr =
+    c"IDS_AUTOFILL_SETTINGS_EMAIL_VERIFICATION_CONSIDER_SIGNED_IN";
 
 /// `"IDS_AUTOFILL_PAYMENT_METHODS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_PAYMENT_METHODS: &CStr = c"IDS_AUTOFILL_PAYMENT_METHODS";
-
-/// `"IDS_AUTOFILL_PAYMENT_METHODS_KEYWORDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_PAYMENT_METHODS_KEYWORDS: &CStr = c"IDS_AUTOFILL_PAYMENT_METHODS_KEYWORDS";
 
 /// `"IDS_AUTOFILL_PAYMENT_METHODS_TABLE_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_PAYMENT_METHODS_TABLE_ARIA_LABEL: &CStr =
@@ -10352,6 +10357,10 @@ pub const IDS_AUTOFILL_ENABLE_PROFILES_TOGGLE_LABEL: &CStr =
 /// `"IDS_AUTOFILL_GMAIL_OTP_FILLING_TOGGLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_GMAIL_OTP_FILLING_TOGGLE_TITLE: &CStr =
     c"IDS_AUTOFILL_GMAIL_OTP_FILLING_TOGGLE_TITLE";
+
+/// `"IDS_AUTOFILL_GMAIL_OTP_OPT_IN_LEARN_MORE_A11Y_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_GMAIL_OTP_OPT_IN_LEARN_MORE_A11Y_NAME: &CStr =
+    c"IDS_AUTOFILL_GMAIL_OTP_OPT_IN_LEARN_MORE_A11Y_NAME";
 
 /// `"IDS_AUTOFILL_GMAIL_OTP_FILLING_TOGGLE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_GMAIL_OTP_FILLING_TOGGLE_DESCRIPTION: &CStr =
@@ -10399,6 +10408,10 @@ pub const IDS_AUTOFILL_GMAIL_OTP_FROM_ACCOUNT_LABEL: &CStr =
 /// `"IDS_AUTOFILL_ONE_TIME_PASSWORD_VOICE_OVER_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_ONE_TIME_PASSWORD_VOICE_OVER_A11Y_LABEL: &CStr =
     c"IDS_AUTOFILL_ONE_TIME_PASSWORD_VOICE_OVER_A11Y_LABEL";
+
+/// `"IDS_AUTOFILL_GMAIL_ONE_TIME_PASSWORD_VOICE_OVER_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_GMAIL_ONE_TIME_PASSWORD_VOICE_OVER_A11Y_LABEL: &CStr =
+    c"IDS_AUTOFILL_GMAIL_ONE_TIME_PASSWORD_VOICE_OVER_A11Y_LABEL";
 
 /// `"IDS_AUTOFILL_A11Y_ANNOUNCE_FILLED_ONE_TIME_PASSWORD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_A11Y_ANNOUNCE_FILLED_ONE_TIME_PASSWORD: &CStr =
@@ -10527,6 +10540,13 @@ pub const IDS_AUTOFILL_IDENTITY_DOCS_TITLE: &CStr = c"IDS_AUTOFILL_IDENTITY_DOCS
 /// `"IDS_AUTOFILL_SHOPPING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_SHOPPING_TITLE: &CStr = c"IDS_AUTOFILL_SHOPPING_TITLE";
 
+/// `"IDS_AUTOFILL_OFFERS_AND_LOYALTY_CARDS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_OFFERS_AND_LOYALTY_CARDS_TITLE: &CStr =
+    c"IDS_AUTOFILL_OFFERS_AND_LOYALTY_CARDS_TITLE";
+
+/// `"IDS_AUTOFILL_OFFERS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_OFFERS_TITLE: &CStr = c"IDS_AUTOFILL_OFFERS_TITLE";
+
 /// `"IDS_AUTOFILL_TRAVEL_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_TRAVEL_TITLE: &CStr = c"IDS_AUTOFILL_TRAVEL_TITLE";
 
@@ -10545,6 +10565,14 @@ pub const IDS_AUTOFILL_IDENTITY_DOCS_OPT_IN_TOGGLE_LABEL: &CStr =
 /// `"IDS_AUTOFILL_IDENTITY_DOCS_OPT_IN_TOGGLE_SUB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_IDENTITY_DOCS_OPT_IN_TOGGLE_SUB_LABEL: &CStr =
     c"IDS_AUTOFILL_IDENTITY_DOCS_OPT_IN_TOGGLE_SUB_LABEL";
+
+/// `"IDS_AUTOFILL_OFFERS_AND_LOYALTY_CARDS_OPT_IN_TOGGLE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_OFFERS_AND_LOYALTY_CARDS_OPT_IN_TOGGLE_LABEL: &CStr =
+    c"IDS_AUTOFILL_OFFERS_AND_LOYALTY_CARDS_OPT_IN_TOGGLE_LABEL";
+
+/// `"IDS_AUTOFILL_OFFERS_AND_LOYALTY_CARDS_OPT_IN_TOGGLE_SUB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_OFFERS_AND_LOYALTY_CARDS_OPT_IN_TOGGLE_SUB_LABEL: &CStr =
+    c"IDS_AUTOFILL_OFFERS_AND_LOYALTY_CARDS_OPT_IN_TOGGLE_SUB_LABEL";
 
 /// `"IDS_AUTOFILL_SHOPPING_OPT_IN_TOGGLE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_SHOPPING_OPT_IN_TOGGLE_LABEL: &CStr =
@@ -10640,10 +10668,6 @@ pub const IDS_AUTOFILL_POPUP_SEARCH_BAR_CLEAR_SEARCH_BUTTON_A11Y_NAME: &CStr =
 pub const IDS_AUTOFILL_POPUP_SEARCH_BAR_PASSWORDS_INPUT_PLACEHOLDER: &CStr =
     c"IDS_AUTOFILL_POPUP_SEARCH_BAR_PASSWORDS_INPUT_PLACEHOLDER";
 
-/// `"IDS_AUTOFILL_AT_MEMORY_POPUP_SEARCH_BAR_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_POPUP_SEARCH_BAR_PLACEHOLDER: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_POPUP_SEARCH_BAR_PLACEHOLDER";
-
 /// `"IDS_AUTOFILL_POPUP_SEARCH_BAR_PASSWORDS_NOT_FOUND"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_POPUP_SEARCH_BAR_PASSWORDS_NOT_FOUND: &CStr =
     c"IDS_AUTOFILL_POPUP_SEARCH_BAR_PASSWORDS_NOT_FOUND";
@@ -10683,30 +10707,11 @@ pub const IDS_AUTOFILL_AT_MEMORY_SOURCE_ATTRIBUTION_PERSONAL_INTELLIGENCE: &CStr
 /// `"IDS_AUTOFILL_AT_MEMORY_NO_DATA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AT_MEMORY_NO_DATA: &CStr = c"IDS_AUTOFILL_AT_MEMORY_NO_DATA";
 
-/// `"IDS_AUTOFILL_AT_MEMORY_AI_DISCLOSURE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_AI_DISCLOSURE: &CStr = c"IDS_AUTOFILL_AT_MEMORY_AI_DISCLOSURE";
-
-/// `"IDS_AUTOFILL_AT_MEMORY_AI_DISCLOSURE_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_AI_DISCLOSURE_LINK: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_AI_DISCLOSURE_LINK";
-
 /// `"IDS_AUTOFILL_AT_MEMORY_NO_CONNECTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AT_MEMORY_NO_CONNECTION: &CStr = c"IDS_AUTOFILL_AT_MEMORY_NO_CONNECTION";
 
 /// `"IDS_AUTOFILL_AT_MEMORY_GENERIC_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AT_MEMORY_GENERIC_ERROR: &CStr = c"IDS_AUTOFILL_AT_MEMORY_GENERIC_ERROR";
-
-/// `"IDS_AUTOFILL_AT_MEMORY_FETCH_ERROR_NOTIFICATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_FETCH_ERROR_NOTIFICATION: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_FETCH_ERROR_NOTIFICATION";
-
-/// `"IDS_AUTOFILL_AT_MEMORY_REAUTH_IN_PROGRESS_ERROR_NOTIFICATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_REAUTH_IN_PROGRESS_ERROR_NOTIFICATION: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_REAUTH_IN_PROGRESS_ERROR_NOTIFICATION";
-
-/// `"IDS_AUTOFILL_AT_MEMORY_SEARCH_AFFORDANCE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_SEARCH_AFFORDANCE_TITLE: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_SEARCH_AFFORDANCE_TITLE";
 
 /// `"IDS_AUTOFILL_AT_MEMORY_SEARCH_AFFORDANCE_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AT_MEMORY_SEARCH_AFFORDANCE_SUBTITLE: &CStr =
@@ -10715,9 +10720,6 @@ pub const IDS_AUTOFILL_AT_MEMORY_SEARCH_AFFORDANCE_SUBTITLE: &CStr =
 /// `"IDS_AUTOFILL_AT_MEMORY_SEARCH_RESULTS_A11Y_ANNOUNCEMENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AT_MEMORY_SEARCH_RESULTS_A11Y_ANNOUNCEMENT: &CStr =
     c"IDS_AUTOFILL_AT_MEMORY_SEARCH_RESULTS_A11Y_ANNOUNCEMENT";
-
-/// `"IDS_AUTOFILL_AT_MEMORY_FETCHING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_FETCHING: &CStr = c"IDS_AUTOFILL_AT_MEMORY_FETCHING";
 
 /// `"IDS_AUTOFILL_AT_MEMORY_FETCHING_FINDING_INFO_WITH_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AT_MEMORY_FETCHING_FINDING_INFO_WITH_GEMINI: &CStr =
@@ -10747,38 +10749,8 @@ pub const IDS_AUTOFILL_AT_MEMORY_UNSUPPORTED_QUERY_DESCRIPTION: &CStr =
 pub const IDS_AUTOFILL_AT_MEMORY_PREVIOUSLY_FILLED: &CStr =
     c"IDS_AUTOFILL_AT_MEMORY_PREVIOUSLY_FILLED";
 
-/// `"IDS_AUTOFILL_AT_MEMORY_YOUR_SAVED_AUTOFILL_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_YOUR_SAVED_AUTOFILL_INFO: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_YOUR_SAVED_AUTOFILL_INFO";
-
-/// `"IDS_AT_MEMORY_NOTICE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AT_MEMORY_NOTICE_TEXT: &CStr = c"IDS_AT_MEMORY_NOTICE_TEXT";
-
-/// `"IDS_AT_MEMORY_NOTICE_TEXT_NO_LOGGING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AT_MEMORY_NOTICE_TEXT_NO_LOGGING: &CStr = c"IDS_AT_MEMORY_NOTICE_TEXT_NO_LOGGING";
-
-/// `"IDS_AT_MEMORY_NOTICE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AT_MEMORY_NOTICE_TITLE: &CStr = c"IDS_AT_MEMORY_NOTICE_TITLE";
-
-/// `"IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_ORDER_NUMBER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_ORDER_NUMBER: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_ORDER_NUMBER";
-
-/// `"IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_FLIGHT_CONFIRMATION_CODE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_FLIGHT_CONFIRMATION_CODE: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_FLIGHT_CONFIRMATION_CODE";
-
-/// `"IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_TRACKING_NUMBER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_TRACKING_NUMBER: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_TRACKING_NUMBER";
-
-/// `"IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_HOTEL_ADDRESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_HOTEL_ADDRESS: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_ZERO_STATE_SUBTITLE_HOTEL_ADDRESS";
-
-/// `"IDS_AUTOFILL_AT_MEMORY_SUGGESTION_SOURCE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_SUGGESTION_SOURCE_TEXT: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_SUGGESTION_SOURCE_TEXT";
+/// `"IDS_AUTOFILL_AT_MEMORY_YOUR_SAVED_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_AT_MEMORY_YOUR_SAVED_INFO: &CStr = c"IDS_AUTOFILL_AT_MEMORY_YOUR_SAVED_INFO";
 
 /// `"IDS_AUTOFILL_AI_SUGGESTED_BY_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_SUGGESTED_BY_GEMINI: &CStr = c"IDS_AUTOFILL_AI_SUGGESTED_BY_GEMINI";
@@ -10786,6 +10758,18 @@ pub const IDS_AUTOFILL_AI_SUGGESTED_BY_GEMINI: &CStr = c"IDS_AUTOFILL_AI_SUGGEST
 /// `"IDS_AUTOFILL_AI_SUGGESTED_BY_GEMINI_WITH_SOURCES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_SUGGESTED_BY_GEMINI_WITH_SOURCES: &CStr =
     c"IDS_AUTOFILL_AI_SUGGESTED_BY_GEMINI_WITH_SOURCES";
+
+/// `"IDS_AUTOFILL_AI_SUGGESTED_BY_GEMINI_MORE_SOURCES_SUFFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_AI_SUGGESTED_BY_GEMINI_MORE_SOURCES_SUFFIX: &CStr =
+    c"IDS_AUTOFILL_AI_SUGGESTED_BY_GEMINI_MORE_SOURCES_SUFFIX";
+
+/// `"IDS_AUTOFILL_AI_SOURCE_ATTRIBUTION_LINK_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_AI_SOURCE_ATTRIBUTION_LINK_A11Y_LABEL: &CStr =
+    c"IDS_AUTOFILL_AI_SOURCE_ATTRIBUTION_LINK_A11Y_LABEL";
+
+/// `"IDS_AUTOFILL_AI_SOURCE_ATTRIBUTION_A11Y_INSTRUCTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_AI_SOURCE_ATTRIBUTION_A11Y_INSTRUCTIONS: &CStr =
+    c"IDS_AUTOFILL_AI_SOURCE_ATTRIBUTION_A11Y_INSTRUCTIONS";
 
 /// `"IDS_AUTOFILL_AI_SOURCE_APP_PHOTOS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_SOURCE_APP_PHOTOS: &CStr = c"IDS_AUTOFILL_AI_SOURCE_APP_PHOTOS";
@@ -10795,10 +10779,6 @@ pub const IDS_AUTOFILL_AI_SOURCE_APP_GMAIL: &CStr = c"IDS_AUTOFILL_AI_SOURCE_APP
 
 /// `"IDS_AUTOFILL_AI_REMOVE_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_REMOVE_INFO: &CStr = c"IDS_AUTOFILL_AI_REMOVE_INFO";
-
-/// `"IDS_AUTOFILL_AT_MEMORY_MANAGE_CONTACT_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AT_MEMORY_MANAGE_CONTACT_INFO: &CStr =
-    c"IDS_AUTOFILL_AT_MEMORY_MANAGE_CONTACT_INFO";
 
 /// `"IDS_AUTOFILL_ADDRESS_EDIT_DIALOG_HISPANIC_MUNICIPIO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_ADDRESS_EDIT_DIALOG_HISPANIC_MUNICIPIO: &CStr =
@@ -11061,10 +11041,6 @@ pub const IDS_AUTOFILL_AI_ORDER_MERCHANT_DOMAIN_ATTRIBUTE_NAME: &CStr =
 pub const IDS_AUTOFILL_AI_ORDER_PRODUCT_NAMES_ATTRIBUTE_NAME: &CStr =
     c"IDS_AUTOFILL_AI_ORDER_PRODUCT_NAMES_ATTRIBUTE_NAME";
 
-/// `"IDS_AUTOFILL_AI_ORDER_GRAND_TOTAL_ATTRIBUTE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_ORDER_GRAND_TOTAL_ATTRIBUTE_NAME: &CStr =
-    c"IDS_AUTOFILL_AI_ORDER_GRAND_TOTAL_ATTRIBUTE_NAME";
-
 /// `"IDS_AUTOFILL_AI_SHIPMENT_TRACKING_NUMBER_ATTRIBUTE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_SHIPMENT_TRACKING_NUMBER_ATTRIBUTE_NAME: &CStr =
     c"IDS_AUTOFILL_AI_SHIPMENT_TRACKING_NUMBER_ATTRIBUTE_NAME";
@@ -11093,18 +11069,6 @@ pub const IDS_AUTOFILL_AI_SHIPMENT_MERCHANT_NAME_ATTRIBUTE_NAME: &CStr =
 pub const IDS_AUTOFILL_AI_SHIPMENT_PRODUCT_NAMES_ATTRIBUTE_NAME: &CStr =
     c"IDS_AUTOFILL_AI_SHIPMENT_PRODUCT_NAMES_ATTRIBUTE_NAME";
 
-/// `"IDS_AUTOFILL_AI_SHIPMENT_DELIVERY_ADDRESS_ATTRIBUTE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_SHIPMENT_DELIVERY_ADDRESS_ATTRIBUTE_NAME: &CStr =
-    c"IDS_AUTOFILL_AI_SHIPMENT_DELIVERY_ADDRESS_ATTRIBUTE_NAME";
-
-/// `"IDS_AUTOFILL_AI_SHIPMENT_ESTIMATED_DELIVERY_DATE_ATTRIBUTE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_SHIPMENT_ESTIMATED_DELIVERY_DATE_ATTRIBUTE_NAME: &CStr =
-    c"IDS_AUTOFILL_AI_SHIPMENT_ESTIMATED_DELIVERY_DATE_ATTRIBUTE_NAME";
-
-/// `"IDS_AUTOFILL_AI_SHIPMENT_ASSOCIATED_ORDER_ID_ATTRIBUTE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_SHIPMENT_ASSOCIATED_ORDER_ID_ATTRIBUTE_NAME: &CStr =
-    c"IDS_AUTOFILL_AI_SHIPMENT_ASSOCIATED_ORDER_ID_ATTRIBUTE_NAME";
-
 /// `"IDS_AUTOFILL_AI_FLIGHT_RESERVATION_FLIGHT_NUMBER_ATTRIBUTE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_FLIGHT_RESERVATION_FLIGHT_NUMBER_ATTRIBUTE_NAME: &CStr =
     c"IDS_AUTOFILL_AI_FLIGHT_RESERVATION_FLIGHT_NUMBER_ATTRIBUTE_NAME";
@@ -11132,10 +11096,6 @@ pub const IDS_AUTOFILL_AI_FLIGHT_RESERVATION_ARRIVAL_AIRPORT_ATTRIBUTE_NAME: &CS
 /// `"IDS_AUTOFILL_AI_FLIGHT_RESERVATION_DEPARTURE_DATE_ATTRIBUTE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_FLIGHT_RESERVATION_DEPARTURE_DATE_ATTRIBUTE_NAME: &CStr =
     c"IDS_AUTOFILL_AI_FLIGHT_RESERVATION_DEPARTURE_DATE_ATTRIBUTE_NAME";
-
-/// `"IDS_AUTOFILL_AI_FLIGHT_RESERVATION_ARRIVAL_DATE_ATTRIBUTE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_FLIGHT_RESERVATION_ARRIVAL_DATE_ATTRIBUTE_NAME: &CStr =
-    c"IDS_AUTOFILL_AI_FLIGHT_RESERVATION_ARRIVAL_DATE_ATTRIBUTE_NAME";
 
 /// `"IDS_AUTOFILL_AI_DRIVERS_LICENSE_NAME_ATTRIBUTE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_DRIVERS_LICENSE_NAME_ATTRIBUTE_NAME: &CStr =
@@ -11285,23 +11245,19 @@ pub const IDS_AUTOFILL_PREDICTION_IMPROVEMENTS_SAVE_DIALOG_SAVE_BUTTON: &CStr =
 pub const IDS_AUTOFILL_PREDICTION_IMPROVEMENTS_UPDATE_DIALOG_UPDATE_BUTTON: &CStr =
     c"IDS_AUTOFILL_PREDICTION_IMPROVEMENTS_UPDATE_DIALOG_UPDATE_BUTTON";
 
-/// `"IDS_AUTOFILL_AI_OPT_IN_IPH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_OPT_IN_IPH_TITLE: &CStr = c"IDS_AUTOFILL_AI_OPT_IN_IPH_TITLE";
-
-/// `"IDS_AUTOFILL_AI_OPT_IN_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_OPT_IN_IPH_BODY: &CStr = c"IDS_AUTOFILL_AI_OPT_IN_IPH_BODY";
-
-/// `"IDS_AUTOFILL_AI_OPT_IN_IPH_TURN_ON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_OPT_IN_IPH_TURN_ON: &CStr = c"IDS_AUTOFILL_AI_OPT_IN_IPH_TURN_ON";
-
-/// `"IDS_AUTOFILL_AI_OPT_IN_IPH_MAYBE_LATER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_OPT_IN_IPH_MAYBE_LATER: &CStr = c"IDS_AUTOFILL_AI_OPT_IN_IPH_MAYBE_LATER";
-
 /// `"IDS_AUTOFILL_AI_VALUABLES_IPH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_VALUABLES_IPH_TITLE: &CStr = c"IDS_AUTOFILL_AI_VALUABLES_IPH_TITLE";
 
 /// `"IDS_AUTOFILL_AI_VALUABLES_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_VALUABLES_IPH_BODY: &CStr = c"IDS_AUTOFILL_AI_VALUABLES_IPH_BODY";
+
+/// `"IDS_AUTOFILL_AI_SPII_DISCLAIMER_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_AI_SPII_DISCLAIMER_IPH_BODY: &CStr =
+    c"IDS_AUTOFILL_AI_SPII_DISCLAIMER_IPH_BODY";
+
+/// `"IDS_AUTOFILL_AI_SPII_DISCLAIMER_IPH_BODY_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_AI_SPII_DISCLAIMER_IPH_BODY_SCREENREADER: &CStr =
+    c"IDS_AUTOFILL_AI_SPII_DISCLAIMER_IPH_BODY_SCREENREADER";
 
 /// `"IDS_AUTOFILL_GOOGLE_WALLET_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_GOOGLE_WALLET_TITLE: &CStr = c"IDS_AUTOFILL_GOOGLE_WALLET_TITLE";
@@ -11314,9 +11270,19 @@ pub const IDS_AUTOFILL_AI_UPDATE_ENTITY_TO_WALLET_DIALOG_SUBTITLE: &CStr =
 pub const IDS_AUTOFILL_AI_SAVE_ENTITY_TO_WALLET_DIALOG_SUBTITLE_NEW: &CStr =
     c"IDS_AUTOFILL_AI_SAVE_ENTITY_TO_WALLET_DIALOG_SUBTITLE_NEW";
 
-/// `"IDS_AUTOFILL_AI_SAVE_ENTITY_TO_WALLET_DIALOG_SUBTITLE_BRANDED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_SAVE_ENTITY_TO_WALLET_DIALOG_SUBTITLE_BRANDED: &CStr =
-    c"IDS_AUTOFILL_AI_SAVE_ENTITY_TO_WALLET_DIALOG_SUBTITLE_BRANDED";
+/// `"IDS_AUTOFILL_AI_SAVE_ENTITY_TO_WALLET_DIALOG_SUBTITLE_PRIVATE_PASS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_AI_SAVE_ENTITY_TO_WALLET_DIALOG_SUBTITLE_PRIVATE_PASS: &CStr =
+    c"IDS_AUTOFILL_AI_SAVE_ENTITY_TO_WALLET_DIALOG_SUBTITLE_PRIVATE_PASS";
+
+/// `"IDS_AUTOFILL_HOW_THIS_INFO_IS_USED_ACROSS_GOOGLE_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_HOW_THIS_INFO_IS_USED_ACROSS_GOOGLE_LINK: &CStr =
+    c"IDS_AUTOFILL_HOW_THIS_INFO_IS_USED_ACROSS_GOOGLE_LINK";
+
+/// `"IDS_AUTOFILL_PRIVACY_POLICY_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_PRIVACY_POLICY_LINK: &CStr = c"IDS_AUTOFILL_PRIVACY_POLICY_LINK";
+
+/// `"IDS_AUTOFILL_MANAGE_YOUR_INFO_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_MANAGE_YOUR_INFO_LINK: &CStr = c"IDS_AUTOFILL_MANAGE_YOUR_INFO_LINK";
 
 /// `"IDS_AUTOFILL_AI_SAVE_DRIVERS_LICENSE_ENTITY_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_SAVE_DRIVERS_LICENSE_ENTITY_DIALOG_TITLE: &CStr =
@@ -11526,17 +11492,6 @@ pub const IDS_AUTOFILL_AI_UPDATE_ENTITY_DIALOG_SUBTITLE: &CStr =
 pub const IDS_AUTOFILL_AI_SAVE_ENTITY_DIALOG_SUBTITLE: &CStr =
     c"IDS_AUTOFILL_AI_SAVE_ENTITY_DIALOG_SUBTITLE";
 
-/// `"IDS_AUTOFILL_AI_SAVE_ENTITY_TO_WALLET_DIALOG_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_SAVE_ENTITY_TO_WALLET_DIALOG_SUBTITLE: &CStr =
-    c"IDS_AUTOFILL_AI_SAVE_ENTITY_TO_WALLET_DIALOG_SUBTITLE";
-
-/// `"IDS_AUTOFILL_MANAGE_YOUR_INFO_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_MANAGE_YOUR_INFO_LINK: &CStr = c"IDS_AUTOFILL_MANAGE_YOUR_INFO_LINK";
-
-/// `"IDS_AUTOFILL_MANAGE_YOUR_WALLET_SETTINGS_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_MANAGE_YOUR_WALLET_SETTINGS_LINK: &CStr =
-    c"IDS_AUTOFILL_MANAGE_YOUR_WALLET_SETTINGS_LINK";
-
 /// `"IDS_AUTOFILL_AI_UPDATE_ENTITY_DIALOG_UPDATED_ATTRIBUTE_ACCESSIBLE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_UPDATE_ENTITY_DIALOG_UPDATED_ATTRIBUTE_ACCESSIBLE_NAME: &CStr =
     c"IDS_AUTOFILL_AI_UPDATE_ENTITY_DIALOG_UPDATED_ATTRIBUTE_ACCESSIBLE_NAME";
@@ -11621,36 +11576,9 @@ pub const IDS_AUTOFILL_AI_PRIVATE_INFERENCE_NOTICE_PRIMARY_BUTTON_TEXT: &CStr =
 pub const IDS_AUTOFILL_AI_PRIVATE_INFERENCE_NOTICE_PRIMARY_BUTTON_A11Y_LABEL: &CStr =
     c"IDS_AUTOFILL_AI_PRIVATE_INFERENCE_NOTICE_PRIMARY_BUTTON_A11Y_LABEL";
 
-/// `"IDS_AUTOFILL_AI_FFR_WHEN_ON_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_FFR_WHEN_ON_TITLE: &CStr = c"IDS_AUTOFILL_AI_FFR_WHEN_ON_TITLE";
-
-/// `"IDS_AUTOFILL_AI_FFR_WHEN_ON_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_FFR_WHEN_ON_DESCRIPTION: &CStr =
-    c"IDS_AUTOFILL_AI_FFR_WHEN_ON_DESCRIPTION";
-
-/// `"IDS_AUTOFILL_AI_FFR_CONSIDER_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_FFR_CONSIDER_DESCRIPTION: &CStr =
-    c"IDS_AUTOFILL_AI_FFR_CONSIDER_DESCRIPTION";
-
-/// `"IDS_AUTOFILL_AI_FFR_CONSIDER_LEARN_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTOFILL_AI_FFR_CONSIDER_LEARN_MORE: &CStr =
-    c"IDS_AUTOFILL_AI_FFR_CONSIDER_LEARN_MORE";
-
 /// `"IDS_SETTINGS_AUTOFILL_AI_AUTHENTICATION_TOGGLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_AUTOFILL_AI_AUTHENTICATION_TOGGLE_TITLE: &CStr =
     c"IDS_SETTINGS_AUTOFILL_AI_AUTHENTICATION_TOGGLE_TITLE";
-
-/// `"IDS_AT_MEMORY_PROMO_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AT_MEMORY_PROMO_TITLE: &CStr = c"IDS_AT_MEMORY_PROMO_TITLE";
-
-/// `"IDS_AT_MEMORY_PROMO_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AT_MEMORY_PROMO_DESCRIPTION: &CStr = c"IDS_AT_MEMORY_PROMO_DESCRIPTION";
-
-/// `"IDS_AT_MEMORY_PROMO_LEARN_MORE_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AT_MEMORY_PROMO_LEARN_MORE_BUTTON: &CStr = c"IDS_AT_MEMORY_PROMO_LEARN_MORE_BUTTON";
-
-/// `"IDS_AT_MEMORY_PROMO_GOT_IT_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AT_MEMORY_PROMO_GOT_IT_BUTTON: &CStr = c"IDS_AT_MEMORY_PROMO_GOT_IT_BUTTON";
 
 /// `"IDS_SETTINGS_AUTOFILL_AI_AUTHENTICATION_TOGGLE_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_AUTOFILL_AI_AUTHENTICATION_TOGGLE_SUBTITLE: &CStr =
@@ -11755,6 +11683,10 @@ pub const IDS_AUTOFILL_POPUP_PERSONAL_CONTEXT_NOTICE_OK_BUTTON: &CStr =
 /// `"IDS_AUTOFILL_POPUP_PERSONAL_CONTEXT_NOTICE_OK_BUTTON_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_POPUP_PERSONAL_CONTEXT_NOTICE_OK_BUTTON_A11Y_LABEL: &CStr =
     c"IDS_AUTOFILL_POPUP_PERSONAL_CONTEXT_NOTICE_OK_BUTTON_A11Y_LABEL";
+
+/// `"IDS_AUTOFILL_POPUP_NOTICE_A11Y_INSTRUCTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AUTOFILL_POPUP_NOTICE_A11Y_INSTRUCTIONS: &CStr =
+    c"IDS_AUTOFILL_POPUP_NOTICE_A11Y_INSTRUCTIONS";
 
 /// `"IDS_AUTOFILL_AI_PRIVATE_INFERENCE_NOTICE_LINK_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTOFILL_AI_PRIVATE_INFERENCE_NOTICE_LINK_TEXT: &CStr =
@@ -11934,6 +11866,12 @@ pub const IDS_DEL_PASSWORDS_AND_SIGNIN_DATA_COUNTER_COMBINATION: &CStr =
 /// `"IDS_DEL_SITE_SETTINGS_COUNTER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEL_SITE_SETTINGS_COUNTER: &CStr = c"IDS_DEL_SITE_SETTINGS_COUNTER";
 
+/// `"IDS_DEL_SKILLS_COUNTER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DEL_SKILLS_COUNTER: &CStr = c"IDS_DEL_SKILLS_COUNTER";
+
+/// `"IDS_DEL_SKILLS_COUNTER_SYNCED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DEL_SKILLS_COUNTER_SYNCED: &CStr = c"IDS_DEL_SKILLS_COUNTER_SYNCED";
+
 /// `"IDS_DEL_AUTOFILL_COUNTER_EMPTY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEL_AUTOFILL_COUNTER_EMPTY: &CStr = c"IDS_DEL_AUTOFILL_COUNTER_EMPTY";
 
@@ -11944,42 +11882,17 @@ pub const IDS_DEL_AUTOFILL_COUNTER_PAYMENT_METHODS: &CStr =
 /// `"IDS_DEL_AUTOFILL_COUNTER_ADDRESSES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEL_AUTOFILL_COUNTER_ADDRESSES: &CStr = c"IDS_DEL_AUTOFILL_COUNTER_ADDRESSES";
 
-/// `"IDS_DEL_AUTOFILL_COUNTER_SUGGESTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEL_AUTOFILL_COUNTER_SUGGESTIONS: &CStr = c"IDS_DEL_AUTOFILL_COUNTER_SUGGESTIONS";
+/// `"IDS_DEL_AUTOFILL_COUNTER_OTHER_DATA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DEL_AUTOFILL_COUNTER_OTHER_DATA: &CStr = c"IDS_DEL_AUTOFILL_COUNTER_OTHER_DATA";
 
-/// `"IDS_DEL_AUTOFILL_COUNTER_USER_ANNOTATION_ENTRIES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEL_AUTOFILL_COUNTER_USER_ANNOTATION_ENTRIES: &CStr =
-    c"IDS_DEL_AUTOFILL_COUNTER_USER_ANNOTATION_ENTRIES";
-
-/// `"IDS_DEL_AUTOFILL_COUNTER_SUGGESTIONS_LONG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEL_AUTOFILL_COUNTER_SUGGESTIONS_LONG: &CStr =
-    c"IDS_DEL_AUTOFILL_COUNTER_SUGGESTIONS_LONG";
-
-/// `"IDS_DEL_AUTOFILL_COUNTER_SUGGESTIONS_SHORT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEL_AUTOFILL_COUNTER_SUGGESTIONS_SHORT: &CStr =
-    c"IDS_DEL_AUTOFILL_COUNTER_SUGGESTIONS_SHORT";
-
-/// `"IDS_DEL_AUTOFILL_COUNTER_ONE_TYPE_SYNCED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEL_AUTOFILL_COUNTER_ONE_TYPE_SYNCED: &CStr =
-    c"IDS_DEL_AUTOFILL_COUNTER_ONE_TYPE_SYNCED";
+/// `"IDS_DEL_AUTOFILL_COUNTER_AND_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DEL_AUTOFILL_COUNTER_AND_MORE: &CStr = c"IDS_DEL_AUTOFILL_COUNTER_AND_MORE";
 
 /// `"IDS_DEL_AUTOFILL_COUNTER_TWO_TYPES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEL_AUTOFILL_COUNTER_TWO_TYPES: &CStr = c"IDS_DEL_AUTOFILL_COUNTER_TWO_TYPES";
 
-/// `"IDS_DEL_AUTOFILL_COUNTER_TWO_TYPES_SYNCED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEL_AUTOFILL_COUNTER_TWO_TYPES_SYNCED: &CStr =
-    c"IDS_DEL_AUTOFILL_COUNTER_TWO_TYPES_SYNCED";
-
 /// `"IDS_DEL_AUTOFILL_COUNTER_THREE_TYPES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEL_AUTOFILL_COUNTER_THREE_TYPES: &CStr = c"IDS_DEL_AUTOFILL_COUNTER_THREE_TYPES";
-
-/// `"IDS_DEL_AUTOFILL_COUNTER_THREE_TYPES_SYNCED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEL_AUTOFILL_COUNTER_THREE_TYPES_SYNCED: &CStr =
-    c"IDS_DEL_AUTOFILL_COUNTER_THREE_TYPES_SYNCED";
-
-/// `"IDS_DEL_AUTOFILL_SYNCABLE_NON_SYNCABLE_COMBINATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEL_AUTOFILL_SYNCABLE_NON_SYNCABLE_COMBINATION: &CStr =
-    c"IDS_DEL_AUTOFILL_SYNCABLE_NON_SYNCABLE_COMBINATION";
 
 /// `"IDS_DEL_COOKIES_COUNTER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEL_COOKIES_COUNTER: &CStr = c"IDS_DEL_COOKIES_COUNTER";
@@ -12352,22 +12265,6 @@ pub const IDS_PRICE_TRACKING_DESCRIPTION_TRACKED: &CStr = c"IDS_PRICE_TRACKING_D
 /// `"IDS_PRICE_HISTORY_TITLE_WITH_VARIANTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PRICE_HISTORY_TITLE_WITH_VARIANTS: &CStr = c"IDS_PRICE_HISTORY_TITLE_WITH_VARIANTS";
 
-/// `"IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_TITLE: &CStr =
-    c"IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_TITLE";
-
-/// `"IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_MESSAGE: &CStr =
-    c"IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_MESSAGE";
-
-/// `"IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_CLOSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_CLOSE: &CStr =
-    c"IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_CLOSE";
-
-/// `"IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_REDIRECT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_REDIRECT: &CStr =
-    c"IDS_IOS_PRICE_INSIGHTS_PRICE_TRACK_PERMISSION_REDIRECT_ALERT_REDIRECT";
-
 /// `"IDS_PRICE_INSIGHTS_UNTRACK_SNACKBAR_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PRICE_INSIGHTS_UNTRACK_SNACKBAR_MESSAGE: &CStr =
     c"IDS_PRICE_INSIGHTS_UNTRACK_SNACKBAR_MESSAGE";
@@ -12707,102 +12604,6 @@ pub const IDS_HTTP_POST_WARNING: &CStr = c"IDS_HTTP_POST_WARNING";
 /// `"IDS_HTTP_POST_WARNING_RESEND"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HTTP_POST_WARNING_RESEND: &CStr = c"IDS_HTTP_POST_WARNING_RESEND";
 
-/// `"IDS_DOM_DISTILLER_JAVASCRIPT_DISABLED_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_JAVASCRIPT_DISABLED_CONTENT: &CStr =
-    c"IDS_DOM_DISTILLER_JAVASCRIPT_DISABLED_CONTENT";
-
-/// `"IDS_DOM_DISTILLER_WEBUI_ENTRY_URL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_WEBUI_ENTRY_URL: &CStr = c"IDS_DOM_DISTILLER_WEBUI_ENTRY_URL";
-
-/// `"IDS_DOM_DISTILLER_WEBUI_ENTRY_ADD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_WEBUI_ENTRY_ADD: &CStr = c"IDS_DOM_DISTILLER_WEBUI_ENTRY_ADD";
-
-/// `"IDS_DOM_DISTILLER_WEBUI_ENTRY_ADD_FAILED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_WEBUI_ENTRY_ADD_FAILED: &CStr =
-    c"IDS_DOM_DISTILLER_WEBUI_ENTRY_ADD_FAILED";
-
-/// `"IDS_DOM_DISTILLER_WEBUI_VIEW_URL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_WEBUI_VIEW_URL: &CStr = c"IDS_DOM_DISTILLER_WEBUI_VIEW_URL";
-
-/// `"IDS_DOM_DISTILLER_WEBUI_VIEW_URL_FAILED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_WEBUI_VIEW_URL_FAILED: &CStr =
-    c"IDS_DOM_DISTILLER_WEBUI_VIEW_URL_FAILED";
-
-/// `"IDS_DOM_DISTILLER_WEBUI_REFRESH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_WEBUI_REFRESH: &CStr = c"IDS_DOM_DISTILLER_WEBUI_REFRESH";
-
-/// `"IDS_DOM_DISTILLER_WEBUI_FETCHING_ENTRIES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_WEBUI_FETCHING_ENTRIES: &CStr =
-    c"IDS_DOM_DISTILLER_WEBUI_FETCHING_ENTRIES";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_TITLE: &CStr =
-    c"IDS_DOM_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_TITLE";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_CONTENT: &CStr =
-    c"IDS_DOM_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_CONTENT";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_LOADING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_LOADING_TITLE: &CStr = c"IDS_DOM_DISTILLER_VIEWER_LOADING_TITLE";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_CUSTOMIZE_APPEARANCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_CUSTOMIZE_APPEARANCE: &CStr =
-    c"IDS_DOM_DISTILLER_VIEWER_CUSTOMIZE_APPEARANCE";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_FONT_STYLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_FONT_STYLE: &CStr = c"IDS_DOM_DISTILLER_VIEWER_FONT_STYLE";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_SANS_SERIF_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_SANS_SERIF_FONT: &CStr =
-    c"IDS_DOM_DISTILLER_VIEWER_SANS_SERIF_FONT";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_SERIF_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_SERIF_FONT: &CStr = c"IDS_DOM_DISTILLER_VIEWER_SERIF_FONT";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_MONOSPACE_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_MONOSPACE_FONT: &CStr =
-    c"IDS_DOM_DISTILLER_VIEWER_MONOSPACE_FONT";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR: &CStr = c"IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR_LIGHT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR_LIGHT: &CStr =
-    c"IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR_LIGHT";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR_SEPIA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR_SEPIA: &CStr =
-    c"IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR_SEPIA";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR_DARK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR_DARK: &CStr =
-    c"IDS_DOM_DISTILLER_VIEWER_PAGE_COLOR_DARK";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_FONT_SIZE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_FONT_SIZE: &CStr = c"IDS_DOM_DISTILLER_VIEWER_FONT_SIZE";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_FONT_SIZE_SMALL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_FONT_SIZE_SMALL: &CStr =
-    c"IDS_DOM_DISTILLER_VIEWER_FONT_SIZE_SMALL";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_FONT_SIZE_LARGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_FONT_SIZE_LARGE: &CStr =
-    c"IDS_DOM_DISTILLER_VIEWER_FONT_SIZE_LARGE";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_CLOSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_CLOSE: &CStr = c"IDS_DOM_DISTILLER_VIEWER_CLOSE";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_NO_DATA_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_NO_DATA_CONTENT: &CStr =
-    c"IDS_DOM_DISTILLER_VIEWER_NO_DATA_CONTENT";
-
-/// `"IDS_DOM_DISTILLER_WEBUI_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_WEBUI_TITLE: &CStr = c"IDS_DOM_DISTILLER_WEBUI_TITLE";
-
-/// `"IDS_DOM_DISTILLER_VIEWER_TITLE_SUFFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOM_DISTILLER_VIEWER_TITLE_SUFFIX: &CStr = c"IDS_DOM_DISTILLER_VIEWER_TITLE_SUFFIX";
-
 /// `"IDS_ENTERPRISE_COPY_PREVENTION_MISSING_LIST_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_COPY_PREVENTION_MISSING_LIST_ERROR: &CStr =
     c"IDS_ENTERPRISE_COPY_PREVENTION_MISSING_LIST_ERROR";
@@ -12901,6 +12702,14 @@ pub const IDS_DATA_CONTROLS_SHARE_WARN_CANCEL_BUTTON: &CStr =
 pub const IDS_DATA_CONTROLS_BLOCKED_LABEL_WITH_DOMAIN: &CStr =
     c"IDS_DATA_CONTROLS_BLOCKED_LABEL_WITH_DOMAIN";
 
+/// `"IDS_ENTERPRISE_CONTENT_ANALYSIS_COPY_WARN_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ENTERPRISE_CONTENT_ANALYSIS_COPY_WARN_TITLE: &CStr =
+    c"IDS_ENTERPRISE_CONTENT_ANALYSIS_COPY_WARN_TITLE";
+
+/// `"IDS_ENTERPRISE_CONTENT_ANALYSIS_DOWNLOAD_WARN_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ENTERPRISE_CONTENT_ANALYSIS_DOWNLOAD_WARN_TITLE: &CStr =
+    c"IDS_ENTERPRISE_CONTENT_ANALYSIS_DOWNLOAD_WARN_TITLE";
+
 /// `"IDS_ENTERPRISE_CONTENT_ANALYSIS_PASTE_BLOCKED_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_CONTENT_ANALYSIS_PASTE_BLOCKED_MESSAGE: &CStr =
     c"IDS_ENTERPRISE_CONTENT_ANALYSIS_PASTE_BLOCKED_MESSAGE";
@@ -12916,6 +12725,18 @@ pub const IDS_ENTERPRISE_CONTENT_ANALYSIS_PASTE_WARN_LABEL: &CStr =
 /// `"IDS_ENTERPRISE_CONTENT_ANALYSIS_PASTE_WARN_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_CONTENT_ANALYSIS_PASTE_WARN_TITLE: &CStr =
     c"IDS_ENTERPRISE_CONTENT_ANALYSIS_PASTE_WARN_TITLE";
+
+/// `"IDS_ENTERPRISE_CONTENT_ANALYSIS_PENDING_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ENTERPRISE_CONTENT_ANALYSIS_PENDING_MESSAGE: &CStr =
+    c"IDS_ENTERPRISE_CONTENT_ANALYSIS_PENDING_MESSAGE";
+
+/// `"IDS_ENTERPRISE_CONTENT_ANALYSIS_PRINT_WARN_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ENTERPRISE_CONTENT_ANALYSIS_PRINT_WARN_TITLE: &CStr =
+    c"IDS_ENTERPRISE_CONTENT_ANALYSIS_PRINT_WARN_TITLE";
+
+/// `"IDS_ENTERPRISE_CONTENT_ANALYSIS_UPLOAD_WARN_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ENTERPRISE_CONTENT_ANALYSIS_UPLOAD_WARN_TITLE: &CStr =
+    c"IDS_ENTERPRISE_CONTENT_ANALYSIS_UPLOAD_WARN_TITLE";
 
 /// `"IDS_ENTERPRISE_PROXY_OTHER_ERROR_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_PROXY_OTHER_ERROR_HEADING: &CStr =
@@ -13123,6 +12944,14 @@ pub const IDS_ERRORPAGES_SUMMARY_NETWORK_ACCESS_DENIED: &CStr =
 /// `"IDS_ERRORPAGES_SUMMARY_PROXY_CONNECTION_FAILED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ERRORPAGES_SUMMARY_PROXY_CONNECTION_FAILED: &CStr =
     c"IDS_ERRORPAGES_SUMMARY_PROXY_CONNECTION_FAILED";
+
+/// `"IDS_ERRORPAGES_SUMMARY_TUNNEL_CONNECTION_FAILED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ERRORPAGES_SUMMARY_TUNNEL_CONNECTION_FAILED: &CStr =
+    c"IDS_ERRORPAGES_SUMMARY_TUNNEL_CONNECTION_FAILED";
+
+/// `"IDS_ERRORPAGES_SUMMARY_PROXY_CERTIFICATE_INVALID"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ERRORPAGES_SUMMARY_PROXY_CERTIFICATE_INVALID: &CStr =
+    c"IDS_ERRORPAGES_SUMMARY_PROXY_CERTIFICATE_INVALID";
 
 /// `"IDS_ERRORPAGES_SUMMARY_CACHE_READ_FAILURE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ERRORPAGES_SUMMARY_CACHE_READ_FAILURE: &CStr =
@@ -13352,8 +13181,19 @@ pub const IDS_FIND_IN_PAGE_PREVIOUS_TOOLTIP: &CStr = c"IDS_FIND_IN_PAGE_PREVIOUS
 /// `"IDS_FIND_IN_PAGE_NEXT_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FIND_IN_PAGE_NEXT_TOOLTIP: &CStr = c"IDS_FIND_IN_PAGE_NEXT_TOOLTIP";
 
+/// `"IDS_FIND_IN_PAGE_PREVIOUS_OUTSIDE_VIEWPORT_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_FIND_IN_PAGE_PREVIOUS_OUTSIDE_VIEWPORT_TOOLTIP: &CStr =
+    c"IDS_FIND_IN_PAGE_PREVIOUS_OUTSIDE_VIEWPORT_TOOLTIP";
+
+/// `"IDS_FIND_IN_PAGE_NEXT_OUTSIDE_VIEWPORT_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_FIND_IN_PAGE_NEXT_OUTSIDE_VIEWPORT_TOOLTIP: &CStr =
+    c"IDS_FIND_IN_PAGE_NEXT_OUTSIDE_VIEWPORT_TOOLTIP";
+
 /// `"IDS_FIND_IN_PAGE_CLOSE_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FIND_IN_PAGE_CLOSE_TOOLTIP: &CStr = c"IDS_FIND_IN_PAGE_CLOSE_TOOLTIP";
+
+/// `"IDS_FIND_IN_PAGE_MATCH_CASE_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_FIND_IN_PAGE_MATCH_CASE_TOOLTIP: &CStr = c"IDS_FIND_IN_PAGE_MATCH_CASE_TOOLTIP";
 
 /// `"IDS_FLAGS_UI_SEARCH_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FLAGS_UI_SEARCH_PLACEHOLDER: &CStr = c"IDS_FLAGS_UI_SEARCH_PLACEHOLDER";
@@ -13555,6 +13395,10 @@ pub const IDS_HISTORY_CLUSTERS_DELETE_PRIOR_VISITS_WARNING: &CStr =
 pub const IDS_HISTORY_CLUSTERS_BY_GROUP_TAB_LABEL: &CStr =
     c"IDS_HISTORY_CLUSTERS_BY_GROUP_TAB_LABEL";
 
+/// `"IDS_HISTORY_CLUSTERS_SORT_BY_GROUPS_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_CLUSTERS_SORT_BY_GROUPS_BUTTON_LABEL: &CStr =
+    c"IDS_HISTORY_CLUSTERS_SORT_BY_GROUPS_BUTTON_LABEL";
+
 /// `"IDS_HISTORY_CLUSTERS_BY_DATE_TAB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_CLUSTERS_BY_DATE_TAB_LABEL: &CStr = c"IDS_HISTORY_CLUSTERS_BY_DATE_TAB_LABEL";
 
@@ -13647,6 +13491,9 @@ pub const IDS_HISTORY_CLUSTERS_SHOW_MORE_BUTTON_LABEL: &CStr =
 /// `"IDS_HISTORY_ACTION_MENU_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_ACTION_MENU_DESCRIPTION: &CStr = c"IDS_HISTORY_ACTION_MENU_DESCRIPTION";
 
+/// `"IDS_HISTORY_ACTOR_FILTER_ALL_ACTORS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_ACTOR_FILTER_ALL_ACTORS: &CStr = c"IDS_HISTORY_ACTOR_FILTER_ALL_ACTORS";
+
 /// `"IDS_HISTORY_ACTOR_TASK_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_ACTOR_TASK_TOOLTIP: &CStr = c"IDS_HISTORY_ACTOR_TASK_TOOLTIP";
 
@@ -13670,6 +13517,12 @@ pub const IDS_HISTORY_DELETE_PRIOR_VISITS_WARNING: &CStr =
 /// `"IDS_HISTORY_DELETE_SELECTED_ENTRIES_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_DELETE_SELECTED_ENTRIES_BUTTON: &CStr =
     c"IDS_HISTORY_DELETE_SELECTED_ENTRIES_BUTTON";
+
+/// `"IDS_HISTORY_DEVICE_FILTER_ALL_DEVICES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_DEVICE_FILTER_ALL_DEVICES: &CStr = c"IDS_HISTORY_DEVICE_FILTER_ALL_DEVICES";
+
+/// `"IDS_HISTORY_DEVICE_FILTER_LOCAL_DEVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_DEVICE_FILTER_LOCAL_DEVICE: &CStr = c"IDS_HISTORY_DEVICE_FILTER_LOCAL_DEVICE";
 
 /// `"IDS_HISTORY_ENTRY_ACCESSIBILITY_DELETE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_ENTRY_ACCESSIBILITY_DELETE: &CStr = c"IDS_HISTORY_ENTRY_ACCESSIBILITY_DELETE";
@@ -13704,6 +13557,9 @@ pub const IDS_HISTORY_LOADING: &CStr = c"IDS_HISTORY_LOADING";
 /// `"IDS_HISTORY_MORE_FROM_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_MORE_FROM_SITE: &CStr = c"IDS_HISTORY_MORE_FROM_SITE";
 
+/// `"IDS_HISTORY_NO_MATCHING_RESULTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_NO_MATCHING_RESULTS: &CStr = c"IDS_HISTORY_NO_MATCHING_RESULTS";
+
 /// `"IDS_HISTORY_NO_RESULTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_NO_RESULTS: &CStr = c"IDS_HISTORY_NO_RESULTS";
 
@@ -13726,8 +13582,28 @@ pub const IDS_HISTORY_OTHER_SESSIONS_EXPAND_SESSION: &CStr =
 pub const IDS_HISTORY_OTHER_SESSIONS_HIDE_FOR_NOW: &CStr =
     c"IDS_HISTORY_OTHER_SESSIONS_HIDE_FOR_NOW";
 
+/// `"IDS_HISTORY_OTHER_SESSIONS_MANAGE_DEVICE_TAB_VISIBILITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_OTHER_SESSIONS_MANAGE_DEVICE_TAB_VISIBILITY: &CStr =
+    c"IDS_HISTORY_OTHER_SESSIONS_MANAGE_DEVICE_TAB_VISIBILITY";
+
 /// `"IDS_HISTORY_OTHER_SESSIONS_OPEN_ALL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_OTHER_SESSIONS_OPEN_ALL: &CStr = c"IDS_HISTORY_OTHER_SESSIONS_OPEN_ALL";
+
+/// `"IDS_HISTORY_OTHER_SESSIONS_OPEN_WINDOW_PLURAL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_OTHER_SESSIONS_OPEN_WINDOW_PLURAL: &CStr =
+    c"IDS_HISTORY_OTHER_SESSIONS_OPEN_WINDOW_PLURAL";
+
+/// `"IDS_HISTORY_OTHER_SESSIONS_OPEN_WINDOW_SINGULAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_OTHER_SESSIONS_OPEN_WINDOW_SINGULAR: &CStr =
+    c"IDS_HISTORY_OTHER_SESSIONS_OPEN_WINDOW_SINGULAR";
+
+/// `"IDS_HISTORY_OTHER_SESSIONS_WINDOW_HEADER_SINGULAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_OTHER_SESSIONS_WINDOW_HEADER_SINGULAR: &CStr =
+    c"IDS_HISTORY_OTHER_SESSIONS_WINDOW_HEADER_SINGULAR";
+
+/// `"IDS_HISTORY_OTHER_SESSIONS_WINDOW_HEADER_PLURAL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_OTHER_SESSIONS_WINDOW_HEADER_PLURAL: &CStr =
+    c"IDS_HISTORY_OTHER_SESSIONS_WINDOW_HEADER_PLURAL";
 
 /// `"IDS_HISTORY_REMOVE_BOOKMARK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_REMOVE_BOOKMARK: &CStr = c"IDS_HISTORY_REMOVE_BOOKMARK";
@@ -13750,19 +13626,25 @@ pub const IDS_HISTORY_SEARCH_RESULT: &CStr = c"IDS_HISTORY_SEARCH_RESULT";
 /// `"IDS_HISTORY_SEARCH_RESULTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_SEARCH_RESULTS: &CStr = c"IDS_HISTORY_SEARCH_RESULTS";
 
-/// `"IDS_HISTORY_SEARCH_EXACT_MATCH_RESULT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_SEARCH_EXACT_MATCH_RESULT: &CStr = c"IDS_HISTORY_SEARCH_EXACT_MATCH_RESULT";
+/// `"IDS_HISTORY_TIME_PERIOD_FILTER_ALL_TIME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_TIME_PERIOD_FILTER_ALL_TIME: &CStr =
+    c"IDS_HISTORY_TIME_PERIOD_FILTER_ALL_TIME";
 
-/// `"IDS_HISTORY_SEARCH_EXACT_MATCH_RESULTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_SEARCH_EXACT_MATCH_RESULTS: &CStr = c"IDS_HISTORY_SEARCH_EXACT_MATCH_RESULTS";
+/// `"IDS_HISTORY_TIME_PERIOD_FILTER_YESTERDAY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_TIME_PERIOD_FILTER_YESTERDAY: &CStr =
+    c"IDS_HISTORY_TIME_PERIOD_FILTER_YESTERDAY";
 
-/// `"IDS_HISTORY_SEARCH_EMBEDDINGS_MATCH_RESULT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_SEARCH_EMBEDDINGS_MATCH_RESULT: &CStr =
-    c"IDS_HISTORY_SEARCH_EMBEDDINGS_MATCH_RESULT";
+/// `"IDS_HISTORY_TIME_PERIOD_FILTER_EARLIER_THIS_WEEK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_TIME_PERIOD_FILTER_EARLIER_THIS_WEEK: &CStr =
+    c"IDS_HISTORY_TIME_PERIOD_FILTER_EARLIER_THIS_WEEK";
 
-/// `"IDS_HISTORY_SEARCH_EMBEDDINGS_MATCH_RESULTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_SEARCH_EMBEDDINGS_MATCH_RESULTS: &CStr =
-    c"IDS_HISTORY_SEARCH_EMBEDDINGS_MATCH_RESULTS";
+/// `"IDS_HISTORY_TIME_PERIOD_FILTER_LAST_WEEK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_TIME_PERIOD_FILTER_LAST_WEEK: &CStr =
+    c"IDS_HISTORY_TIME_PERIOD_FILTER_LAST_WEEK";
+
+/// `"IDS_HISTORY_TIME_PERIOD_FILTER_TWO_WEEKS_AGO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_TIME_PERIOD_FILTER_TWO_WEEKS_AGO: &CStr =
+    c"IDS_HISTORY_TIME_PERIOD_FILTER_TWO_WEEKS_AGO";
 
 /// `"IDS_HISTORY_SHOW_HISTORY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_SHOW_HISTORY: &CStr = c"IDS_HISTORY_SHOW_HISTORY";
@@ -13777,11 +13659,11 @@ pub const IDS_HISTORY_SHOWFULLHISTORY_LINK: &CStr = c"IDS_HISTORY_SHOWFULLHISTOR
 pub const IDS_HISTORY_SOURCE_FILTER_CHIPS_ARIA_LABEL: &CStr =
     c"IDS_HISTORY_SOURCE_FILTER_CHIPS_ARIA_LABEL";
 
-/// `"IDS_HISTORY_SOURCE_FILTER_CHIP_ACTOR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_SOURCE_FILTER_CHIP_ACTOR: &CStr = c"IDS_HISTORY_SOURCE_FILTER_CHIP_ACTOR";
-
 /// `"IDS_HISTORY_SOURCE_FILTER_CHIP_USER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_SOURCE_FILTER_CHIP_USER: &CStr = c"IDS_HISTORY_SOURCE_FILTER_CHIP_USER";
+
+/// `"IDS_HISTORY_RESET_FILTERS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_RESET_FILTERS: &CStr = c"IDS_HISTORY_RESET_FILTERS";
 
 /// `"IDS_HISTORY_CLOSE_AND_RETURN_TO_PREFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_CLOSE_AND_RETURN_TO_PREFIX: &CStr = c"IDS_HISTORY_CLOSE_AND_RETURN_TO_PREFIX";
@@ -13794,6 +13676,9 @@ pub const IDS_HISTORY_TITLE: &CStr = c"IDS_HISTORY_TITLE";
 
 /// `"IDS_HISTORY_UNKNOWN_DEVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_UNKNOWN_DEVICE: &CStr = c"IDS_HISTORY_UNKNOWN_DEVICE";
+
+/// `"IDS_HISTORY_WEEKDAY_WITH_DATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_WEEKDAY_WITH_DATE: &CStr = c"IDS_HISTORY_WEEKDAY_WITH_DATE";
 
 /// `"IDS_HISTORY_SYNC_PROMO_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_SYNC_PROMO_TITLE: &CStr = c"IDS_HISTORY_SYNC_PROMO_TITLE";
@@ -13812,132 +13697,12 @@ pub const IDS_HISTORY_SYNC_PROMO_BODY_SIGN_IN_PENDING_SYNC_HISTORY_ON: &CStr =
 /// `"IDS_HISTORY_SYNC_PROMO_BODY_SIGNED_IN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_SYNC_PROMO_BODY_SIGNED_IN: &CStr = c"IDS_HISTORY_SYNC_PROMO_BODY_SIGNED_IN";
 
-/// `"IDS_HISTORY_EMBEDDINGS_DISCLAIMER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_DISCLAIMER: &CStr = c"IDS_HISTORY_EMBEDDINGS_DISCLAIMER";
-
-/// `"IDS_HISTORY_EMBEDDINGS_DISCLAIMER_LOGGING_OFF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_DISCLAIMER_LOGGING_OFF: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_DISCLAIMER_LOGGING_OFF";
-
-/// `"IDS_HISTORY_EMBEDDINGS_PROMO_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_PROMO_LABEL: &CStr = c"IDS_HISTORY_EMBEDDINGS_PROMO_LABEL";
-
-/// `"IDS_HISTORY_EMBEDDINGS_PROMO_CLOSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_PROMO_CLOSE: &CStr = c"IDS_HISTORY_EMBEDDINGS_PROMO_CLOSE";
-
-/// `"IDS_HISTORY_EMBEDDINGS_PROMO_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_PROMO_HEADING: &CStr = c"IDS_HISTORY_EMBEDDINGS_PROMO_HEADING";
-
-/// `"IDS_HISTORY_EMBEDDINGS_PROMO_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_PROMO_BODY: &CStr = c"IDS_HISTORY_EMBEDDINGS_PROMO_BODY";
-
-/// `"IDS_HISTORY_EMBEDDINGS_ANSWERS_PROMO_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_ANSWERS_PROMO_HEADING: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_ANSWERS_PROMO_HEADING";
-
-/// `"IDS_HISTORY_EMBEDDINGS_ANSWERS_PROMO_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_ANSWERS_PROMO_BODY: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_ANSWERS_PROMO_BODY";
-
-/// `"IDS_HISTORY_EMBEDDIGNS_PROMO_SETTINGS_LINK_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDIGNS_PROMO_SETTINGS_LINK_TEXT: &CStr =
-    c"IDS_HISTORY_EMBEDDIGNS_PROMO_SETTINGS_LINK_TEXT";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SHOW_BY_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SHOW_BY_ARIA_LABEL: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_SHOW_BY_ARIA_LABEL";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SHOW_BY_DATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SHOW_BY_DATE: &CStr = c"IDS_HISTORY_EMBEDDINGS_SHOW_BY_DATE";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SHOW_BY_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SHOW_BY_GROUP: &CStr = c"IDS_HISTORY_EMBEDDINGS_SHOW_BY_GROUP";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SUGGESTION_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SUGGESTION_1: &CStr = c"IDS_HISTORY_EMBEDDINGS_SUGGESTION_1";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SUGGESTION_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SUGGESTION_2: &CStr = c"IDS_HISTORY_EMBEDDINGS_SUGGESTION_2";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SUGGESTION_3"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SUGGESTION_3: &CStr = c"IDS_HISTORY_EMBEDDINGS_SUGGESTION_3";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SUGGESTION_1_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SUGGESTION_1_ARIA_LABEL: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_SUGGESTION_1_ARIA_LABEL";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SUGGESTION_2_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SUGGESTION_2_ARIA_LABEL: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_SUGGESTION_2_ARIA_LABEL";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SUGGESTION_3_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SUGGESTION_3_ARIA_LABEL: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_SUGGESTION_3_ARIA_LABEL";
-
-/// `"IDS_HISTORY_EMBEDDINGS_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_HEADING: &CStr = c"IDS_HISTORY_EMBEDDINGS_HEADING";
-
-/// `"IDS_HISTORY_EMBEDDINGS_HEADING_LOADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_HEADING_LOADING: &CStr = c"IDS_HISTORY_EMBEDDINGS_HEADING_LOADING";
-
-/// `"IDS_HISTORY_EMBEDDINGS_WITH_ANSWERS_RESULTS_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_WITH_ANSWERS_RESULTS_HEADING: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_WITH_ANSWERS_RESULTS_HEADING";
-
-/// `"IDS_HISTORY_EMBEDDINGS_FOOTER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_FOOTER: &CStr = c"IDS_HISTORY_EMBEDDINGS_FOOTER";
+/// `"IDS_HISTORY_PROMO_CLOSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_PROMO_CLOSE: &CStr = c"IDS_HISTORY_PROMO_CLOSE";
 
 /// `"IDS_HISTORY_EMBEDDINGS_FEEDBACK_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_EMBEDDINGS_FEEDBACK_PLACEHOLDER: &CStr =
     c"IDS_HISTORY_EMBEDDINGS_FEEDBACK_PLACEHOLDER";
-
-/// `"IDS_HISTORY_EMBEDDINGS_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_IPH_BODY: &CStr = c"IDS_HISTORY_EMBEDDINGS_IPH_BODY";
-
-/// `"IDS_HISTORY_EMBEDDINGS_IPH_ACTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_IPH_ACTION: &CStr = c"IDS_HISTORY_EMBEDDINGS_IPH_ACTION";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SEARCH_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SEARCH_PROMPT: &CStr = c"IDS_HISTORY_EMBEDDINGS_SEARCH_PROMPT";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_1: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_1";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_2: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_2";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_3"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_3: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_3";
-
-/// `"IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_4"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_4: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_SEARCH_ANSWERS_ALTERNATIVE_PROMPT_4";
-
-/// `"IDS_HISTORY_EMBEDDINGS_ANSWER_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_ANSWER_HEADING: &CStr = c"IDS_HISTORY_EMBEDDINGS_ANSWER_HEADING";
-
-/// `"IDS_HISTORY_EMBEDDINGS_ANSWER_LOADING_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_ANSWER_LOADING_HEADING: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_ANSWER_LOADING_HEADING";
-
-/// `"IDS_HISTORY_EMBEDDINGS_ANSWER_SOURCE_VISIT_DATE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_ANSWER_SOURCE_VISIT_DATE_LABEL: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_ANSWER_SOURCE_VISIT_DATE_LABEL";
-
-/// `"IDS_HISTORY_EMBEDDINGS_ANSWERER_ERROR_UNANSWERABLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_ANSWERER_ERROR_UNANSWERABLE: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_ANSWERER_ERROR_UNANSWERABLE";
-
-/// `"IDS_HISTORY_EMBEDDINGS_ANSWERER_ERROR_MODEL_UNAVAILABLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_ANSWERER_ERROR_MODEL_UNAVAILABLE: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_ANSWERER_ERROR_MODEL_UNAVAILABLE";
-
-/// `"IDS_HISTORY_EMBEDDINGS_ANSWERER_ERROR_TRY_AGAIN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_EMBEDDINGS_ANSWERER_ERROR_TRY_AGAIN: &CStr =
-    c"IDS_HISTORY_EMBEDDINGS_ANSWERER_ERROR_TRY_AGAIN";
 
 /// `"IDS_COMPARE_HISTORY_EMPTY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_COMPARE_HISTORY_EMPTY: &CStr = c"IDS_COMPARE_HISTORY_EMPTY";
@@ -13963,9 +13728,6 @@ pub const IDS_COMPARE_HISTORY_ROW: &CStr = c"IDS_COMPARE_HISTORY_ROW";
 /// `"IDS_HISTORY_SOURCE_FILTER_CHIP_ACTOR_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_SOURCE_FILTER_CHIP_ACTOR_GEMINI: &CStr =
     c"IDS_HISTORY_SOURCE_FILTER_CHIP_ACTOR_GEMINI";
-
-/// `"IDS_HISTORY_ACTOR_TASK_TOOLTIP_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_ACTOR_TASK_TOOLTIP_GEMINI: &CStr = c"IDS_HISTORY_ACTOR_TASK_TOOLTIP_GEMINI";
 
 /// `"IDS_HISTORY_REVIEW_GEMINI_ACTIVITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_REVIEW_GEMINI_ACTIVITY: &CStr = c"IDS_HISTORY_REVIEW_GEMINI_ACTIVITY";
@@ -14003,6 +13765,34 @@ pub const IDS_HISTORY_CRITICAL_ACTION_FORM_FILLED: &CStr =
 /// `"IDS_HISTORY_CRITICAL_ACTION_FORM_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_CRITICAL_ACTION_FORM_TOOLTIP: &CStr =
     c"IDS_HISTORY_CRITICAL_ACTION_FORM_TOOLTIP";
+
+/// `"IDS_HISTORY_CRITICAL_ACTION_CONTACT_INFO_FILLED_WITH_TYPES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_CRITICAL_ACTION_CONTACT_INFO_FILLED_WITH_TYPES: &CStr =
+    c"IDS_HISTORY_CRITICAL_ACTION_CONTACT_INFO_FILLED_WITH_TYPES";
+
+/// `"IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_ADDRESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_ADDRESS: &CStr =
+    c"IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_ADDRESS";
+
+/// `"IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_NAME: &CStr =
+    c"IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_NAME";
+
+/// `"IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_EMAIL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_EMAIL: &CStr =
+    c"IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_EMAIL";
+
+/// `"IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_PHONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_PHONE: &CStr =
+    c"IDS_HISTORY_CRITICAL_ACTION_FORM_FILL_TYPE_PHONE";
+
+/// `"IDS_HISTORY_CRITICAL_ACTION_CARD_DETAILS_FILLED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_CRITICAL_ACTION_CARD_DETAILS_FILLED: &CStr =
+    c"IDS_HISTORY_CRITICAL_ACTION_CARD_DETAILS_FILLED";
+
+/// `"IDS_HISTORY_CRITICAL_ACTION_PAYMENTS_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_HISTORY_CRITICAL_ACTION_PAYMENTS_TOOLTIP: &CStr =
+    c"IDS_HISTORY_CRITICAL_ACTION_PAYMENTS_TOOLTIP";
 
 /// `"IDS_HISTORY_CRITICAL_ACTION_DOWNLOAD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_CRITICAL_ACTION_DOWNLOAD: &CStr = c"IDS_HISTORY_CRITICAL_ACTION_DOWNLOAD";
@@ -14146,13 +13936,8 @@ pub const IDS_LIVE_CAPTION_BUBBLE_APPEAR_SCREENREADER_ANNOUNCEMENT: &CStr =
 pub const IDS_LIVE_CAPTION_CAPTION_LANGUAGE_AUTODETECTED: &CStr =
     c"IDS_LIVE_CAPTION_CAPTION_LANGUAGE_AUTODETECTED";
 
-/// `"IDS_LIVE_CAPTION_BUBBLE_SCROLL_BUTTON_SCROLLING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LIVE_CAPTION_BUBBLE_SCROLL_BUTTON_SCROLLING: &CStr =
-    c"IDS_LIVE_CAPTION_BUBBLE_SCROLL_BUTTON_SCROLLING";
-
-/// `"IDS_LIVE_CAPTION_BUBBLE_SCROLL_BUTTON_LOCKED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_LIVE_CAPTION_BUBBLE_SCROLL_BUTTON_LOCKED: &CStr =
-    c"IDS_LIVE_CAPTION_BUBBLE_SCROLL_BUTTON_LOCKED";
+/// `"IDS_LIVE_CAPTION_BUBBLE_JUMP_TO_BOTTOM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_LIVE_CAPTION_BUBBLE_JUMP_TO_BOTTOM: &CStr = c"IDS_LIVE_CAPTION_BUBBLE_JUMP_TO_BOTTOM";
 
 /// `"IDS_LIVE_CAPTION_DOWNLOAD_PROGRESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LIVE_CAPTION_DOWNLOAD_PROGRESS: &CStr = c"IDS_LIVE_CAPTION_DOWNLOAD_PROGRESS";
@@ -14333,9 +14118,6 @@ pub const IDS_MANAGEMENT_LEGACY_TECH_REPORT: &CStr = c"IDS_MANAGEMENT_LEGACY_TEC
 pub const IDS_MANAGEMENT_LEGACY_TECH_REPORT_NO_LINK: &CStr =
     c"IDS_MANAGEMENT_LEGACY_TECH_REPORT_NO_LINK";
 
-/// `"IDS_MANAGEMENT_THREAT_PROTECTION_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MANAGEMENT_THREAT_PROTECTION_MORE: &CStr = c"IDS_MANAGEMENT_THREAT_PROTECTION_MORE";
-
 /// `"IDS_MANAGEMENT_FILE_ATTACHED_EVENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MANAGEMENT_FILE_ATTACHED_EVENT: &CStr = c"IDS_MANAGEMENT_FILE_ATTACHED_EVENT";
 
@@ -14423,6 +14205,9 @@ pub const IDS_MANAGEMENT_THREAT_PROTECTION_DESCRIPTION: &CStr =
 /// `"IDS_MANAGEMENT_THREAT_PROTECTION_DESCRIPTION_BY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MANAGEMENT_THREAT_PROTECTION_DESCRIPTION_BY: &CStr =
     c"IDS_MANAGEMENT_THREAT_PROTECTION_DESCRIPTION_BY";
+
+/// `"IDS_MANAGEMENT_THREAT_PROTECTION_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_MANAGEMENT_THREAT_PROTECTION_MORE: &CStr = c"IDS_MANAGEMENT_THREAT_PROTECTION_MORE";
 
 /// `"IDS_MANAGEMENT_CONNECTORS_EVENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MANAGEMENT_CONNECTORS_EVENT: &CStr = c"IDS_MANAGEMENT_CONNECTORS_EVENT";
@@ -15444,6 +15229,10 @@ pub const IDS_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION_LABEL_ALT: &CStr =
 pub const IDS_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION_LABEL_ALT2: &CStr =
     c"IDS_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION_LABEL_ALT2";
 
+/// `"IDS_CONTEXTUAL_SEARCH_OPENS_IN_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_SEARCH_OPENS_IN_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_SEARCH_OPENS_IN_SIDE_PANEL";
+
 /// `"IDS_OMNIBOX_TOOLBELT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_TOOLBELT_LABEL: &CStr = c"IDS_OMNIBOX_TOOLBELT_LABEL";
 
@@ -15463,6 +15252,10 @@ pub const IDS_ACC_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION_SUFFIX: &CStr =
 pub const IDS_ACC_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION: &CStr =
     c"IDS_ACC_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION";
 
+/// `"IDS_ACC_CONTEXTUAL_SEARCH_OPENS_IN_SIDE_PANEL_SUFFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACC_CONTEXTUAL_SEARCH_OPENS_IN_SIDE_PANEL_SUFFIX: &CStr =
+    c"IDS_ACC_CONTEXTUAL_SEARCH_OPENS_IN_SIDE_PANEL_SUFFIX";
+
 /// `"IDS_AI_MODE_ENTRYPOINT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AI_MODE_ENTRYPOINT_LABEL: &CStr = c"IDS_AI_MODE_ENTRYPOINT_LABEL";
 
@@ -15481,10 +15274,6 @@ pub const IDS_AI_MODE_ENTRYPOINT_CONTEXT_MENU_SHOW: &CStr =
 
 /// `"IDS_AI_MODE_OMNIBOX_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AI_MODE_OMNIBOX_PLACEHOLDER: &CStr = c"IDS_AI_MODE_OMNIBOX_PLACEHOLDER";
-
-/// `"IDS_AI_MODE_OMNIBOX_PLACEHOLDER_ANDROID"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AI_MODE_OMNIBOX_PLACEHOLDER_ANDROID: &CStr =
-    c"IDS_AI_MODE_OMNIBOX_PLACEHOLDER_ANDROID";
 
 /// `"IDS_EMPTY_KEYWORD_VALUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EMPTY_KEYWORD_VALUE: &CStr = c"IDS_EMPTY_KEYWORD_VALUE";
@@ -15516,6 +15305,9 @@ pub const IDS_SUSPICIOUS_VERBOSE_STATE: &CStr = c"IDS_SUSPICIOUS_VERBOSE_STATE";
 /// `"IDS_OFFLINE_VERBOSE_STATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OFFLINE_VERBOSE_STATE: &CStr = c"IDS_OFFLINE_VERBOSE_STATE";
 
+/// `"IDS_OMNIBOX_NAVATTACH_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OMNIBOX_NAVATTACH_TABS: &CStr = c"IDS_OMNIBOX_NAVATTACH_TABS";
+
 /// `"IDS_OMNIBOX_EMPTY_HINT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_EMPTY_HINT: &CStr = c"IDS_OMNIBOX_EMPTY_HINT";
 
@@ -15538,24 +15330,17 @@ pub const IDS_OMNIBOX_NAVATTACH_ADD_IMAGES: &CStr = c"IDS_OMNIBOX_NAVATTACH_ADD_
 /// `"IDS_OMNIBOX_NAVATTACH_ADD_FILES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_NAVATTACH_ADD_FILES: &CStr = c"IDS_OMNIBOX_NAVATTACH_ADD_FILES";
 
-/// `"IDS_OMNIBOX_NAVATTACH_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_NAVATTACH_TABS: &CStr = c"IDS_OMNIBOX_NAVATTACH_TABS";
-
 /// `"IDS_OMNIBOX_NAVATTACH_DRIVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_NAVATTACH_DRIVE: &CStr = c"IDS_OMNIBOX_NAVATTACH_DRIVE";
-
-/// `"IDS_FUSEBOX_ADD_CURRENT_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FUSEBOX_ADD_CURRENT_TAB: &CStr = c"IDS_FUSEBOX_ADD_CURRENT_TAB";
 
 /// `"IDS_FUSEBOX_ADD_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FUSEBOX_ADD_TAB: &CStr = c"IDS_FUSEBOX_ADD_TAB";
 
+/// `"IDS_FUSEBOX_MAX_ATTACHMENTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_FUSEBOX_MAX_ATTACHMENTS: &CStr = c"IDS_FUSEBOX_MAX_ATTACHMENTS";
+
 /// `"IDS_FUSEBOX_UPLOAD_FAILED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FUSEBOX_UPLOAD_FAILED: &CStr = c"IDS_FUSEBOX_UPLOAD_FAILED";
-
-/// `"IDS_OMNIBOX_EMPTY_HINT_FOR_IMAGE_GENERATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_EMPTY_HINT_FOR_IMAGE_GENERATION: &CStr =
-    c"IDS_OMNIBOX_EMPTY_HINT_FOR_IMAGE_GENERATION";
 
 /// `"IDS_FUSEBOX_RECENT_TABS_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FUSEBOX_RECENT_TABS_HEADER: &CStr = c"IDS_FUSEBOX_RECENT_TABS_HEADER";
@@ -15769,22 +15554,6 @@ pub const IDS_ACC_OMNIBOX_ACTION_CROSS_DEVICE_TAB: &CStr =
 pub const IDS_OMNIBOX_HISTORY_CLUSTERS_SEARCH_HINT: &CStr =
     c"IDS_OMNIBOX_HISTORY_CLUSTERS_SEARCH_HINT";
 
-/// `"IDS_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH_HINT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH_HINT: &CStr =
-    c"IDS_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH_HINT";
-
-/// `"IDS_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH_SUGGESTION_CONTENTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH_SUGGESTION_CONTENTS: &CStr =
-    c"IDS_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH_SUGGESTION_CONTENTS";
-
-/// `"IDS_ACC_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH_SUFFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ACC_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH_SUFFIX: &CStr =
-    c"IDS_ACC_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH_SUFFIX";
-
-/// `"IDS_ACC_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ACC_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH: &CStr =
-    c"IDS_ACC_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH";
-
 /// `"IDS_ACC_OMNIBOX_ACTION_IN_SUGGEST_SUFFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACC_OMNIBOX_ACTION_IN_SUGGEST_SUFFIX: &CStr =
     c"IDS_ACC_OMNIBOX_ACTION_IN_SUGGEST_SUFFIX";
@@ -15865,6 +15634,18 @@ pub const IDS_FUSEBOX_CREATE_IMAGE_SUBTEXT: &CStr = c"IDS_FUSEBOX_CREATE_IMAGE_S
 
 /// `"IDS_FUSEBOX_CANVAS_SUBTEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FUSEBOX_CANVAS_SUBTEXT: &CStr = c"IDS_FUSEBOX_CANVAS_SUBTEXT";
+
+/// `"IDS_FUSEBOX_PTM_TOOL_SUBTEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_FUSEBOX_PTM_TOOL_SUBTEXT: &CStr = c"IDS_FUSEBOX_PTM_TOOL_SUBTEXT";
+
+/// `"IDS_NTP_SEARCH_BOX_HINT_MAKE_A_PLAN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_SEARCH_BOX_HINT_MAKE_A_PLAN: &CStr = c"IDS_NTP_SEARCH_BOX_HINT_MAKE_A_PLAN";
+
+/// `"IDS_NTP_SEARCH_BOX_HINT_ASK_ABOUT_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_SEARCH_BOX_HINT_ASK_ABOUT_TAB: &CStr = c"IDS_NTP_SEARCH_BOX_HINT_ASK_ABOUT_TAB";
+
+/// `"IDS_FUSEBOX_ATTACHMENT_BUTTON_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_FUSEBOX_ATTACHMENT_BUTTON_IPH: &CStr = c"IDS_FUSEBOX_ATTACHMENT_BUTTON_IPH";
 
 /// `"IDS_ACC_AUTOCOMPLETE_HISTORY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACC_AUTOCOMPLETE_HISTORY: &CStr = c"IDS_ACC_AUTOCOMPLETE_HISTORY";
@@ -16051,22 +15832,6 @@ pub const IDS_OMNIBOX_FEATURED_ENTERPRISE_SITE_SEARCH_IPH: &CStr =
 pub const IDS_OMNIBOX_FEATURED_ENTERPRISE_SEARCH_AGGREGATOR_IPH: &CStr =
     c"IDS_OMNIBOX_FEATURED_ENTERPRISE_SEARCH_AGGREGATOR_IPH";
 
-/// `"IDS_OMNIBOX_HISTORY_EMBEDDINGS_SETTINGS_PROMO_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_HISTORY_EMBEDDINGS_SETTINGS_PROMO_IPH: &CStr =
-    c"IDS_OMNIBOX_HISTORY_EMBEDDINGS_SETTINGS_PROMO_IPH";
-
-/// `"IDS_OMNIBOX_HISTORY_EMBEDDINGS_SETTINGS_PROMO_IPH_LINK_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_HISTORY_EMBEDDINGS_SETTINGS_PROMO_IPH_LINK_TEXT: &CStr =
-    c"IDS_OMNIBOX_HISTORY_EMBEDDINGS_SETTINGS_PROMO_IPH_LINK_TEXT";
-
-/// `"IDS_OMNIBOX_HISTORY_EMBEDDINGS_DISCLAIMER_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_HISTORY_EMBEDDINGS_DISCLAIMER_IPH: &CStr =
-    c"IDS_OMNIBOX_HISTORY_EMBEDDINGS_DISCLAIMER_IPH";
-
-/// `"IDS_OMNIBOX_HISTORY_EMBEDDINGS_DISCLAIMER_IPH_LINK_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_HISTORY_EMBEDDINGS_DISCLAIMER_IPH_LINK_TEXT: &CStr =
-    c"IDS_OMNIBOX_HISTORY_EMBEDDINGS_DISCLAIMER_IPH_LINK_TEXT";
-
 /// `"IDS_ACC_OMNIBOX_IPH_LINK_SELECTED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACC_OMNIBOX_IPH_LINK_SELECTED: &CStr = c"IDS_ACC_OMNIBOX_IPH_LINK_SELECTED";
 
@@ -16075,10 +15840,6 @@ pub const IDS_ACC_OMNIBOX_TOOLBELT_NEXT_SUFFIX: &CStr = c"IDS_ACC_OMNIBOX_TOOLBE
 
 /// `"IDS_OMNIBOX_HISTORY_SCOPE_PROMO_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_HISTORY_SCOPE_PROMO_IPH: &CStr = c"IDS_OMNIBOX_HISTORY_SCOPE_PROMO_IPH";
-
-/// `"IDS_OMNIBOX_HISTORY_EMBEDDINGS_SCOPE_PROMO_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_HISTORY_EMBEDDINGS_SCOPE_PROMO_IPH: &CStr =
-    c"IDS_OMNIBOX_HISTORY_EMBEDDINGS_SCOPE_PROMO_IPH";
 
 /// `"IDS_OMNIBOX_ONE_LINE_CALCULATOR_SUGGESTION_TEMPLATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_ONE_LINE_CALCULATOR_SUGGESTION_TEMPLATE: &CStr =
@@ -16091,10 +15852,6 @@ pub const IDS_OMNIBOX_BOOKMARKS_SCOPE_PLACEHOLDER_TEXT: &CStr =
 /// `"IDS_OMNIBOX_HISTORY_SCOPE_PLACEHOLDER_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_HISTORY_SCOPE_PLACEHOLDER_TEXT: &CStr =
     c"IDS_OMNIBOX_HISTORY_SCOPE_PLACEHOLDER_TEXT";
-
-/// `"IDS_OMNIBOX_HISTORY_EMBEDDINGS_SCOPE_PLACEHOLDER_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_HISTORY_EMBEDDINGS_SCOPE_PLACEHOLDER_TEXT: &CStr =
-    c"IDS_OMNIBOX_HISTORY_EMBEDDINGS_SCOPE_PLACEHOLDER_TEXT";
 
 /// `"IDS_OMNIBOX_TABS_SCOPE_PLACEHOLDER_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_TABS_SCOPE_PLACEHOLDER_TEXT: &CStr =
@@ -16120,6 +15877,17 @@ pub const IDS_OMNIBOX_HUB_SEARCH_HEADER: &CStr = c"IDS_OMNIBOX_HUB_SEARCH_HEADER
 
 /// `"IDS_OMNIBOX_HUB_HISTORY_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_HUB_HISTORY_HEADER: &CStr = c"IDS_OMNIBOX_HUB_HISTORY_HEADER";
+
+/// `"IDS_NTP_ACTION_CHIP_CREATE_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_ACTION_CHIP_CREATE_IMAGE: &CStr = c"IDS_NTP_ACTION_CHIP_CREATE_IMAGE";
+
+/// `"IDS_NTP_ACTION_CHIP_CREATE_IMAGE_ACCESSIBILITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_ACTION_CHIP_CREATE_IMAGE_ACCESSIBILITY: &CStr =
+    c"IDS_NTP_ACTION_CHIP_CREATE_IMAGE_ACCESSIBILITY";
+
+/// `"IDS_NTP_ACTION_CHIP_ADD_IMAGE_ACCESSIBILITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_ACTION_CHIP_ADD_IMAGE_ACCESSIBILITY: &CStr =
+    c"IDS_NTP_ACTION_CHIP_ADD_IMAGE_ACCESSIBILITY";
 
 /// `"IDS_NTP_ACTION_CHIP_BRAINSTORM_PROMPT_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_ACTION_CHIP_BRAINSTORM_PROMPT_1: &CStr =
@@ -16841,18 +16609,6 @@ pub const IDS_PAGE_INFO_HID_DEVICE_ALLOWED_BY_POLICY_LABEL: &CStr =
 pub const IDS_PAGE_INFO_DELETE_HID_DEVICE_WITH_NAME: &CStr =
     c"IDS_PAGE_INFO_DELETE_HID_DEVICE_WITH_NAME";
 
-/// `"IDS_PAGE_INFO_SMART_CARD_READER_ALLOWED_BY_POLICY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PAGE_INFO_SMART_CARD_READER_ALLOWED_BY_POLICY_LABEL: &CStr =
-    c"IDS_PAGE_INFO_SMART_CARD_READER_ALLOWED_BY_POLICY_LABEL";
-
-/// `"IDS_PAGE_INFO_SMART_CARD_READER_SECONDARY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PAGE_INFO_SMART_CARD_READER_SECONDARY_LABEL: &CStr =
-    c"IDS_PAGE_INFO_SMART_CARD_READER_SECONDARY_LABEL";
-
-/// `"IDS_PAGE_INFO_DELETE_SMART_CARD_READER_WITH_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PAGE_INFO_DELETE_SMART_CARD_READER_WITH_NAME: &CStr =
-    c"IDS_PAGE_INFO_DELETE_SMART_CARD_READER_WITH_NAME";
-
 /// `"IDS_PAGE_INFO_SITE_SETTINGS_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PAGE_INFO_SITE_SETTINGS_LINK: &CStr = c"IDS_PAGE_INFO_SITE_SETTINGS_LINK";
 
@@ -17179,6 +16935,9 @@ pub const IDS_CERT_OID_ML_DSA_87: &CStr = c"IDS_CERT_OID_ML_DSA_87";
 /// `"IDS_CERT_OID_MTC_PROOF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CERT_OID_MTC_PROOF: &CStr = c"IDS_CERT_OID_MTC_PROOF";
 
+/// `"IDS_CERT_OID_TRUST_ANCHOR_ID"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CERT_OID_TRUST_ANCHOR_ID: &CStr = c"IDS_CERT_OID_TRUST_ANCHOR_ID";
+
 /// `"IDS_CERT_EKU_ANY_EKU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CERT_EKU_ANY_EKU: &CStr = c"IDS_CERT_EKU_ANY_EKU";
 
@@ -17308,15 +17067,6 @@ pub const IDS_PAGE_INFO_COOKIES_DIALOG_BUTTON_TITLE: &CStr =
 pub const IDS_PAGE_INFO_COOKIES_DIALOG_BUTTON_TOOLTIP: &CStr =
     c"IDS_PAGE_INFO_COOKIES_DIALOG_BUTTON_TOOLTIP";
 
-/// `"IDS_PAGE_INFO_RWS_BUTTON_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PAGE_INFO_RWS_BUTTON_TOOLTIP: &CStr = c"IDS_PAGE_INFO_RWS_BUTTON_TOOLTIP";
-
-/// `"IDS_PAGE_INFO_RWS_BUTTON_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PAGE_INFO_RWS_BUTTON_TITLE: &CStr = c"IDS_PAGE_INFO_RWS_BUTTON_TITLE";
-
-/// `"IDS_PAGE_INFO_RWS_BUTTON_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PAGE_INFO_RWS_BUTTON_SUBTITLE: &CStr = c"IDS_PAGE_INFO_RWS_BUTTON_SUBTITLE";
-
 /// `"IDS_PAGE_INFO_COOKIES_SITE_NOT_WORKING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PAGE_INFO_COOKIES_SITE_NOT_WORKING_TITLE: &CStr =
     c"IDS_PAGE_INFO_COOKIES_SITE_NOT_WORKING_TITLE";
@@ -17418,10 +17168,6 @@ pub const IDS_CREDENTIAL_LEAK_TITLE_CHANGE: &CStr = c"IDS_CREDENTIAL_LEAK_TITLE_
 /// `"IDS_CREDENTIAL_LEAK_TITLE_CHECK_GPM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CREDENTIAL_LEAK_TITLE_CHECK_GPM: &CStr = c"IDS_CREDENTIAL_LEAK_TITLE_CHECK_GPM";
 
-/// `"IDS_CREDENTIAL_LEAK_CHECK_PASSWORDS_MESSAGE_GPM_BRANDED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CREDENTIAL_LEAK_CHECK_PASSWORDS_MESSAGE_GPM_BRANDED: &CStr =
-    c"IDS_CREDENTIAL_LEAK_CHECK_PASSWORDS_MESSAGE_GPM_BRANDED";
-
 /// `"IDS_CREDENTIAL_LEAK_CHANGE_PASSWORD_MESSAGE_GPM_BRANDED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CREDENTIAL_LEAK_CHANGE_PASSWORD_MESSAGE_GPM_BRANDED: &CStr =
     c"IDS_CREDENTIAL_LEAK_CHANGE_PASSWORD_MESSAGE_GPM_BRANDED";
@@ -17429,10 +17175,6 @@ pub const IDS_CREDENTIAL_LEAK_CHANGE_PASSWORD_MESSAGE_GPM_BRANDED: &CStr =
 /// `"IDS_CREDENTIAL_LEAK_CHANGE_AND_CHECK_PASSWORDS_MESSAGE_GPM_BRANDED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CREDENTIAL_LEAK_CHANGE_AND_CHECK_PASSWORDS_MESSAGE_GPM_BRANDED: &CStr =
     c"IDS_CREDENTIAL_LEAK_CHANGE_AND_CHECK_PASSWORDS_MESSAGE_GPM_BRANDED";
-
-/// `"IDS_CREDENTIAL_LEAK_CHECK_PASSWORDS_MESSAGE_GPM_NON_BRANDED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CREDENTIAL_LEAK_CHECK_PASSWORDS_MESSAGE_GPM_NON_BRANDED: &CStr =
-    c"IDS_CREDENTIAL_LEAK_CHECK_PASSWORDS_MESSAGE_GPM_NON_BRANDED";
 
 /// `"IDS_CREDENTIAL_LEAK_CHANGE_PASSWORD_MESSAGE_GPM_NON_BRANDED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CREDENTIAL_LEAK_CHANGE_PASSWORD_MESSAGE_GPM_NON_BRANDED: &CStr =
@@ -17581,6 +17323,10 @@ pub const IDS_PASSWORD_MANAGER_MANUAL_FALLBACK_VIEW_DETAILS_ENTRY: &CStr =
 /// `"IDS_PASSWORD_MANAGER_PENDING_STATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORD_MANAGER_PENDING_STATE: &CStr = c"IDS_PASSWORD_MANAGER_PENDING_STATE";
 
+/// `"IDS_PASSWORD_MANAGER_UNLOCK_TRUSTED_VAULT_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_PASSWORD_MANAGER_UNLOCK_TRUSTED_VAULT_PROMO: &CStr =
+    c"IDS_PASSWORD_MANAGER_UNLOCK_TRUSTED_VAULT_PROMO";
+
 /// `"IDS_PASSWORD_MANAGER_UI_TROUBLE_SIGNING_IN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORD_MANAGER_UI_TROUBLE_SIGNING_IN: &CStr =
     c"IDS_PASSWORD_MANAGER_UI_TROUBLE_SIGNING_IN";
@@ -17600,6 +17346,23 @@ pub const IDS_PASSWORD_MANAGER_UI_PROACTIVE_RECOVERY_FOOTER_NON_BRANDED: &CStr =
 /// `"IDS_PASSWORD_MANAGER_UI_BACKUP_PASSWORD_TAG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORD_MANAGER_UI_BACKUP_PASSWORD_TAG: &CStr =
     c"IDS_PASSWORD_MANAGER_UI_BACKUP_PASSWORD_TAG";
+
+/// `"IDS_REMOTE_ACTOR_GEMINI_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_REMOTE_ACTOR_GEMINI_NAME: &CStr = c"IDS_REMOTE_ACTOR_GEMINI_NAME";
+
+/// `"IDS_REMOTE_ACTOR_SEARCH_AGENT_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_REMOTE_ACTOR_SEARCH_AGENT_NAME: &CStr = c"IDS_REMOTE_ACTOR_SEARCH_AGENT_NAME";
+
+/// `"IDS_REMOTE_ACTOR_SHARING_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_REMOTE_ACTOR_SHARING_DIALOG_TITLE: &CStr = c"IDS_REMOTE_ACTOR_SHARING_DIALOG_TITLE";
+
+/// `"IDS_REMOTE_ACTOR_SHARING_DIALOG_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_REMOTE_ACTOR_SHARING_DIALOG_SUBTITLE: &CStr =
+    c"IDS_REMOTE_ACTOR_SHARING_DIALOG_SUBTITLE";
+
+/// `"IDS_REMOTE_ACTOR_SHARING_DIALOG_ALLOW_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_REMOTE_ACTOR_SHARING_DIALOG_ALLOW_BUTTON: &CStr =
+    c"IDS_REMOTE_ACTOR_SHARING_DIALOG_ALLOW_BUTTON";
 
 /// `"IDS_PAYMENTS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PAYMENTS_TITLE: &CStr = c"IDS_PAYMENTS_TITLE";
@@ -17972,9 +17735,6 @@ pub const IDS_PDF_PASSWORD_INVALID: &CStr = c"IDS_PDF_PASSWORD_INVALID";
 /// `"IDS_PDF_SIDEBAR_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PDF_SIDEBAR_LABEL: &CStr = c"IDS_PDF_SIDEBAR_LABEL";
 
-/// `"IDS_PDF_PAGE_LOADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PDF_PAGE_LOADING: &CStr = c"IDS_PDF_PAGE_LOADING";
-
 /// `"IDS_PDF_ERROR_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PDF_ERROR_DIALOG_TITLE: &CStr = c"IDS_PDF_ERROR_DIALOG_TITLE";
 
@@ -18289,6 +18049,9 @@ pub const IDS_PDF_INK2_ANNOTATION_REDONE: &CStr = c"IDS_PDF_INK2_ANNOTATION_REDO
 /// `"IDS_PDF_INK2_ANNOTATION_UNDONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PDF_INK2_ANNOTATION_UNDONE: &CStr = c"IDS_PDF_INK2_ANNOTATION_UNDONE";
 
+/// `"IDS_PDF_INK2_SIGNATURE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_PDF_INK2_SIGNATURE: &CStr = c"IDS_PDF_INK2_SIGNATURE";
+
 /// `"IDS_PDF_INK2_TEXT_ANNOTATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PDF_INK2_TEXT_ANNOTATION: &CStr = c"IDS_PDF_INK2_TEXT_ANNOTATION";
 
@@ -18411,14 +18174,6 @@ pub const IDS_SAVE_TO_DRIVE_DIALOG_SUCCESS_TITLE: &CStr = c"IDS_SAVE_TO_DRIVE_DI
 /// `"IDS_SAVE_TO_DRIVE_DIALOG_UNKNOWN_ERROR_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SAVE_TO_DRIVE_DIALOG_UNKNOWN_ERROR_MESSAGE: &CStr =
     c"IDS_SAVE_TO_DRIVE_DIALOG_UNKNOWN_ERROR_MESSAGE";
-
-/// `"IDS_SAVE_TO_DRIVE_DIALOG_UPLOAD_STATUS_DONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SAVE_TO_DRIVE_DIALOG_UPLOAD_STATUS_DONE: &CStr =
-    c"IDS_SAVE_TO_DRIVE_DIALOG_UPLOAD_STATUS_DONE";
-
-/// `"IDS_SAVE_TO_DRIVE_DIALOG_UPLOAD_STATUS_WITH_SEPARATOR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SAVE_TO_DRIVE_DIALOG_UPLOAD_STATUS_WITH_SEPARATOR: &CStr =
-    c"IDS_SAVE_TO_DRIVE_DIALOG_UPLOAD_STATUS_WITH_SEPARATOR";
 
 /// `"IDS_SAVE_TO_DRIVE_DIALOG_UPLOADING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SAVE_TO_DRIVE_DIALOG_UPLOADING_TITLE: &CStr =
@@ -18666,6 +18421,9 @@ pub const IDS_USB_DEVICE_CHOOSER_LOADING_LABEL: &CStr = c"IDS_USB_DEVICE_CHOOSER
 /// `"IDS_USB_DEVICE_CHOOSER_LOADING_LABEL_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_USB_DEVICE_CHOOSER_LOADING_LABEL_TOOLTIP: &CStr =
     c"IDS_USB_DEVICE_CHOOSER_LOADING_LABEL_TOOLTIP";
+
+/// `"IDS_AMBIENT_LOGIN_PERMISSION_CHIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AMBIENT_LOGIN_PERMISSION_CHIP: &CStr = c"IDS_AMBIENT_LOGIN_PERMISSION_CHIP";
 
 /// `"IDS_GEOLOCATION_PERMISSION_CHIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GEOLOCATION_PERMISSION_CHIP: &CStr = c"IDS_GEOLOCATION_PERMISSION_CHIP";
@@ -19234,6 +18992,10 @@ pub const IDS_POLICY_BRUSCHETTA_UNINSTALLABLE_ERROR: &CStr =
 /// `"IDS_POLICY_CLOUD_SOURCE_ONLY_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_POLICY_CLOUD_SOURCE_ONLY_ERROR: &CStr = c"IDS_POLICY_CLOUD_SOURCE_ONLY_ERROR";
 
+/// `"IDS_POLICY_CLOUD_MANAGEMENT_DISABLED_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_POLICY_CLOUD_MANAGEMENT_DISABLED_ERROR: &CStr =
+    c"IDS_POLICY_CLOUD_MANAGEMENT_DISABLED_ERROR";
+
 /// `"IDS_POLICY_CLOUD_USER_ONLY_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_POLICY_CLOUD_USER_ONLY_ERROR: &CStr = c"IDS_POLICY_CLOUD_USER_ONLY_ERROR";
 
@@ -19254,6 +19016,14 @@ pub const IDS_POLICY_EXTENSION_SETTINGS_ORIGIN_LIMIT_WARNING: &CStr =
 /// `"IDS_POLICY_URL_ALLOW_BLOCK_LIST_MAX_FILTERS_LIMIT_WARNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_POLICY_URL_ALLOW_BLOCK_LIST_MAX_FILTERS_LIMIT_WARNING: &CStr =
     c"IDS_POLICY_URL_ALLOW_BLOCK_LIST_MAX_FILTERS_LIMIT_WARNING";
+
+/// `"IDS_POLICY_BROWSER_SIGNIN_USER_SCOPE_WARNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_POLICY_BROWSER_SIGNIN_USER_SCOPE_WARNING: &CStr =
+    c"IDS_POLICY_BROWSER_SIGNIN_USER_SCOPE_WARNING";
+
+/// `"IDS_POLICY_RESTRICT_SIGNIN_TO_PATTERN_WARNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_POLICY_RESTRICT_SIGNIN_TO_PATTERN_WARNING: &CStr =
+    c"IDS_POLICY_RESTRICT_SIGNIN_TO_PATTERN_WARNING";
 
 /// `"IDS_POLICY_ERROR_WITH_PATH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_POLICY_ERROR_WITH_PATH: &CStr = c"IDS_POLICY_ERROR_WITH_PATH";
@@ -19573,6 +19343,21 @@ pub const IDS_POLICY_LABEL_MACHINE_ENROLLMENT_DEVICE_ID: &CStr =
 pub const IDS_POLICY_LABEL_MACHINE_ENROLLMENT_MACHINE_NAME: &CStr =
     c"IDS_POLICY_LABEL_MACHINE_ENROLLMENT_MACHINE_NAME";
 
+/// `"IDS_POLICY_LABEL_AZURE_AD_JOIN_STATUS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_POLICY_LABEL_AZURE_AD_JOIN_STATUS: &CStr = c"IDS_POLICY_LABEL_AZURE_AD_JOIN_STATUS";
+
+/// `"IDS_POLICY_AZURE_AD_NOT_JOINED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_POLICY_AZURE_AD_NOT_JOINED: &CStr = c"IDS_POLICY_AZURE_AD_NOT_JOINED";
+
+/// `"IDS_POLICY_AZURE_AD_WORKPLACE_JOINED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_POLICY_AZURE_AD_WORKPLACE_JOINED: &CStr = c"IDS_POLICY_AZURE_AD_WORKPLACE_JOINED";
+
+/// `"IDS_POLICY_AZURE_AD_DEVICE_JOINED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_POLICY_AZURE_AD_DEVICE_JOINED: &CStr = c"IDS_POLICY_AZURE_AD_DEVICE_JOINED";
+
+/// `"IDS_POLICY_AZURE_AD_JOINED_UNKNOWN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_POLICY_AZURE_AD_JOINED_UNKNOWN: &CStr = c"IDS_POLICY_AZURE_AD_JOINED_UNKNOWN";
+
 /// `"IDS_POLICY_LABEL_USERNAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_POLICY_LABEL_USERNAME: &CStr = c"IDS_POLICY_LABEL_USERNAME";
 
@@ -19714,9 +19499,6 @@ pub const IDS_POLICY_LEARN_MORE: &CStr = c"IDS_POLICY_LEARN_MORE";
 
 /// `"IDS_POLICY_SCOPE_USER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_POLICY_SCOPE_USER: &CStr = c"IDS_POLICY_SCOPE_USER";
-
-/// `"IDS_POLICY_SCOPE_ALL_USERS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_POLICY_SCOPE_ALL_USERS: &CStr = c"IDS_POLICY_SCOPE_ALL_USERS";
 
 /// `"IDS_POLICY_SCOPE_DEVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_POLICY_SCOPE_DEVICE: &CStr = c"IDS_POLICY_SCOPE_DEVICE";
@@ -19904,6 +19686,9 @@ pub const IDS_VIEW_POLICY_LOGS: &CStr = c"IDS_VIEW_POLICY_LOGS";
 
 /// `"IDS_POLICY_MORE_ACTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_POLICY_MORE_ACTIONS: &CStr = c"IDS_POLICY_MORE_ACTIONS";
+
+/// `"IDS_POLICY_COLUMNS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_POLICY_COLUMNS: &CStr = c"IDS_POLICY_COLUMNS";
 
 /// `"IDS_POLICY_TABLE_COLUMN_SORT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_POLICY_TABLE_COLUMN_SORT: &CStr = c"IDS_POLICY_TABLE_COLUMN_SORT";
@@ -20830,6 +20615,9 @@ pub const IDS_POLICY_SKYVAULT_MIGRATION_UPLOAD_ERROR_GENERIC: &CStr =
 pub const IDS_PRINT_COMPOSITOR_SERVICE_DISPLAY_NAME: &CStr =
     c"IDS_PRINT_COMPOSITOR_SERVICE_DISPLAY_NAME";
 
+/// `"IDS_PRINT_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_PRINT_DIALOG_TITLE: &CStr = c"IDS_PRINT_DIALOG_TITLE";
+
 /// `"IDS_REGISTER_PROTOCOL_HANDLER_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_REGISTER_PROTOCOL_HANDLER_TOOLTIP: &CStr = c"IDS_REGISTER_PROTOCOL_HANDLER_TOOLTIP";
 
@@ -20951,13 +20739,13 @@ pub const IDS_SAVED_TAB_GROUPS_CREATION_MONTHS_AGO_FORMAT: &CStr =
 pub const IDS_SAVED_TAB_GROUPS_CREATION_YEARS_AGO_FORMAT: &CStr =
     c"IDS_SAVED_TAB_GROUPS_CREATION_YEARS_AGO_FORMAT";
 
-/// `"IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE: &CStr =
-    c"IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE";
+/// `"IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE_RANDOM_ORDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE_RANDOM_ORDER: &CStr =
+    c"IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE_RANDOM_ORDER";
 
-/// `"IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE_NON_EEA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE_NON_EEA: &CStr =
-    c"IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE_NON_EEA";
+/// `"IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE_REGIONAL_ORDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE_REGIONAL_ORDER: &CStr =
+    c"IDS_SEARCH_ENGINE_CHOICE_SETTINGS_SUBTITLE_REGIONAL_ORDER";
 
 /// `"IDS_SEARCH_ENGINE_CHOICE_SETTINGS_CHANGE_DEFAULT_ENGINE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SEARCH_ENGINE_CHOICE_SETTINGS_CHANGE_DEFAULT_ENGINE: &CStr =
@@ -21518,28 +21306,6 @@ pub const IDS_SUSPICIOUS_SITE_PROCEED_BUTTON: &CStr = c"IDS_SUSPICIOUS_SITE_PROC
 pub const IDS_SAFE_BROWSING_HATS_CUSTOM_INVITATION: &CStr =
     c"IDS_SAFE_BROWSING_HATS_CUSTOM_INVITATION";
 
-/// `"IDS_SHARING_DEVICE_TYPE_COMPUTER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SHARING_DEVICE_TYPE_COMPUTER: &CStr = c"IDS_SHARING_DEVICE_TYPE_COMPUTER";
-
-/// `"IDS_SHARING_DEVICE_TYPE_DEVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SHARING_DEVICE_TYPE_DEVICE: &CStr = c"IDS_SHARING_DEVICE_TYPE_DEVICE";
-
-/// `"IDS_SHARING_DEVICE_TYPE_PHONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SHARING_DEVICE_TYPE_PHONE: &CStr = c"IDS_SHARING_DEVICE_TYPE_PHONE";
-
-/// `"IDS_SHARING_DEVICE_TYPE_TABLET"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SHARING_DEVICE_TYPE_TABLET: &CStr = c"IDS_SHARING_DEVICE_TYPE_TABLET";
-
-/// `"IDS_SHARING_DEVICE_TYPE_DESKTOP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SHARING_DEVICE_TYPE_DESKTOP: &CStr = c"IDS_SHARING_DEVICE_TYPE_DESKTOP";
-
-/// `"IDS_SHARING_DEVICE_TYPE_LAPTOP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SHARING_DEVICE_TYPE_LAPTOP: &CStr = c"IDS_SHARING_DEVICE_TYPE_LAPTOP";
-
-/// `"IDS_SEND_TAB_PUSH_NOTIFICATION_TITLE_DEAULT_DEVICE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SEND_TAB_PUSH_NOTIFICATION_TITLE_DEAULT_DEVICE_NAME: &CStr =
-    c"IDS_SEND_TAB_PUSH_NOTIFICATION_TITLE_DEAULT_DEVICE_NAME";
-
 /// `"IDS_SEND_TAB_PUSH_NOTIFICATION_TITLE_USER_GIVEN_DEVICE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SEND_TAB_PUSH_NOTIFICATION_TITLE_USER_GIVEN_DEVICE_NAME: &CStr =
     c"IDS_SEND_TAB_PUSH_NOTIFICATION_TITLE_USER_GIVEN_DEVICE_NAME";
@@ -22054,6 +21820,23 @@ pub const IDS_STS_MEGAPLUS_AUTOMATICALLY_ADD_TABS_HEADER: &CStr =
 pub const IDS_STS_MEGAPLUS_MANUALLY_ADD_TABS_HEADER: &CStr =
     c"IDS_STS_MEGAPLUS_MANUALLY_ADD_TABS_HEADER";
 
+/// `"IDS_STS_MEGAPLUS_CHECKED_MENU_ITEM_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_STS_MEGAPLUS_CHECKED_MENU_ITEM_A11Y_LABEL: &CStr =
+    c"IDS_STS_MEGAPLUS_CHECKED_MENU_ITEM_A11Y_LABEL";
+
+/// `"IDS_STS_MEGAPLUS_UNCHECKED_MENU_ITEM_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_STS_MEGAPLUS_UNCHECKED_MENU_ITEM_A11Y_LABEL: &CStr =
+    c"IDS_STS_MEGAPLUS_UNCHECKED_MENU_ITEM_A11Y_LABEL";
+
+/// `"IDS_STS_MEGAPLUS_CHECKED_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_STS_MEGAPLUS_CHECKED_A11Y_LABEL: &CStr = c"IDS_STS_MEGAPLUS_CHECKED_A11Y_LABEL";
+
+/// `"IDS_STS_MEGAPLUS_TURN_OFF_SHARING_HINT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_STS_MEGAPLUS_TURN_OFF_SHARING_HINT: &CStr = c"IDS_STS_MEGAPLUS_TURN_OFF_SHARING_HINT";
+
+/// `"IDS_STS_MEGAPLUS_TURN_ON_SHARING_HINT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_STS_MEGAPLUS_TURN_ON_SHARING_HINT: &CStr = c"IDS_STS_MEGAPLUS_TURN_ON_SHARING_HINT";
+
 /// `"IDS_STS_IPH_TRY_IT_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_STS_IPH_TRY_IT_HEADER: &CStr = c"IDS_STS_IPH_TRY_IT_HEADER";
 
@@ -22446,9 +22229,6 @@ pub const IDS_SYNC_DEVICE_NAME_DESKTOP_FORMAT: &CStr = c"IDS_SYNC_DEVICE_NAME_DE
 /// `"IDS_SYNC_DEVICE_NAME_LAPTOP_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_DEVICE_NAME_LAPTOP_FORMAT: &CStr = c"IDS_SYNC_DEVICE_NAME_LAPTOP_FORMAT";
 
-/// `"IDS_SYNC_DEVICE_NAME_WITH_MODEL_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_DEVICE_NAME_WITH_MODEL_FORMAT: &CStr = c"IDS_SYNC_DEVICE_NAME_WITH_MODEL_FORMAT";
-
 /// `"IDS_SYNC_DEVICE_NAME_WITH_DISAMBIGUATION_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_DEVICE_NAME_WITH_DISAMBIGUATION_FORMAT: &CStr =
     c"IDS_SYNC_DEVICE_NAME_WITH_DISAMBIGUATION_FORMAT";
@@ -22476,9 +22256,6 @@ pub const IDS_TAB_GROUP_COLOR_RED: &CStr = c"IDS_TAB_GROUP_COLOR_RED";
 
 /// `"IDS_TAB_GROUP_COLOR_YELLOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_GROUP_COLOR_YELLOW: &CStr = c"IDS_TAB_GROUP_COLOR_YELLOW";
-
-/// `"IDS_TAB_GROUP_COLOR_MAGENTA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_GROUP_COLOR_MAGENTA: &CStr = c"IDS_TAB_GROUP_COLOR_MAGENTA";
 
 /// `"IDS_TAB_GROUP_COLOR_GREEN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_GROUP_COLOR_GREEN: &CStr = c"IDS_TAB_GROUP_COLOR_GREEN";
@@ -22633,9 +22410,6 @@ pub const IDS_TUTORIAL_CLOSE_TUTORIAL: &CStr = c"IDS_TUTORIAL_CLOSE_TUTORIAL";
 /// `"IDS_TUTORIAL_NEXT_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TUTORIAL_NEXT_BUTTON: &CStr = c"IDS_TUTORIAL_NEXT_BUTTON";
 
-/// `"IDS_PROMO_MANAGE_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMO_MANAGE_BUTTON: &CStr = c"IDS_PROMO_MANAGE_BUTTON";
-
 /// `"IDS_PROMO_UNDO_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROMO_UNDO_BUTTON: &CStr = c"IDS_PROMO_UNDO_BUTTON";
 
@@ -22710,6 +22484,75 @@ pub const IDS_VERSION_UI_COPY_VARIATIONS_LABEL: &CStr = c"IDS_VERSION_UI_COPY_VA
 
 /// `"IDS_VERSION_UI_COPY_VARIATIONS_NOTICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_VERSION_UI_COPY_VARIATIONS_NOTICE: &CStr = c"IDS_VERSION_UI_COPY_VARIATIONS_NOTICE";
+
+/// `"IDS_WEB_DISTILLER_JAVASCRIPT_DISABLED_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_JAVASCRIPT_DISABLED_CONTENT: &CStr =
+    c"IDS_WEB_DISTILLER_JAVASCRIPT_DISABLED_CONTENT";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_TITLE: &CStr =
+    c"IDS_WEB_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_TITLE";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_CONTENT: &CStr =
+    c"IDS_WEB_DISTILLER_VIEWER_FAILED_TO_FIND_ARTICLE_CONTENT";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_LOADING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_LOADING_TITLE: &CStr = c"IDS_WEB_DISTILLER_VIEWER_LOADING_TITLE";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_CUSTOMIZE_APPEARANCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_CUSTOMIZE_APPEARANCE: &CStr =
+    c"IDS_WEB_DISTILLER_VIEWER_CUSTOMIZE_APPEARANCE";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_FONT_STYLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_FONT_STYLE: &CStr = c"IDS_WEB_DISTILLER_VIEWER_FONT_STYLE";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_SANS_SERIF_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_SANS_SERIF_FONT: &CStr =
+    c"IDS_WEB_DISTILLER_VIEWER_SANS_SERIF_FONT";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_SERIF_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_SERIF_FONT: &CStr = c"IDS_WEB_DISTILLER_VIEWER_SERIF_FONT";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_MONOSPACE_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_MONOSPACE_FONT: &CStr =
+    c"IDS_WEB_DISTILLER_VIEWER_MONOSPACE_FONT";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR: &CStr = c"IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR_LIGHT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR_LIGHT: &CStr =
+    c"IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR_LIGHT";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR_SEPIA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR_SEPIA: &CStr =
+    c"IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR_SEPIA";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR_DARK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR_DARK: &CStr =
+    c"IDS_WEB_DISTILLER_VIEWER_PAGE_COLOR_DARK";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_FONT_SIZE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_FONT_SIZE: &CStr = c"IDS_WEB_DISTILLER_VIEWER_FONT_SIZE";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_FONT_SIZE_SMALL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_FONT_SIZE_SMALL: &CStr =
+    c"IDS_WEB_DISTILLER_VIEWER_FONT_SIZE_SMALL";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_FONT_SIZE_LARGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_FONT_SIZE_LARGE: &CStr =
+    c"IDS_WEB_DISTILLER_VIEWER_FONT_SIZE_LARGE";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_CLOSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_CLOSE: &CStr = c"IDS_WEB_DISTILLER_VIEWER_CLOSE";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_NO_DATA_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_NO_DATA_CONTENT: &CStr =
+    c"IDS_WEB_DISTILLER_VIEWER_NO_DATA_CONTENT";
+
+/// `"IDS_WEB_DISTILLER_VIEWER_TITLE_SUFFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_WEB_DISTILLER_VIEWER_TITLE_SUFFIX: &CStr = c"IDS_WEB_DISTILLER_VIEWER_TITLE_SUFFIX";
 
 /// `"IDS_WALLET_WALLETABLE_PASS_CONSENT_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_WALLET_WALLETABLE_PASS_CONSENT_DIALOG_TITLE: &CStr =
@@ -22946,10 +22789,6 @@ pub const IDS_COLLABORATION_ENTREPRISE_SIGNIN_DISABLED_SYNC_HISTORY_BODY: &CStr 
 pub const IDS_COLLABORATION_ENTREPRISE_SYNC_DISABLED_HEADER: &CStr =
     c"IDS_COLLABORATION_ENTREPRISE_SYNC_DISABLED_HEADER";
 
-/// `"IDS_COLLABORATION_ENTREPRISE_SYNC_DISABLED_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLABORATION_ENTREPRISE_SYNC_DISABLED_BODY: &CStr =
-    c"IDS_COLLABORATION_ENTREPRISE_SYNC_DISABLED_BODY";
-
 /// `"IDS_COLLABORATION_ENTREPRISE_TABS_SYNC_DISABLED_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_COLLABORATION_ENTREPRISE_TABS_SYNC_DISABLED_BODY: &CStr =
     c"IDS_COLLABORATION_ENTREPRISE_TABS_SYNC_DISABLED_BODY";
@@ -23162,6 +23001,22 @@ pub const IDS_CONTEXTUAL_TASKS_CONTEXTUAL_TASKS_TITLE: &CStr =
 pub const IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL: &CStr =
     c"IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL";
 
+/// `"IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_IN_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_IN_SIDE_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_IN_SIDE_PANEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_IN_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_IN_CHROME: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_IN_CHROME";
+
+/// `"IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_PANEL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_CUSTOMIZE_CHROME_LABEL_PANEL";
+
 /// `"IDS_CONTEXTUAL_TASKS_ENTRY_POINT_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTEXTUAL_TASKS_ENTRY_POINT_TOOLTIP: &CStr =
     c"IDS_CONTEXTUAL_TASKS_ENTRY_POINT_TOOLTIP";
@@ -23227,6 +23082,38 @@ pub const IDS_CONTEXTUAL_TASKS_SIDE_PANEL_NEW_THREAD_TOOL_TIP: &CStr =
 pub const IDS_CONTEXTUAL_TASKS_SIDE_PANEL_HISTORY_TOOL_TIP: &CStr =
     c"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_HISTORY_TOOL_TIP";
 
+/// `"IDS_CONTEXTUAL_TASKS_AVATAR_TOOLTIP_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_AVATAR_TOOLTIP_HEADER: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_AVATAR_TOOLTIP_HEADER";
+
+/// `"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_BUTTON_ACCESSIBLE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_BUTTON_ACCESSIBLE_NAME: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_BUTTON_ACCESSIBLE_NAME";
+
+/// `"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_NAME_AND_EMAIL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_NAME_AND_EMAIL: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_NAME_AND_EMAIL";
+
+/// `"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_MANAGE_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_MANAGE_ACCOUNT: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_MANAGE_ACCOUNT";
+
+/// `"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT";
+
+/// `"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT_OF_ALL_ACCOUNTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT_OF_ALL_ACCOUNTS: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT_OF_ALL_ACCOUNTS";
+
+/// `"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT_OF_GOOGLE_COM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT_OF_GOOGLE_COM: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT_OF_GOOGLE_COM";
+
+/// `"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT_OF_ALL_GOOGLE_COM_ACCOUNTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT_OF_ALL_GOOGLE_COM_ACCOUNTS: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_ACCOUNT_MENU_SIGN_OUT_OF_ALL_GOOGLE_COM_ACCOUNTS";
+
 /// `"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_CONTEXT_TOOL_TIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTEXTUAL_TASKS_SIDE_PANEL_CONTEXT_TOOL_TIP: &CStr =
     c"IDS_CONTEXTUAL_TASKS_SIDE_PANEL_CONTEXT_TOOL_TIP";
@@ -23283,6 +23170,14 @@ pub const IDS_CONTEXTUAL_TASKS_LENS_REGION_CHIP_LABEL: &CStr =
 /// `"IDS_CONTEXTUAL_TASKS_LENS_REGION_CHIP_DISMISS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTEXTUAL_TASKS_LENS_REGION_CHIP_DISMISS_LABEL: &CStr =
     c"IDS_CONTEXTUAL_TASKS_LENS_REGION_CHIP_DISMISS_LABEL";
+
+/// `"IDS_CONTEXTUAL_TASKS_SEARCH_JOURNEY_CUE_ANCHORED_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_SEARCH_JOURNEY_CUE_ANCHORED_MESSAGE: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_SEARCH_JOURNEY_CUE_ANCHORED_MESSAGE";
+
+/// `"IDS_CONTEXTUAL_TASKS_SEARCH_JOURNEY_CUE_ACTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTEXTUAL_TASKS_SEARCH_JOURNEY_CUE_ACTION: &CStr =
+    c"IDS_CONTEXTUAL_TASKS_SEARCH_JOURNEY_CUE_ACTION";
 
 /// `"IDS_CANCEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CANCEL: &CStr = c"IDS_CANCEL";
@@ -23459,9 +23354,6 @@ pub const IDS_SEND_TAB_TO_SELF_DEVICE_ACTIVE_MINUTES: &CStr =
 /// `"IDS_SEND_TAB_TO_SELF_DEVICE_ACTIVE_HOURS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SEND_TAB_TO_SELF_DEVICE_ACTIVE_HOURS: &CStr =
     c"IDS_SEND_TAB_TO_SELF_DEVICE_ACTIVE_HOURS";
-
-/// `"IDS_NTP_TILES_AI_MODE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_TILES_AI_MODE_TITLE: &CStr = c"IDS_NTP_TILES_AI_MODE_TITLE";
 
 /// `"IDS_IOS_DESKTOP_PRICE_TRACKING_PROMO_NOTIFICATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IOS_DESKTOP_PRICE_TRACKING_PROMO_NOTIFICATION_TITLE: &CStr =
@@ -23951,6 +23843,46 @@ pub const IDS_PARENT_PERMISSION_PROMPT_APPROVE_BUTTON: &CStr =
 pub const IDS_PARENT_PERMISSION_PROMPT_CANCEL_BUTTON: &CStr =
     c"IDS_PARENT_PERMISSION_PROMPT_CANCEL_BUTTON";
 
+/// `"IDS_EXTENSION_PROMPT_SITE_ACCESS_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSION_PROMPT_SITE_ACCESS_HEADER: &CStr =
+    c"IDS_EXTENSION_PROMPT_SITE_ACCESS_HEADER";
+
+/// `"IDS_EXTENSION_PROMPT_SITE_ACCESS_ON_CLICK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSION_PROMPT_SITE_ACCESS_ON_CLICK: &CStr =
+    c"IDS_EXTENSION_PROMPT_SITE_ACCESS_ON_CLICK";
+
+/// `"IDS_EXTENSION_PROMPT_SITE_ACCESS_ON_CLICK_SUBTEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSION_PROMPT_SITE_ACCESS_ON_CLICK_SUBTEXT: &CStr =
+    c"IDS_EXTENSION_PROMPT_SITE_ACCESS_ON_CLICK_SUBTEXT";
+
+/// `"IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_ALL_SITES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_ALL_SITES: &CStr =
+    c"IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_ALL_SITES";
+
+/// `"IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_ALL_SITES_SUBTEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_ALL_SITES_SUBTEXT: &CStr =
+    c"IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_ALL_SITES_SUBTEXT";
+
+/// `"IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_LISTED_SITES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_LISTED_SITES: &CStr =
+    c"IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_LISTED_SITES";
+
+/// `"IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_LISTED_SITES_SUBTEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_LISTED_SITES_SUBTEXT: &CStr =
+    c"IDS_EXTENSION_PROMPT_SITE_ACCESS_ALWAYS_ON_LISTED_SITES_SUBTEXT";
+
+/// `"IDS_EXTENSION_PROMPT_SITE_ACCESS_HOST_AND_SUBDOMAIN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSION_PROMPT_SITE_ACCESS_HOST_AND_SUBDOMAIN: &CStr =
+    c"IDS_EXTENSION_PROMPT_SITE_ACCESS_HOST_AND_SUBDOMAIN";
+
+/// `"IDS_EXTENSION_PROMPT_SITE_ACCESS_LISTED_SITES_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSION_PROMPT_SITE_ACCESS_LISTED_SITES_ARIA_LABEL: &CStr =
+    c"IDS_EXTENSION_PROMPT_SITE_ACCESS_LISTED_SITES_ARIA_LABEL";
+
+/// `"IDS_EXTENSION_PROMPT_SITE_ACCESS_SHOW_ALL_SITES_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSION_PROMPT_SITE_ACCESS_SHOW_ALL_SITES_ARIA_LABEL: &CStr =
+    c"IDS_EXTENSION_PROMPT_SITE_ACCESS_SHOW_ALL_SITES_ARIA_LABEL";
+
 /// `"IDS_ACCESS_CODE_CAST_ACCESS_CODE_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCESS_CODE_CAST_ACCESS_CODE_MESSAGE: &CStr =
     c"IDS_ACCESS_CODE_CAST_ACCESS_CODE_MESSAGE";
@@ -24018,6 +23950,150 @@ pub const IDS_ACCESS_CODE_CAST_SUBMIT: &CStr = c"IDS_ACCESS_CODE_CAST_SUBMIT";
 
 /// `"IDS_ACCESS_CODE_CAST_USE_CAMERA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCESS_CODE_CAST_USE_CAMERA: &CStr = c"IDS_ACCESS_CODE_CAST_USE_CAMERA";
+
+/// `"IDS_ACTION_SYNONYMS_SHOW_PASSWORD_MANAGER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SHOW_PASSWORD_MANAGER: &CStr =
+    c"IDS_ACTION_SYNONYMS_SHOW_PASSWORD_MANAGER";
+
+/// `"IDS_ACTION_SYNONYMS_SHOW_PAYMENT_METHODS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SHOW_PAYMENT_METHODS: &CStr =
+    c"IDS_ACTION_SYNONYMS_SHOW_PAYMENT_METHODS";
+
+/// `"IDS_ACTION_SYNONYMS_SHOW_CONTACT_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SHOW_CONTACT_INFO: &CStr = c"IDS_ACTION_SYNONYMS_SHOW_CONTACT_INFO";
+
+/// `"IDS_ACTION_SYNONYMS_CUSTOMIZE_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_CUSTOMIZE_CHROME: &CStr = c"IDS_ACTION_SYNONYMS_CUSTOMIZE_CHROME";
+
+/// `"IDS_ACTION_SYNONYMS_CLOSE_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_CLOSE_PROFILE: &CStr = c"IDS_ACTION_SYNONYMS_CLOSE_PROFILE";
+
+/// `"IDS_ACTION_SYNONYMS_MANAGE_GOOGLE_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_MANAGE_GOOGLE_ACCOUNT: &CStr =
+    c"IDS_ACTION_SYNONYMS_MANAGE_GOOGLE_ACCOUNT";
+
+/// `"IDS_ACTION_SYNONYMS_OPEN_GUEST_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_OPEN_GUEST_PROFILE: &CStr = c"IDS_ACTION_SYNONYMS_OPEN_GUEST_PROFILE";
+
+/// `"IDS_ACTION_SYNONYMS_ADD_NEW_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_ADD_NEW_PROFILE: &CStr = c"IDS_ACTION_SYNONYMS_ADD_NEW_PROFILE";
+
+/// `"IDS_ACTION_SYNONYMS_MANAGE_CHROME_PROFILES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_MANAGE_CHROME_PROFILES: &CStr =
+    c"IDS_ACTION_SYNONYMS_MANAGE_CHROME_PROFILES";
+
+/// `"IDS_ACTION_SYNONYMS_SHOW_HISTORY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SHOW_HISTORY: &CStr = c"IDS_ACTION_SYNONYMS_SHOW_HISTORY";
+
+/// `"IDS_ACTION_SYNONYMS_SIDE_PANEL_SHOW_HISTORY_CLUSTER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SIDE_PANEL_SHOW_HISTORY_CLUSTER: &CStr =
+    c"IDS_ACTION_SYNONYMS_SIDE_PANEL_SHOW_HISTORY_CLUSTER";
+
+/// `"IDS_ACTION_SYNONYMS_BOOKMARK_THIS_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_BOOKMARK_THIS_TAB: &CStr = c"IDS_ACTION_SYNONYMS_BOOKMARK_THIS_TAB";
+
+/// `"IDS_ACTION_SYNONYMS_BOOKMARK_ALL_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_BOOKMARK_ALL_TABS: &CStr = c"IDS_ACTION_SYNONYMS_BOOKMARK_ALL_TABS";
+
+/// `"IDS_ACTION_SYNONYMS_SHOW_BOOKMARK_BAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SHOW_BOOKMARK_BAR: &CStr = c"IDS_ACTION_SYNONYMS_SHOW_BOOKMARK_BAR";
+
+/// `"IDS_ACTION_SYNONYMS_SHOW_BOOKMARK_MANAGER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SHOW_BOOKMARK_MANAGER: &CStr =
+    c"IDS_ACTION_SYNONYMS_SHOW_BOOKMARK_MANAGER";
+
+/// `"IDS_ACTION_SYNONYMS_IMPORT_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_IMPORT_SETTINGS: &CStr = c"IDS_ACTION_SYNONYMS_IMPORT_SETTINGS";
+
+/// `"IDS_ACTION_SYNONYMS_SIDE_PANEL_SHOW_READING_LIST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SIDE_PANEL_SHOW_READING_LIST: &CStr =
+    c"IDS_ACTION_SYNONYMS_SIDE_PANEL_SHOW_READING_LIST";
+
+/// `"IDS_ACTION_SYNONYMS_MANAGE_EXTENSIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_MANAGE_EXTENSIONS: &CStr = c"IDS_ACTION_SYNONYMS_MANAGE_EXTENSIONS";
+
+/// `"IDS_ACTION_SYNONYMS_VISIT_CHROME_WEB_STORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_VISIT_CHROME_WEB_STORE: &CStr =
+    c"IDS_ACTION_SYNONYMS_VISIT_CHROME_WEB_STORE";
+
+/// `"IDS_ACTION_SYNONYMS_ZOOM_PLUS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_ZOOM_PLUS: &CStr = c"IDS_ACTION_SYNONYMS_ZOOM_PLUS";
+
+/// `"IDS_ACTION_SYNONYMS_ZOOM_MINUS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_ZOOM_MINUS: &CStr = c"IDS_ACTION_SYNONYMS_ZOOM_MINUS";
+
+/// `"IDS_ACTION_SYNONYMS_FULLSCREEN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_FULLSCREEN: &CStr = c"IDS_ACTION_SYNONYMS_FULLSCREEN";
+
+/// `"IDS_ACTION_SYNONYMS_FIND"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_FIND: &CStr = c"IDS_ACTION_SYNONYMS_FIND";
+
+/// `"IDS_ACTION_SYNONYMS_SAVE_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SAVE_PAGE: &CStr = c"IDS_ACTION_SYNONYMS_SAVE_PAGE";
+
+/// `"IDS_ACTION_SYNONYMS_INSTALL_PWA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_INSTALL_PWA: &CStr = c"IDS_ACTION_SYNONYMS_INSTALL_PWA";
+
+/// `"IDS_ACTION_SYNONYMS_CREATE_SHORTCUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_CREATE_SHORTCUT: &CStr = c"IDS_ACTION_SYNONYMS_CREATE_SHORTCUT";
+
+/// `"IDS_ACTION_SYNONYMS_SEND_TAB_TO_SELF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SEND_TAB_TO_SELF: &CStr = c"IDS_ACTION_SYNONYMS_SEND_TAB_TO_SELF";
+
+/// `"IDS_ACTION_SYNONYMS_QR_CODE_GENERATOR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_QR_CODE_GENERATOR: &CStr = c"IDS_ACTION_SYNONYMS_QR_CODE_GENERATOR";
+
+/// `"IDS_ACTION_SYNONYMS_ROUTE_MEDIA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_ROUTE_MEDIA: &CStr = c"IDS_ACTION_SYNONYMS_ROUTE_MEDIA";
+
+/// `"IDS_ACTION_SYNONYMS_TAB_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_TAB_SEARCH: &CStr = c"IDS_ACTION_SYNONYMS_TAB_SEARCH";
+
+/// `"IDS_ACTION_SYNONYMS_NAME_WINDOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_NAME_WINDOW: &CStr = c"IDS_ACTION_SYNONYMS_NAME_WINDOW";
+
+/// `"IDS_ACTION_SYNONYMS_TOGGLE_VERTICAL_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_TOGGLE_VERTICAL_TABS: &CStr =
+    c"IDS_ACTION_SYNONYMS_TOGGLE_VERTICAL_TABS";
+
+/// `"IDS_ACTION_SYNONYMS_SIDE_PANEL_CUSTOMIZE_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SIDE_PANEL_CUSTOMIZE_CHROME: &CStr =
+    c"IDS_ACTION_SYNONYMS_SIDE_PANEL_CUSTOMIZE_CHROME";
+
+/// `"IDS_ACTION_SYNONYMS_SHOW_READING_MODE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SHOW_READING_MODE: &CStr = c"IDS_ACTION_SYNONYMS_SHOW_READING_MODE";
+
+/// `"IDS_ACTION_SYNONYMS_PERFORMANCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_PERFORMANCE: &CStr = c"IDS_ACTION_SYNONYMS_PERFORMANCE";
+
+/// `"IDS_ACTION_SYNONYMS_TASK_MANAGER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_TASK_MANAGER: &CStr = c"IDS_ACTION_SYNONYMS_TASK_MANAGER";
+
+/// `"IDS_ACTION_SYNONYMS_DEV_TOOLS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_DEV_TOOLS: &CStr = c"IDS_ACTION_SYNONYMS_DEV_TOOLS";
+
+/// `"IDS_ACTION_SYNONYMS_NEW_INCOGNITO_WINDOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_NEW_INCOGNITO_WINDOW: &CStr =
+    c"IDS_ACTION_SYNONYMS_NEW_INCOGNITO_WINDOW";
+
+/// `"IDS_ACTION_SYNONYMS_SHOW_LENS_OVERLAY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_SHOW_LENS_OVERLAY: &CStr = c"IDS_ACTION_SYNONYMS_SHOW_LENS_OVERLAY";
+
+/// `"IDS_ACTION_SYNONYMS_OPEN_GLIC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_OPEN_GLIC: &CStr = c"IDS_ACTION_SYNONYMS_OPEN_GLIC";
+
+/// `"IDS_ACTION_SYNONYMS_CLEAR_BROWSING_DATA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_CLEAR_BROWSING_DATA: &CStr =
+    c"IDS_ACTION_SYNONYMS_CLEAR_BROWSING_DATA";
+
+/// `"IDS_ACTION_SYNONYMS_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_OPTIONS: &CStr = c"IDS_ACTION_SYNONYMS_OPTIONS";
+
+/// `"IDS_ACTION_SYNONYMS_ABOUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_ABOUT: &CStr = c"IDS_ACTION_SYNONYMS_ABOUT";
+
+/// `"IDS_ACTION_SYNONYMS_EXIT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTION_SYNONYMS_EXIT: &CStr = c"IDS_ACTION_SYNONYMS_EXIT";
 
 /// `"IDS_HANDOFF_TAKE_OVER_TASK_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HANDOFF_TAKE_OVER_TASK_LABEL: &CStr = c"IDS_HANDOFF_TAKE_OVER_TASK_LABEL";
@@ -24159,6 +24235,18 @@ pub const IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY: &CStr =
 /// `"IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY_FALLBACK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY_FALLBACK: &CStr =
     c"IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY_FALLBACK";
+
+/// `"IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_TITLE_V2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_TITLE_V2: &CStr =
+    c"IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_TITLE_V2";
+
+/// `"IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY_STARTED_WITH_TITLE_V2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY_STARTED_WITH_TITLE_V2: &CStr =
+    c"IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY_STARTED_WITH_TITLE_V2";
+
+/// `"IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY_STARTED_V2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY_STARTED_V2: &CStr =
+    c"IDS_ACTOR_EXPERIMENTAL_TRIGGERING_NOTIFICATION_BODY_STARTED_V2";
 
 /// `"IDS_ACTOR_NOTIFICATION_BODY_WORKING_WITH_STEP_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACTOR_NOTIFICATION_BODY_WORKING_WITH_STEP_INFO: &CStr =
@@ -24519,17 +24607,6 @@ pub const IDS_BOOKMARK_BAR_SUBMENU_ONLY_ON_NTP: &CStr = c"IDS_BOOKMARK_BAR_SUBME
 /// `"IDS_BOOKMARK_BAR_SHOULD_OPEN_ALL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_BOOKMARK_BAR_SHOULD_OPEN_ALL: &CStr = c"IDS_BOOKMARK_BAR_SHOULD_OPEN_ALL";
 
-/// `"IDS_BOOKMARK_BAR_ALREADY_CREATED_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BOOKMARK_BAR_ALREADY_CREATED_GROUP: &CStr = c"IDS_BOOKMARK_BAR_ALREADY_CREATED_GROUP";
-
-/// `"IDS_BOOKMARK_BAR_REPLACE_OR_CREATE_NEW_GROUP_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BOOKMARK_BAR_REPLACE_OR_CREATE_NEW_GROUP_TITLE: &CStr =
-    c"IDS_BOOKMARK_BAR_REPLACE_OR_CREATE_NEW_GROUP_TITLE";
-
-/// `"IDS_BOOKMARK_BAR_REPLACE_OLD_GROUP_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BOOKMARK_BAR_REPLACE_OLD_GROUP_BUTTON: &CStr =
-    c"IDS_BOOKMARK_BAR_REPLACE_OLD_GROUP_BUTTON";
-
 /// `"IDS_BOOKMARK_BUBBLE_PAGE_BOOKMARKED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_BOOKMARK_BUBBLE_PAGE_BOOKMARKED: &CStr = c"IDS_BOOKMARK_BUBBLE_PAGE_BOOKMARKED";
 
@@ -24868,6 +24945,9 @@ pub const IDS_TAB_AX_LABEL_GLIC_SHARING: &CStr = c"IDS_TAB_AX_LABEL_GLIC_SHARING
 /// `"IDS_GLIC_PROMO_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_PROMO_BODY: &CStr = c"IDS_GLIC_PROMO_BODY";
 
+/// `"IDS_GEIC_PROMO_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GEIC_PROMO_BODY: &CStr = c"IDS_GEIC_PROMO_BODY";
+
 /// `"IDS_GLIC_STATUS_ICON_MENU_CUSTOMIZE_KEYBOARD_SHORTCUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_STATUS_ICON_MENU_CUSTOMIZE_KEYBOARD_SHORTCUT: &CStr =
     c"IDS_GLIC_STATUS_ICON_MENU_CUSTOMIZE_KEYBOARD_SHORTCUT";
@@ -24925,6 +25005,12 @@ pub const IDS_GLIC_SIGN_IN_NOTICE: &CStr = c"IDS_GLIC_SIGN_IN_NOTICE";
 /// `"IDS_GLIC_SIGN_IN_NOTICE_ACTION_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_SIGN_IN_NOTICE_ACTION_BUTTON: &CStr = c"IDS_GLIC_SIGN_IN_NOTICE_ACTION_BUTTON";
 
+/// `"IDS_GEIC_SIGN_IN_NOTICE_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GEIC_SIGN_IN_NOTICE_HEADER: &CStr = c"IDS_GEIC_SIGN_IN_NOTICE_HEADER";
+
+/// `"IDS_GEIC_SIGN_IN_NOTICE_ACTION_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GEIC_SIGN_IN_NOTICE_ACTION_BUTTON: &CStr = c"IDS_GEIC_SIGN_IN_NOTICE_ACTION_BUTTON";
+
 /// `"IDS_GLIC_INELIGIBLE_PROFILE_NOTICE_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_INELIGIBLE_PROFILE_NOTICE_HEADER: &CStr =
     c"IDS_GLIC_INELIGIBLE_PROFILE_NOTICE_HEADER";
@@ -24954,6 +25040,70 @@ pub const IDS_GLIC_INELIGIBLE_ACCOUNT_NOTICE_HEADER: &CStr =
 
 /// `"IDS_GLIC_INELIGIBLE_ACCOUNT_NOTICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_INELIGIBLE_ACCOUNT_NOTICE: &CStr = c"IDS_GLIC_INELIGIBLE_ACCOUNT_NOTICE";
+
+/// `"IDS_GLIC_RELAUNCH_REQUIRED_GEMINI_TO_GEIC_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_RELAUNCH_REQUIRED_GEMINI_TO_GEIC_HEADER: &CStr =
+    c"IDS_GLIC_RELAUNCH_REQUIRED_GEMINI_TO_GEIC_HEADER";
+
+/// `"IDS_GLIC_RELAUNCH_REQUIRED_GEMINI_TO_GEIC_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_RELAUNCH_REQUIRED_GEMINI_TO_GEIC_BODY: &CStr =
+    c"IDS_GLIC_RELAUNCH_REQUIRED_GEMINI_TO_GEIC_BODY";
+
+/// `"IDS_GLIC_RELAUNCH_REQUIRED_ACTION_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_RELAUNCH_REQUIRED_ACTION_BUTTON: &CStr =
+    c"IDS_GLIC_RELAUNCH_REQUIRED_ACTION_BUTTON";
+
+/// `"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_HEADER: &CStr =
+    c"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_HEADER";
+
+/// `"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_1: &CStr =
+    c"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_1";
+
+/// `"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_2: &CStr =
+    c"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_2";
+
+/// `"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_3"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_3: &CStr =
+    c"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_3";
+
+/// `"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_OTHER_GEIC_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_OTHER_GEIC_HEADER: &CStr =
+    c"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_OTHER_GEIC_HEADER";
+
+/// `"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_OTHER_GEIC_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_OTHER_GEIC_BODY: &CStr =
+    c"IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_OTHER_GEIC_BODY";
+
+/// `"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEMINI_TO_GEIC_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEMINI_TO_GEIC_HEADER: &CStr =
+    c"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEMINI_TO_GEIC_HEADER";
+
+/// `"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEMINI_TO_GEIC_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEMINI_TO_GEIC_BODY: &CStr =
+    c"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEMINI_TO_GEIC_BODY";
+
+/// `"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_GEMINI_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_GEMINI_HEADER: &CStr =
+    c"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_GEMINI_HEADER";
+
+/// `"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_GEMINI_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_GEMINI_BODY: &CStr =
+    c"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_GEMINI_BODY";
+
+/// `"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_OTHER_GEIC_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_OTHER_GEIC_HEADER: &CStr =
+    c"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_OTHER_GEIC_HEADER";
+
+/// `"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_OTHER_GEIC_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_OTHER_GEIC_BODY: &CStr =
+    c"IDS_GLIC_PROVIDER_SWITCH_NOTICE_GEIC_TO_OTHER_GEIC_BODY";
+
+/// `"IDS_GLIC_PROVIDER_SWITCH_NOTICE_ACTION_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_PROVIDER_SWITCH_NOTICE_ACTION_BUTTON: &CStr =
+    c"IDS_GLIC_PROVIDER_SWITCH_NOTICE_ACTION_BUTTON";
 
 /// `"IDS_GLIC_MANAGED_BY_ORGANIZATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_MANAGED_BY_ORGANIZATION: &CStr = c"IDS_GLIC_MANAGED_BY_ORGANIZATION";
@@ -24988,10 +25138,6 @@ pub const IDS_SETTINGS_GLIC_INLINE_CUE_MENU_PREVIEW: &CStr =
 pub const IDS_SETTINGS_GLIC_INLINE_CUE_MENU_PREVIEW_TEXT: &CStr =
     c"IDS_SETTINGS_GLIC_INLINE_CUE_MENU_PREVIEW_TEXT";
 
-/// `"IDS_SETTINGS_GLIC_INLINE_CUE_MENU_PREVIEW_PILL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_GLIC_INLINE_CUE_MENU_PREVIEW_PILL: &CStr =
-    c"IDS_SETTINGS_GLIC_INLINE_CUE_MENU_PREVIEW_PILL";
-
 /// `"IDS_SETTINGS_GLIC_INLINE_CUE_MENU_BLOCKED_EXCEPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_GLIC_INLINE_CUE_MENU_BLOCKED_EXCEPTIONS: &CStr =
     c"IDS_SETTINGS_GLIC_INLINE_CUE_MENU_BLOCKED_EXCEPTIONS";
@@ -24999,6 +25145,14 @@ pub const IDS_SETTINGS_GLIC_INLINE_CUE_MENU_BLOCKED_EXCEPTIONS: &CStr =
 /// `"IDS_SETTINGS_GLIC_INLINE_CUE_MENU_ADD_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_GLIC_INLINE_CUE_MENU_ADD_SITE: &CStr =
     c"IDS_SETTINGS_GLIC_INLINE_CUE_MENU_ADD_SITE";
+
+/// `"IDS_SETTINGS_GLIC_INLINE_CUE_MENU_EXPLAIN_TOGGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GLIC_INLINE_CUE_MENU_EXPLAIN_TOGGLE: &CStr =
+    c"IDS_SETTINGS_GLIC_INLINE_CUE_MENU_EXPLAIN_TOGGLE";
+
+/// `"IDS_SETTINGS_GLIC_INLINE_CUE_MENU_EXPLAIN_TOGGLE_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GLIC_INLINE_CUE_MENU_EXPLAIN_TOGGLE_SUBLABEL: &CStr =
+    c"IDS_SETTINGS_GLIC_INLINE_CUE_MENU_EXPLAIN_TOGGLE_SUBLABEL";
 
 /// `"IDS_SETTINGS_GLIC_PREFERENCES_SECTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_GLIC_PREFERENCES_SECTION: &CStr = c"IDS_SETTINGS_GLIC_PREFERENCES_SECTION";
@@ -25290,6 +25444,14 @@ pub const IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_2: &CStr =
 pub const IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_2_V2: &CStr =
     c"IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_2_V2";
 
+/// `"IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_2_COUNTRY_VARIANT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_2_COUNTRY_VARIANT: &CStr =
+    c"IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_2_COUNTRY_VARIANT";
+
+/// `"IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_2_V2_COUNTRY_VARIANT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_2_V2_COUNTRY_VARIANT: &CStr =
+    c"IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_2_V2_COUNTRY_VARIANT";
+
 /// `"IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_SAFELY_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_SAFELY_ARIA_LABEL: &CStr =
     c"IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_SAFELY_ARIA_LABEL";
@@ -25408,6 +25570,9 @@ pub const IDS_GLIC_SELECTION_CTA_EXPLAIN: &CStr = c"IDS_GLIC_SELECTION_CTA_EXPLA
 pub const IDS_GLIC_BUTTON_ENTRYPOINT_ASK_ABOUT_THIS_PAGE_LABEL: &CStr =
     c"IDS_GLIC_BUTTON_ENTRYPOINT_ASK_ABOUT_THIS_PAGE_LABEL";
 
+/// `"IDS_GLIC_TOOLBAR_ASK_ABOUT_THIS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_TOOLBAR_ASK_ABOUT_THIS_LABEL: &CStr = c"IDS_GLIC_TOOLBAR_ASK_ABOUT_THIS_LABEL";
+
 /// `"IDS_GLIC_SELECTION_AUTO_SEND_PROMPT_TELL_ME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_SELECTION_AUTO_SEND_PROMPT_TELL_ME: &CStr =
     c"IDS_GLIC_SELECTION_AUTO_SEND_PROMPT_TELL_ME";
@@ -25416,18 +25581,30 @@ pub const IDS_GLIC_SELECTION_AUTO_SEND_PROMPT_TELL_ME: &CStr =
 pub const IDS_GLIC_SELECTION_AUTO_SEND_PROMPT_EXPLAIN: &CStr =
     c"IDS_GLIC_SELECTION_AUTO_SEND_PROMPT_EXPLAIN";
 
-/// `"IDS_CONTENT_CONTEXT_GLICSHAREIMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_GLICSHAREIMAGE: &CStr = c"IDS_CONTENT_CONTEXT_GLICSHAREIMAGE";
-
 /// `"IDS_GLIC_CONTEXT_MENU_SUMMARIZE_PAGE_WITH_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_CONTEXT_MENU_SUMMARIZE_PAGE_WITH_GEMINI: &CStr =
     c"IDS_GLIC_CONTEXT_MENU_SUMMARIZE_PAGE_WITH_GEMINI";
+
+/// `"IDS_GLIC_CONTEXT_MENU_ASK_ABOUT_SELECTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_CONTEXT_MENU_ASK_ABOUT_SELECTION: &CStr =
+    c"IDS_GLIC_CONTEXT_MENU_ASK_ABOUT_SELECTION";
+
+/// `"IDS_GLIC_CONTEXT_MENU_ASK_ABOUT_THIS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_CONTEXT_MENU_ASK_ABOUT_THIS: &CStr = c"IDS_GLIC_CONTEXT_MENU_ASK_ABOUT_THIS";
+
+/// `"IDS_GLIC_CONTEXT_MENU_ASK_ABOUT_THIS_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_CONTEXT_MENU_ASK_ABOUT_THIS_PAGE: &CStr =
+    c"IDS_GLIC_CONTEXT_MENU_ASK_ABOUT_THIS_PAGE";
 
 /// `"IDS_GLIC_SUMMARIZE_PAGE_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_SUMMARIZE_PAGE_PROMPT: &CStr = c"IDS_GLIC_SUMMARIZE_PAGE_PROMPT";
 
 /// `"IDS_GLIC_CONTEXT_MENU_ASK_GEMINI_ABOUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_CONTEXT_MENU_ASK_GEMINI_ABOUT: &CStr = c"IDS_GLIC_CONTEXT_MENU_ASK_GEMINI_ABOUT";
+
+/// `"IDS_GLIC_CONTEXT_MENU_ASK_GEMINI_ABOUT_PAGE_AND_SELECTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_CONTEXT_MENU_ASK_GEMINI_ABOUT_PAGE_AND_SELECTION: &CStr =
+    c"IDS_GLIC_CONTEXT_MENU_ASK_GEMINI_ABOUT_PAGE_AND_SELECTION";
 
 /// `"IDS_GLIC_PROMO_CONFIRM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_PROMO_CONFIRM: &CStr = c"IDS_GLIC_PROMO_CONFIRM";
@@ -25447,23 +25624,36 @@ pub const IDS_GLIC_SHORTCUT_IPH_TEXT: &CStr = c"IDS_GLIC_SHORTCUT_IPH_TEXT";
 /// `"IDS_GLIC_SELECTION_ASK_ABOUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_SELECTION_ASK_ABOUT: &CStr = c"IDS_GLIC_SELECTION_ASK_ABOUT";
 
-/// `"IDS_GLIC_SELECTION_MENU_HIDE_FOR_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLIC_SELECTION_MENU_HIDE_FOR_SITE: &CStr = c"IDS_GLIC_SELECTION_MENU_HIDE_FOR_SITE";
+/// `"IDS_GLIC_SELECTION_ASK_GEMINI_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_SELECTION_ASK_GEMINI_MORE: &CStr = c"IDS_GLIC_SELECTION_ASK_GEMINI_MORE";
+
+/// `"IDS_GLIC_SELECTION_SUBMIT_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_SELECTION_SUBMIT_PROMPT: &CStr = c"IDS_GLIC_SELECTION_SUBMIT_PROMPT";
+
+/// `"IDS_GLIC_SELECTION_ENDPOINT_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_SELECTION_ENDPOINT_GEMINI: &CStr = c"IDS_GLIC_SELECTION_ENDPOINT_GEMINI";
+
+/// `"IDS_GLIC_SELECTION_ENDPOINT_GOOGLE_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_SELECTION_ENDPOINT_GOOGLE_SEARCH: &CStr =
+    c"IDS_GLIC_SELECTION_ENDPOINT_GOOGLE_SEARCH";
+
+/// `"IDS_GLIC_SELECTION_ASK_GOOGLE_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_SELECTION_ASK_GOOGLE_PLACEHOLDER: &CStr =
+    c"IDS_GLIC_SELECTION_ASK_GOOGLE_PLACEHOLDER";
+
+/// `"IDS_GLIC_SELECTION_SWITCH_PROVIDER_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_SELECTION_SWITCH_PROVIDER_TOOLTIP: &CStr =
+    c"IDS_GLIC_SELECTION_SWITCH_PROVIDER_TOOLTIP";
+
+/// `"IDS_GLIC_SELECTION_FETCHING_PAGE_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_SELECTION_FETCHING_PAGE_CONTENT: &CStr =
+    c"IDS_GLIC_SELECTION_FETCHING_PAGE_CONTENT";
+
+/// `"IDS_GLIC_SELECTION_SHARING_DISCLAIMER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_SELECTION_SHARING_DISCLAIMER: &CStr = c"IDS_GLIC_SELECTION_SHARING_DISCLAIMER";
 
 /// `"IDS_GLIC_SELECTION_HIDDEN_TOAST_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_SELECTION_HIDDEN_TOAST_BODY: &CStr = c"IDS_GLIC_SELECTION_HIDDEN_TOAST_BODY";
-
-/// `"IDS_GLIC_SELECTION_ASK_MORE_ABOUT_THIS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLIC_SELECTION_ASK_MORE_ABOUT_THIS: &CStr = c"IDS_GLIC_SELECTION_ASK_MORE_ABOUT_THIS";
-
-/// `"IDS_GLIC_SELECTION_MORE_SKILLS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLIC_SELECTION_MORE_SKILLS: &CStr = c"IDS_GLIC_SELECTION_MORE_SKILLS";
-
-/// `"IDS_GLIC_SELECTION_YOUR_SKILLS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLIC_SELECTION_YOUR_SKILLS: &CStr = c"IDS_GLIC_SELECTION_YOUR_SKILLS";
-
-/// `"IDS_GLIC_SELECTION_FOR_THIS_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLIC_SELECTION_FOR_THIS_PAGE: &CStr = c"IDS_GLIC_SELECTION_FOR_THIS_PAGE";
 
 /// `"IDS_EDUCATIONAL_TIP_GLIC_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EDUCATIONAL_TIP_GLIC_TITLE: &CStr = c"IDS_EDUCATIONAL_TIP_GLIC_TITLE";
@@ -25511,6 +25701,9 @@ pub const IDS_GLIC_CHAT_HIDDEN_TITLE: &CStr = c"IDS_GLIC_CHAT_HIDDEN_TITLE";
 /// `"IDS_GLIC_CHAT_HIDDEN_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_CHAT_HIDDEN_DESCRIPTION: &CStr = c"IDS_GLIC_CHAT_HIDDEN_DESCRIPTION";
 
+/// `"IDS_GLIC_TOAST_TITLE_AND_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_TOAST_TITLE_AND_DESCRIPTION: &CStr = c"IDS_GLIC_TOAST_TITLE_AND_DESCRIPTION";
+
 /// `"IDS_GLIC_TASK_PAUSED_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_TASK_PAUSED_TITLE: &CStr = c"IDS_GLIC_TASK_PAUSED_TITLE";
 
@@ -25542,21 +25735,60 @@ pub const IDS_GLIC_HOTKEY_SHIFT: &CStr = c"IDS_GLIC_HOTKEY_SHIFT";
 /// `"IDS_GLIC_HOTKEY_G"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLIC_HOTKEY_G: &CStr = c"IDS_GLIC_HOTKEY_G";
 
+/// `"IDS_GLIC_DRIVE_PICKER_RECENT_TAB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_DRIVE_PICKER_RECENT_TAB_LABEL: &CStr = c"IDS_GLIC_DRIVE_PICKER_RECENT_TAB_LABEL";
+
+/// `"IDS_GLIC_DRIVE_PICKER_MY_DRIVE_TAB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_DRIVE_PICKER_MY_DRIVE_TAB_LABEL: &CStr =
+    c"IDS_GLIC_DRIVE_PICKER_MY_DRIVE_TAB_LABEL";
+
+/// `"IDS_GLIC_DRIVE_PICKER_SHARED_DRIVES_TAB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_DRIVE_PICKER_SHARED_DRIVES_TAB_LABEL: &CStr =
+    c"IDS_GLIC_DRIVE_PICKER_SHARED_DRIVES_TAB_LABEL";
+
+/// `"IDS_GLIC_DRIVE_PICKER_SHARED_WITH_ME_TAB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_DRIVE_PICKER_SHARED_WITH_ME_TAB_LABEL: &CStr =
+    c"IDS_GLIC_DRIVE_PICKER_SHARED_WITH_ME_TAB_LABEL";
+
+/// `"IDS_GLIC_DRIVE_PICKER_STARRED_TAB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_DRIVE_PICKER_STARRED_TAB_LABEL: &CStr =
+    c"IDS_GLIC_DRIVE_PICKER_STARRED_TAB_LABEL";
+
+/// `"IDS_GLIC_WHATS_NEW_QUIZZES_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_WHATS_NEW_QUIZZES_PROMPT: &CStr = c"IDS_GLIC_WHATS_NEW_QUIZZES_PROMPT";
+
+/// `"IDS_SETTINGS_GEIC_ROW_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GEIC_ROW_SUBLABEL: &CStr = c"IDS_SETTINGS_GEIC_ROW_SUBLABEL";
+
+/// `"IDS_SETTINGS_GEIC_INTRO_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GEIC_INTRO_HEADING: &CStr = c"IDS_SETTINGS_GEIC_INTRO_HEADING";
+
+/// `"IDS_SETTINGS_GEIC_INTRO_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GEIC_INTRO_DESCRIPTION: &CStr = c"IDS_SETTINGS_GEIC_INTRO_DESCRIPTION";
+
+/// `"IDS_SETTINGS_GEIC_SWITCH_TO_GIC_CONSIDER_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GEIC_SWITCH_TO_GIC_CONSIDER_1: &CStr =
+    c"IDS_SETTINGS_GEIC_SWITCH_TO_GIC_CONSIDER_1";
+
+/// `"IDS_SETTINGS_GEIC_SWITCH_TO_GIC_CONSIDER_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GEIC_SWITCH_TO_GIC_CONSIDER_2: &CStr =
+    c"IDS_SETTINGS_GEIC_SWITCH_TO_GIC_CONSIDER_2";
+
+/// `"IDS_SETTINGS_GEIC_SWITCH_CONSIDER_CHAT_HISTORY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GEIC_SWITCH_CONSIDER_CHAT_HISTORY: &CStr =
+    c"IDS_SETTINGS_GEIC_SWITCH_CONSIDER_CHAT_HISTORY";
+
+/// `"IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_CONSIDER_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_CONSIDER_1: &CStr =
+    c"IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_CONSIDER_1";
+
+/// `"IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_CONSIDER_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_CONSIDER_2: &CStr =
+    c"IDS_SETTINGS_GLIC_SWITCH_TO_GEIC_CONSIDER_2";
+
 /// `"IDS_GLOBAL_MEDIA_CONTROLS_ICON_TOOLTIP_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLOBAL_MEDIA_CONTROLS_ICON_TOOLTIP_TEXT: &CStr =
     c"IDS_GLOBAL_MEDIA_CONTROLS_ICON_TOOLTIP_TEXT";
-
-/// `"IDS_GLOBAL_MEDIA_CONTROLS_DEVICES_LABEL_WITH_COLON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLOBAL_MEDIA_CONTROLS_DEVICES_LABEL_WITH_COLON: &CStr =
-    c"IDS_GLOBAL_MEDIA_CONTROLS_DEVICES_LABEL_WITH_COLON";
-
-/// `"IDS_GLOBAL_MEDIA_CONTROLS_DEVICES_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLOBAL_MEDIA_CONTROLS_DEVICES_LABEL: &CStr =
-    c"IDS_GLOBAL_MEDIA_CONTROLS_DEVICES_LABEL";
-
-/// `"IDS_GLOBAL_MEDIA_CONTROLS_STOP_CASTING_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLOBAL_MEDIA_CONTROLS_STOP_CASTING_BUTTON_LABEL: &CStr =
-    c"IDS_GLOBAL_MEDIA_CONTROLS_STOP_CASTING_BUTTON_LABEL";
 
 /// `"IDS_GLOBAL_MEDIA_CONTROLS_LIVE_CAPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GLOBAL_MEDIA_CONTROLS_LIVE_CAPTION: &CStr = c"IDS_GLOBAL_MEDIA_CONTROLS_LIVE_CAPTION";
@@ -25844,25 +26076,6 @@ pub const IDS_MEDIA_ROUTER_SINK_VIEW_STOP_SCREEN_ACCESSIBLE_NAME: &CStr =
 pub const IDS_MEDIA_ROUTER_SINK_VIEW_STOP_TAB_ACCESSIBLE_NAME: &CStr =
     c"IDS_MEDIA_ROUTER_SINK_VIEW_STOP_TAB_ACCESSIBLE_NAME";
 
-/// `"IDS_MEDIA_ROUTER_REMOTING_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_ROUTER_REMOTING_DIALOG_TITLE: &CStr = c"IDS_MEDIA_ROUTER_REMOTING_DIALOG_TITLE";
-
-/// `"IDS_MEDIA_ROUTER_REMOTING_DIALOG_BODY_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_ROUTER_REMOTING_DIALOG_BODY_TEXT: &CStr =
-    c"IDS_MEDIA_ROUTER_REMOTING_DIALOG_BODY_TEXT";
-
-/// `"IDS_MEDIA_ROUTER_REMOTING_DIALOG_CHECKBOX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_ROUTER_REMOTING_DIALOG_CHECKBOX: &CStr =
-    c"IDS_MEDIA_ROUTER_REMOTING_DIALOG_CHECKBOX";
-
-/// `"IDS_MEDIA_ROUTER_REMOTING_DIALOG_OPTIMIZE_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_ROUTER_REMOTING_DIALOG_OPTIMIZE_BUTTON: &CStr =
-    c"IDS_MEDIA_ROUTER_REMOTING_DIALOG_OPTIMIZE_BUTTON";
-
-/// `"IDS_MEDIA_ROUTER_REMOTING_DIALOG_CANCEL_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_ROUTER_REMOTING_DIALOG_CANCEL_BUTTON: &CStr =
-    c"IDS_MEDIA_ROUTER_REMOTING_DIALOG_CANCEL_BUTTON";
-
 /// `"IDS_MEDIA_ROUTER_WIRED_DISPLAY_SINK_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MEDIA_ROUTER_WIRED_DISPLAY_SINK_NAME: &CStr =
     c"IDS_MEDIA_ROUTER_WIRED_DISPLAY_SINK_NAME";
@@ -26073,9 +26286,6 @@ pub const IDS_MEDIA_ROUTER_FEEDBACK_NETWORK_DIFFERENT_WIFI: &CStr =
 pub const IDS_MEDIA_ROUTER_FEEDBACK_NETWORK_WIRED_PC: &CStr =
     c"IDS_MEDIA_ROUTER_FEEDBACK_NETWORK_WIRED_PC";
 
-/// `"IDS_NOTEBOOKS_CREATE_NOTEBOOK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NOTEBOOKS_CREATE_NOTEBOOK: &CStr = c"IDS_NOTEBOOKS_CREATE_NOTEBOOK";
-
 /// `"IDS_AVATAR_BUTTON_GUEST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AVATAR_BUTTON_GUEST: &CStr = c"IDS_AVATAR_BUTTON_GUEST";
 
@@ -26220,10 +26430,6 @@ pub const IDS_COMPOSEBOX_DRIVE_CONTEXT_MENU_OPTION_VERIFY_PROMO_SUBTITLE: &CStr 
 /// `"IDS_PROFILES_VERIFY_ACCOUNT_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILES_VERIFY_ACCOUNT_BUTTON: &CStr = c"IDS_PROFILES_VERIFY_ACCOUNT_BUTTON";
 
-/// `"IDS_PROFILE_MENU_SIGNIN_PROMO_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROFILE_MENU_SIGNIN_PROMO_DESCRIPTION: &CStr =
-    c"IDS_PROFILE_MENU_SIGNIN_PROMO_DESCRIPTION";
-
 /// `"IDS_PROFILE_MENU_SIGNIN_PROMO_DESCRIPTION_WITH_BOOKMARKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_MENU_SIGNIN_PROMO_DESCRIPTION_WITH_BOOKMARKS: &CStr =
     c"IDS_PROFILE_MENU_SIGNIN_PROMO_DESCRIPTION_WITH_BOOKMARKS";
@@ -26358,84 +26564,6 @@ pub const IDS_DEFAULT_AVATAR_NAME_25: &CStr = c"IDS_DEFAULT_AVATAR_NAME_25";
 /// `"IDS_DEFAULT_AVATAR_NAME_26"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEFAULT_AVATAR_NAME_26: &CStr = c"IDS_DEFAULT_AVATAR_NAME_26";
 
-/// `"IDS_DEFAULT_AVATAR_LABEL_0"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_0: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_0";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_1: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_1";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_2: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_2";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_3"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_3: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_3";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_4"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_4: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_4";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_5"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_5: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_5";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_6"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_6: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_6";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_7"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_7: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_7";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_8"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_8: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_8";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_9"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_9: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_9";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_10"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_10: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_10";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_11"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_11: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_11";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_12"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_12: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_12";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_13"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_13: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_13";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_14"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_14: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_14";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_15"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_15: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_15";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_16"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_16: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_16";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_17"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_17: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_17";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_18"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_18: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_18";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_19"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_19: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_19";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_20"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_20: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_20";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_21"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_21: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_21";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_22"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_22: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_22";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_23"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_23: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_23";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_24"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_24: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_24";
-
-/// `"IDS_DEFAULT_AVATAR_LABEL_25"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEFAULT_AVATAR_LABEL_25: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_25";
-
 /// `"IDS_DEFAULT_AVATAR_LABEL_26"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEFAULT_AVATAR_LABEL_26: &CStr = c"IDS_DEFAULT_AVATAR_LABEL_26";
 
@@ -26535,9 +26663,6 @@ pub const IDS_PROFILES_MANAGE_BUTTON_LABEL: &CStr = c"IDS_PROFILES_MANAGE_BUTTON
 /// `"IDS_PROFILES_DEFAULT_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILES_DEFAULT_NAME: &CStr = c"IDS_PROFILES_DEFAULT_NAME";
 
-/// `"IDS_SYNC_LOGIN_NAME_PROHIBITED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_LOGIN_NAME_PROHIBITED: &CStr = c"IDS_SYNC_LOGIN_NAME_PROHIBITED";
-
 /// `"IDS_SIGN_IN_LOGIN_NAME_PROHIBITED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SIGN_IN_LOGIN_NAME_PROHIBITED: &CStr = c"IDS_SIGN_IN_LOGIN_NAME_PROHIBITED";
 
@@ -26581,25 +26706,9 @@ pub const IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_BOOKMARKS_WITH_DEDUPLICATION: &C
 pub const IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_BOOKMARKS_COMBO_WITH_DEDUPLICATION: &CStr =
     c"IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_BOOKMARKS_COMBO_WITH_DEDUPLICATION";
 
-/// `"IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_ITEMS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_ITEMS: &CStr =
-    c"IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_ITEMS";
-
-/// `"IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_PASSWORDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_PASSWORDS: &CStr =
-    c"IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_PASSWORDS";
-
 /// `"IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_PASSWORDS_COMBO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_PASSWORDS_COMBO: &CStr =
     c"IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_PASSWORDS_COMBO";
-
-/// `"IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_BOOKMARKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_BOOKMARKS: &CStr =
-    c"IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_BOOKMARKS";
-
-/// `"IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_BOOKMARKS_COMBO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_BOOKMARKS_COMBO: &CStr =
-    c"IDS_BATCH_UPLOAD_SUBTITLE_DESCRIPTION_BOOKMARKS_COMBO";
 
 /// `"IDS_BATCH_UPLOAD_SECTION_TITLE_PASSWORDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_BATCH_UPLOAD_SECTION_TITLE_PASSWORDS: &CStr =
@@ -26768,10 +26877,6 @@ pub const IDS_ENTERPRISE_WELCOME_PROFILE_SETUP_TITLE: &CStr =
 pub const IDS_ENTERPRISE_WELCOME_PROFILE_WILL_BE_MANAGED_TITLE: &CStr =
     c"IDS_ENTERPRISE_WELCOME_PROFILE_WILL_BE_MANAGED_TITLE";
 
-/// `"IDS_ENTERPRISE_PROFILE_WELCOME_CREATE_PROFILE_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ENTERPRISE_PROFILE_WELCOME_CREATE_PROFILE_BUTTON: &CStr =
-    c"IDS_ENTERPRISE_PROFILE_WELCOME_CREATE_PROFILE_BUTTON";
-
 /// `"IDS_ENTERPRISE_WELCOME_PROFILE_DISCLOSURE_WORK_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_WELCOME_PROFILE_DISCLOSURE_WORK_TITLE: &CStr =
     c"IDS_ENTERPRISE_WELCOME_PROFILE_DISCLOSURE_WORK_TITLE";
@@ -26795,10 +26900,6 @@ pub const IDS_ENTERPRISE_WELCOME_PROFILE_DISCLOSURE_ALREADY_SIGNED_IN_SUBTITLE: 
 /// `"IDS_ENTERPRISE_WELCOME_PROFILE_DISCLOSURE_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_WELCOME_PROFILE_DISCLOSURE_SUBTITLE: &CStr =
     c"IDS_ENTERPRISE_WELCOME_PROFILE_DISCLOSURE_SUBTITLE";
-
-/// `"IDS_ENTERPRISE_WELCOME_PROFILE_DISCLOSURE_KNOWN_DOMAIN_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ENTERPRISE_WELCOME_PROFILE_DISCLOSURE_KNOWN_DOMAIN_SUBTITLE: &CStr =
-    c"IDS_ENTERPRISE_WELCOME_PROFILE_DISCLOSURE_KNOWN_DOMAIN_SUBTITLE";
 
 /// `"IDS_ENTERPRISE_WELCOME_PROFILE_INFORMATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_WELCOME_PROFILE_INFORMATION_TITLE: &CStr =
@@ -26858,10 +26959,6 @@ pub const IDS_ENTERPRISE_OIDC_WELCOME_ERROR_NO_SIGNIN_TITLE: &CStr =
 /// `"IDS_ENTERPRISE_OIDC_WELCOME_ERROR_NO_SIGNIN_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_OIDC_WELCOME_ERROR_NO_SIGNIN_SUBTITLE: &CStr =
     c"IDS_ENTERPRISE_OIDC_WELCOME_ERROR_NO_SIGNIN_SUBTITLE";
-
-/// `"IDS_ENTERPRISE_VALUE_PROPOSITION_CONSUMER_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ENTERPRISE_VALUE_PROPOSITION_CONSUMER_SUBTITLE: &CStr =
-    c"IDS_ENTERPRISE_VALUE_PROPOSITION_CONSUMER_SUBTITLE";
 
 /// `"IDS_ENTERPRISE_VALUE_PROPOSITION_CONSUMER_SUBTITLE_WITH_BOOKMARKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_VALUE_PROPOSITION_CONSUMER_SUBTITLE_WITH_BOOKMARKS: &CStr =
@@ -27027,6 +27124,14 @@ pub const IDS_PROFILE_PICKER_PROFILE_MENU_REMOVE_TEXT: &CStr =
 pub const IDS_PROFILE_PICKER_PROFILE_MENU_CUSTOMIZE_TEXT: &CStr =
     c"IDS_PROFILE_PICKER_PROFILE_MENU_CUSTOMIZE_TEXT";
 
+/// `"IDS_PROFILE_PICKER_PROFILE_MENU_MOVE_LEFT_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_PROFILE_PICKER_PROFILE_MENU_MOVE_LEFT_TEXT: &CStr =
+    c"IDS_PROFILE_PICKER_PROFILE_MENU_MOVE_LEFT_TEXT";
+
+/// `"IDS_PROFILE_PICKER_PROFILE_MENU_MOVE_RIGHT_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_PROFILE_PICKER_PROFILE_MENU_MOVE_RIGHT_TEXT: &CStr =
+    c"IDS_PROFILE_PICKER_PROFILE_MENU_MOVE_RIGHT_TEXT";
+
 /// `"IDS_PROFILE_PICKER_ASK_ON_STARTUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_PICKER_ASK_ON_STARTUP: &CStr = c"IDS_PROFILE_PICKER_ASK_ON_STARTUP";
 
@@ -27109,10 +27214,6 @@ pub const IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_LOCAL_PROFILE_CREATION_CUSTOM
 pub const IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_LOCAL_PROFILE_CREATION_AVATAR_TEXT: &CStr =
     c"IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_LOCAL_PROFILE_CREATION_AVATAR_TEXT";
 
-/// `"IDS_PROFILE_PICKER_IPH_NEXT_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROFILE_PICKER_IPH_NEXT_BUTTON_LABEL: &CStr =
-    c"IDS_PROFILE_PICKER_IPH_NEXT_BUTTON_LABEL";
-
 /// `"IDS_PROFILE_PICKER_PROFILE_SWITCH_SWITCH_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_PICKER_PROFILE_SWITCH_SWITCH_BUTTON_LABEL: &CStr =
     c"IDS_PROFILE_PICKER_PROFILE_SWITCH_SWITCH_BUTTON_LABEL";
@@ -27133,17 +27234,9 @@ pub const IDS_PROFILE_PICKER_REMOVE_WARNING_LOCAL_PROFILE: &CStr =
 pub const IDS_PROFILE_PICKER_REMOVE_WARNING_SIGNED_IN_PROFILE_TITLE: &CStr =
     c"IDS_PROFILE_PICKER_REMOVE_WARNING_SIGNED_IN_PROFILE_TITLE";
 
-/// `"IDS_PROFILE_PICKER_REMOVE_WARNING_SIGNED_IN_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROFILE_PICKER_REMOVE_WARNING_SIGNED_IN_PROFILE: &CStr =
-    c"IDS_PROFILE_PICKER_REMOVE_WARNING_SIGNED_IN_PROFILE";
-
 /// `"IDS_PROFILE_PICKER_REMOVE_WARNING_SIGNED_IN_PROFILE_SIGN_IN_AS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_PICKER_REMOVE_WARNING_SIGNED_IN_PROFILE_SIGN_IN_AS: &CStr =
     c"IDS_PROFILE_PICKER_REMOVE_WARNING_SIGNED_IN_PROFILE_SIGN_IN_AS";
-
-/// `"IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_PROFILE_TYPE_CHOICE_SUBTITLE_UNO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_PROFILE_TYPE_CHOICE_SUBTITLE_UNO: &CStr =
-    c"IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_PROFILE_TYPE_CHOICE_SUBTITLE_UNO";
 
 /// `"IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_PROFILE_TYPE_CHOICE_SUBTITLE_UNO_BOOKMARKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_PICKER_PROFILE_CREATION_FLOW_PROFILE_TYPE_CHOICE_SUBTITLE_UNO_BOOKMARKS:
@@ -27169,9 +27262,6 @@ pub const IDS_FRE_SECURITY_CARD_DESCRIPTION: &CStr = c"IDS_FRE_SECURITY_CARD_DES
 
 /// `"IDS_FRE_BACKUP_CARD_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FRE_BACKUP_CARD_TITLE: &CStr = c"IDS_FRE_BACKUP_CARD_TITLE";
-
-/// `"IDS_UNO_FRE_BACKUP_CARD_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_UNO_FRE_BACKUP_CARD_DESCRIPTION: &CStr = c"IDS_UNO_FRE_BACKUP_CARD_DESCRIPTION";
 
 /// `"IDS_UNO_FRE_BACKUP_CARD_DESCRIPTION_WITH_PASSWORDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_UNO_FRE_BACKUP_CARD_DESCRIPTION_WITH_PASSWORDS: &CStr =
@@ -27369,12 +27459,21 @@ pub const IDS_PROFILE_MENU_PROMO_BUTTON_WITH_BATCH_UPLOAD: &CStr =
 pub const IDS_PROFILE_MENU_PROMO_DESCRIPTION_WITH_BATCH_UPLOAD_BOOKMARK_CLEANUP: &CStr =
     c"IDS_PROFILE_MENU_PROMO_DESCRIPTION_WITH_BATCH_UPLOAD_BOOKMARK_CLEANUP";
 
-/// `"IDS_SIGN_IN_BENEFITS_IPH_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIGN_IN_BENEFITS_IPH_TEXT: &CStr = c"IDS_SIGN_IN_BENEFITS_IPH_TEXT";
+/// `"IDS_AVATAR_BUTTON_SWITCH_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AVATAR_BUTTON_SWITCH_ACCOUNT: &CStr = c"IDS_AVATAR_BUTTON_SWITCH_ACCOUNT";
 
-/// `"IDS_SIGN_IN_BENEFITS_WITHOUT_BOOKMARKS_AND_EXTENSIONS_IPH_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIGN_IN_BENEFITS_WITHOUT_BOOKMARKS_AND_EXTENSIONS_IPH_TEXT: &CStr =
-    c"IDS_SIGN_IN_BENEFITS_WITHOUT_BOOKMARKS_AND_EXTENSIONS_IPH_TEXT";
+/// `"IDS_AVATAR_BUTTON_CREATE_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AVATAR_BUTTON_CREATE_PROFILE: &CStr = c"IDS_AVATAR_BUTTON_CREATE_PROFILE";
+
+/// `"IDS_AVATAR_BUTTON_ACCOUNT_SWITCHED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AVATAR_BUTTON_ACCOUNT_SWITCHED: &CStr = c"IDS_AVATAR_BUTTON_ACCOUNT_SWITCHED";
+
+/// `"IDS_AVATAR_BUTTON_PROFILE_CREATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AVATAR_BUTTON_PROFILE_CREATED: &CStr = c"IDS_AVATAR_BUTTON_PROFILE_CREATED";
+
+/// `"IDS_PROFILE_MENU_SWITCH_ACCOUNT_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_PROFILE_MENU_SWITCH_ACCOUNT_BUTTON_LABEL: &CStr =
+    c"IDS_PROFILE_MENU_SWITCH_ACCOUNT_BUTTON_LABEL";
 
 /// `"IDS_AVATAR_BUTTON_SIGNIN_ON_PHONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AVATAR_BUTTON_SIGNIN_ON_PHONE: &CStr = c"IDS_AVATAR_BUTTON_SIGNIN_ON_PHONE";
@@ -27386,6 +27485,14 @@ pub const IDS_PROFILE_MENU_SIGNIN_ON_PHONE_BUTTON_LABEL: &CStr =
 /// `"IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_SUBTITLE: &CStr =
     c"IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_SUBTITLE";
+
+/// `"IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_TITLE_BOOKMARKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_TITLE_BOOKMARKS: &CStr =
+    c"IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_TITLE_BOOKMARKS";
+
+/// `"IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_TITLE_PASSWORDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_TITLE_PASSWORDS: &CStr =
+    c"IDS_QR_CODE_BUBBLE_SIGNIN_ON_PHONE_TITLE_PASSWORDS";
 
 /// `"IDS_TYPE_A_SHORTCUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TYPE_A_SHORTCUT: &CStr = c"IDS_TYPE_A_SHORTCUT";
@@ -27411,18 +27518,8 @@ pub const IDS_SHORTCUT_CLEAR: &CStr = c"IDS_SHORTCUT_CLEAR";
 /// `"IDS_SETTINGS_OPENS_IN_NEW_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_OPENS_IN_NEW_TAB: &CStr = c"IDS_SETTINGS_OPENS_IN_NEW_TAB";
 
-/// `"IDS_SETTINGS_CONTINUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CONTINUE: &CStr = c"IDS_SETTINGS_CONTINUE";
-
 /// `"IDS_SETTINGS_GOT_IT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_GOT_IT: &CStr = c"IDS_SETTINGS_GOT_IT";
-
-/// `"IDS_SETTINGS_MORE_ACTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MORE_ACTIONS: &CStr = c"IDS_SETTINGS_MORE_ACTIONS";
-
-/// `"IDS_SETTINGS_MORE_ACTIONS_BUTTON_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MORE_ACTIONS_BUTTON_ARIA_LABEL: &CStr =
-    c"IDS_SETTINGS_MORE_ACTIONS_BUTTON_ARIA_LABEL";
 
 /// `"IDS_SETTINGS_SEND_FEEDBACK_ROLE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SEND_FEEDBACK_ROLE_DESCRIPTION: &CStr =
@@ -27440,6 +27537,14 @@ pub const IDS_SETTINGS_COLUMN_HEADING_WHEN_USED: &CStr = c"IDS_SETTINGS_COLUMN_H
 /// `"IDS_RELAUNCH_CONFIRMATION_DIALOG_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_RELAUNCH_CONFIRMATION_DIALOG_BODY: &CStr = c"IDS_RELAUNCH_CONFIRMATION_DIALOG_BODY";
 
+/// `"IDS_RELAUNCH_CONFIRMATION_DIALOG_BODY_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_RELAUNCH_CONFIRMATION_DIALOG_BODY_ISOLATED: &CStr =
+    c"IDS_RELAUNCH_CONFIRMATION_DIALOG_BODY_ISOLATED";
+
+/// `"IDS_RELAUNCH_CONFIRMATION_DIALOG_BODY_INCOGNITO_AND_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_RELAUNCH_CONFIRMATION_DIALOG_BODY_INCOGNITO_AND_ISOLATED: &CStr =
+    c"IDS_RELAUNCH_CONFIRMATION_DIALOG_BODY_INCOGNITO_AND_ISOLATED";
+
 /// `"IDS_SETTINGS_ABOUT_PAGE_BROWSER_VERSION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ABOUT_PAGE_BROWSER_VERSION: &CStr =
     c"IDS_SETTINGS_ABOUT_PAGE_BROWSER_VERSION";
@@ -27452,103 +27557,8 @@ pub const IDS_SETTINGS_ABOUT_PAGE_LEARN_MORE_UPDATE_ERRORS: &CStr =
 pub const IDS_SETTINGS_ABOUT_PAGE_LEARN_MORE_SYSTEM_REQUIREMENTS: &CStr =
     c"IDS_SETTINGS_ABOUT_PAGE_LEARN_MORE_SYSTEM_REQUIREMENTS";
 
-/// `"IDS_SETTINGS_ABOUT_PAGE_RELAUNCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ABOUT_PAGE_RELAUNCH: &CStr = c"IDS_SETTINGS_ABOUT_PAGE_RELAUNCH";
-
-/// `"IDS_SETTINGS_ACCESSIBILITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ACCESSIBILITY: &CStr = c"IDS_SETTINGS_ACCESSIBILITY";
-
-/// `"IDS_SETTINGS_ACCESSIBILITY_WEB_STORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ACCESSIBILITY_WEB_STORE: &CStr = c"IDS_SETTINGS_ACCESSIBILITY_WEB_STORE";
-
 /// `"IDS_SETTINGS_MORE_FEATURES_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_MORE_FEATURES_LINK: &CStr = c"IDS_SETTINGS_MORE_FEATURES_LINK";
-
-/// `"IDS_SETTINGS_MORE_FEATURES_LINK_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MORE_FEATURES_LINK_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_MORE_FEATURES_LINK_DESCRIPTION";
-
-/// `"IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_TITLE: &CStr =
-    c"IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_TITLE";
-
-/// `"IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_SUBTITLE: &CStr =
-    c"IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_SUBTITLE";
-
-/// `"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOAD_COMPLETE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOAD_COMPLETE: &CStr =
-    c"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOAD_COMPLETE";
-
-/// `"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOAD_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOAD_ERROR: &CStr =
-    c"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOAD_ERROR";
-
-/// `"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOAD_PROGRESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOAD_PROGRESS: &CStr =
-    c"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOAD_PROGRESS";
-
-/// `"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOADING: &CStr =
-    c"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_DOWNLOADING";
-
-/// `"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_TITLE: &CStr =
-    c"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_TITLE";
-
-/// `"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_SUBTITLE: &CStr =
-    c"IDS_SETTINGS_MAIN_NODE_ANNOTATIONS_SUBTITLE";
-
-/// `"IDS_SETTINGS_AX_TREE_FIXING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AX_TREE_FIXING_TITLE: &CStr = c"IDS_SETTINGS_AX_TREE_FIXING_TITLE";
-
-/// `"IDS_SETTINGS_AX_TREE_FIXING_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AX_TREE_FIXING_SUBTITLE: &CStr = c"IDS_SETTINGS_AX_TREE_FIXING_SUBTITLE";
-
-/// `"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_TITLE: &CStr =
-    c"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_TITLE";
-
-/// `"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_TITLE: &CStr =
-    c"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_TITLE";
-
-/// `"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_SUBTITLE: &CStr =
-    c"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_SUBTITLE";
-
-/// `"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_SUBTITLE: &CStr =
-    c"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_SUBTITLE";
-
-/// `"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_PROGRESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_PROGRESS: &CStr =
-    c"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_PROGRESS";
-
-/// `"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_COMPLETE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_COMPLETE: &CStr =
-    c"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_COMPLETE";
-
-/// `"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR: &CStr =
-    c"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR";
-
-/// `"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR_REBOOT_REQUIRED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR_REBOOT_REQUIRED: &CStr =
-    c"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR_REBOOT_REQUIRED";
-
-/// `"IDS_SETTINGS_CAPTIONS_MASK_OFFENSIVE_WORDS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CAPTIONS_MASK_OFFENSIVE_WORDS_TITLE: &CStr =
-    c"IDS_SETTINGS_CAPTIONS_MASK_OFFENSIVE_WORDS_TITLE";
-
-/// `"IDS_SETTINGS_ENABLE_CARET_BROWSING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ENABLE_CARET_BROWSING_TITLE: &CStr =
-    c"IDS_SETTINGS_ENABLE_CARET_BROWSING_TITLE";
-
-/// `"IDS_SETTINGS_ENABLE_CARET_BROWSING_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ENABLE_CARET_BROWSING_SUBTITLE: &CStr =
-    c"IDS_SETTINGS_ENABLE_CARET_BROWSING_SUBTITLE";
 
 /// `"IDS_SETTINGS_ACCESSIBILITY_FOCUS_HIGHLIGHT_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ACCESSIBILITY_FOCUS_HIGHLIGHT_DESCRIPTION: &CStr =
@@ -27569,6 +27579,44 @@ pub const IDS_SETTINGS_ACCESSIBILITY_TOAST_FREQUENCY_TITLE: &CStr =
 /// `"IDS_SETTINGS_ACCESSIBILITY_TOAST_FREQUENCY_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ACCESSIBILITY_TOAST_FREQUENCY_DESCRIPTION: &CStr =
     c"IDS_SETTINGS_ACCESSIBILITY_TOAST_FREQUENCY_DESCRIPTION";
+
+/// `"IDS_SETTINGS_PAGE_COLORS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAGE_COLORS_TITLE: &CStr = c"IDS_SETTINGS_PAGE_COLORS_TITLE";
+
+/// `"IDS_SETTINGS_PAGE_COLORS_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAGE_COLORS_SUBTITLE: &CStr = c"IDS_SETTINGS_PAGE_COLORS_SUBTITLE";
+
+/// `"IDS_SETTINGS_PAGE_COLORS_OPTION_NO_PREFERENCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAGE_COLORS_OPTION_NO_PREFERENCE: &CStr =
+    c"IDS_SETTINGS_PAGE_COLORS_OPTION_NO_PREFERENCE";
+
+/// `"IDS_SETTINGS_PAGE_COLORS_OPTION_OFF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAGE_COLORS_OPTION_OFF: &CStr = c"IDS_SETTINGS_PAGE_COLORS_OPTION_OFF";
+
+/// `"IDS_SETTINGS_PAGE_COLORS_OPTION_DUSK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAGE_COLORS_OPTION_DUSK: &CStr = c"IDS_SETTINGS_PAGE_COLORS_OPTION_DUSK";
+
+/// `"IDS_SETTINGS_PAGE_COLORS_OPTION_DESERT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAGE_COLORS_OPTION_DESERT: &CStr = c"IDS_SETTINGS_PAGE_COLORS_OPTION_DESERT";
+
+/// `"IDS_SETTINGS_PAGE_COLORS_OPTION_NIGHT_SKY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAGE_COLORS_OPTION_NIGHT_SKY: &CStr =
+    c"IDS_SETTINGS_PAGE_COLORS_OPTION_NIGHT_SKY";
+
+/// `"IDS_SETTINGS_PAGE_COLORS_OPTION_AQUATIC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAGE_COLORS_OPTION_AQUATIC: &CStr =
+    c"IDS_SETTINGS_PAGE_COLORS_OPTION_AQUATIC";
+
+/// `"IDS_SETTINGS_PAGE_COLORS_OPTION_WHITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAGE_COLORS_OPTION_WHITE: &CStr = c"IDS_SETTINGS_PAGE_COLORS_OPTION_WHITE";
+
+/// `"IDS_SETTINGS_APPLY_PAGE_COLORS_ONLY_ON_INCREASED_CONTRAST_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_APPLY_PAGE_COLORS_ONLY_ON_INCREASED_CONTRAST_TITLE: &CStr =
+    c"IDS_SETTINGS_APPLY_PAGE_COLORS_ONLY_ON_INCREASED_CONTRAST_TITLE";
+
+/// `"IDS_SETTINGS_APPLY_PAGE_COLORS_ONLY_ON_INCREASED_CONTRAST_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_APPLY_PAGE_COLORS_ONLY_ON_INCREASED_CONTRAST_SUBTITLE: &CStr =
+    c"IDS_SETTINGS_APPLY_PAGE_COLORS_ONLY_ON_INCREASED_CONTRAST_SUBTITLE";
 
 /// `"IDS_SETTINGS_APPEARANCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_APPEARANCE: &CStr = c"IDS_SETTINGS_APPEARANCE";
@@ -27653,10 +27701,6 @@ pub const IDS_SETTINGS_BOOKMARKS_BAR_ALWAYS_HIDE: &CStr = c"IDS_SETTINGS_BOOKMAR
 /// `"IDS_SETTINGS_SHOW_TAB_SEARCH_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SHOW_TAB_SEARCH_BUTTON: &CStr = c"IDS_SETTINGS_SHOW_TAB_SEARCH_BUTTON";
 
-/// `"IDS_SETTINGS_SHOW_ORGANIZER_PANEL_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SHOW_ORGANIZER_PANEL_BUTTON: &CStr =
-    c"IDS_SETTINGS_SHOW_ORGANIZER_PANEL_BUTTON";
-
 /// `"IDS_SETTINGS_SHOW_EVERYTHING_MENU_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SHOW_EVERYTHING_MENU_BUTTON: &CStr =
     c"IDS_SETTINGS_SHOW_EVERYTHING_MENU_BUTTON";
@@ -27671,10 +27715,6 @@ pub const IDS_SETTINGS_VERTICAL_TABS_EXPAND_ON_HOVER: &CStr =
 /// `"IDS_SETTINGS_ALLOW_SPLIT_VIEW_DRAG_AND_DROP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ALLOW_SPLIT_VIEW_DRAG_AND_DROP: &CStr =
     c"IDS_SETTINGS_ALLOW_SPLIT_VIEW_DRAG_AND_DROP";
-
-/// `"IDS_SETTINGS_ALLOW_SPLIT_VIEW_DRAG_AND_DROP_HORIZONTAL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ALLOW_SPLIT_VIEW_DRAG_AND_DROP_HORIZONTAL: &CStr =
-    c"IDS_SETTINGS_ALLOW_SPLIT_VIEW_DRAG_AND_DROP_HORIZONTAL";
 
 /// `"IDS_SETTINGS_SHOW_TAB_GROUPS_IN_BOOKMARKS_BAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SHOW_TAB_GROUPS_IN_BOOKMARKS_BAR: &CStr =
@@ -27703,9 +27743,9 @@ pub const IDS_SETTINGS_SIDE_PANEL_POSITION: &CStr = c"IDS_SETTINGS_SIDE_PANEL_PO
 /// `"IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_GLIC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_GLIC: &CStr = c"IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_GLIC";
 
-/// `"IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_CONTEXTUAL_TASKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_CONTEXTUAL_TASKS: &CStr =
-    c"IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_CONTEXTUAL_TASKS";
+/// `"IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_CONTEXTUAL_TASKS_GOOGLE_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_CONTEXTUAL_TASKS_GOOGLE_SEARCH: &CStr =
+    c"IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_CONTEXTUAL_TASKS_GOOGLE_SEARCH";
 
 /// `"IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_CHROME_PANELS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_CHROME_PANELS: &CStr =
@@ -27736,39 +27776,8 @@ pub const IDS_SETTINGS_HOME_PAGE_NTP: &CStr = c"IDS_SETTINGS_HOME_PAGE_NTP";
 /// `"IDS_SETTINGS_CHANGE_HOME_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_CHANGE_HOME_PAGE: &CStr = c"IDS_SETTINGS_CHANGE_HOME_PAGE";
 
-/// `"IDS_SETTINGS_ADVANCED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ADVANCED: &CStr = c"IDS_SETTINGS_ADVANCED";
-
-/// `"IDS_SETTINGS_BASIC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_BASIC: &CStr = c"IDS_SETTINGS_BASIC";
-
-/// `"IDS_SETTINGS_MENU_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MENU_BUTTON_LABEL: &CStr = c"IDS_SETTINGS_MENU_BUTTON_LABEL";
-
-/// `"IDS_SETTINGS_MENU_EXTENSIONS_LINK_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MENU_EXTENSIONS_LINK_TOOLTIP: &CStr =
-    c"IDS_SETTINGS_MENU_EXTENSIONS_LINK_TOOLTIP";
-
-/// `"IDS_SETTINGS_SEARCH_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SEARCH_PROMPT: &CStr = c"IDS_SETTINGS_SEARCH_PROMPT";
-
 /// `"IDS_SETTINGS_SEARCH_NO_RESULTS_HELP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SEARCH_NO_RESULTS_HELP: &CStr = c"IDS_SETTINGS_SEARCH_NO_RESULTS_HELP";
-
-/// `"IDS_SETTINGS_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SETTINGS: &CStr = c"IDS_SETTINGS_SETTINGS";
-
-/// `"IDS_SETTINGS_ALT_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ALT_PAGE_TITLE: &CStr = c"IDS_SETTINGS_ALT_PAGE_TITLE";
-
-/// `"IDS_SETTINGS_SUBPAGE_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SUBPAGE_BUTTON: &CStr = c"IDS_SETTINGS_SUBPAGE_BUTTON";
-
-/// `"IDS_SETTINGS_RESTART"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_RESTART: &CStr = c"IDS_SETTINGS_RESTART";
-
-/// `"IDS_SETTINGS_CONTROLLED_BY_EXTENSION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CONTROLLED_BY_EXTENSION: &CStr = c"IDS_SETTINGS_CONTROLLED_BY_EXTENSION";
 
 /// `"IDS_SETTINGS_CONTROLLED_BY_EXTENSION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_CONTROLLED_BY_EXTENSION_TITLE: &CStr =
@@ -27782,30 +27791,8 @@ pub const IDS_SETTINGS_CONTROLLED_BY_EXTENSION_WITH_DISABLE_AND_MANAGE_OPTION: &
 pub const IDS_SETTINGS_CONTROLLED_BY_EXTENSION_WITH_MANAGE_OPTION: &CStr =
     c"IDS_SETTINGS_CONTROLLED_BY_EXTENSION_WITH_MANAGE_OPTION";
 
-/// `"IDS_SETTINGS_CLEAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CLEAR: &CStr = c"IDS_SETTINGS_CLEAR";
-
-/// `"IDS_SETTINGS_CUSTOM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CUSTOM: &CStr = c"IDS_SETTINGS_CUSTOM";
-
-/// `"IDS_SETTINGS_DELETE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_DELETE: &CStr = c"IDS_SETTINGS_DELETE";
-
-/// `"IDS_SETTINGS_EDIT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_EDIT: &CStr = c"IDS_SETTINGS_EDIT";
-
-/// `"IDS_SETTINGS_END_TIME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_END_TIME: &CStr = c"IDS_SETTINGS_END_TIME";
-
 /// `"IDS_SETTINGS_NOT_VALID"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_NOT_VALID: &CStr = c"IDS_SETTINGS_NOT_VALID";
-
-/// `"IDS_SETTINGS_NOT_VALID_WEB_ADDRESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NOT_VALID_WEB_ADDRESS: &CStr = c"IDS_SETTINGS_NOT_VALID_WEB_ADDRESS";
-
-/// `"IDS_SETTINGS_NOT_VALID_WEB_ADDRESS_FOR_CONTENT_TYPE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NOT_VALID_WEB_ADDRESS_FOR_CONTENT_TYPE: &CStr =
-    c"IDS_SETTINGS_NOT_VALID_WEB_ADDRESS_FOR_CONTENT_TYPE";
 
 /// `"IDS_SETTINGS_INPUT_MAX_LENGTH_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_INPUT_MAX_LENGTH_DESCRIPTION: &CStr =
@@ -27813,13 +27800,6 @@ pub const IDS_SETTINGS_INPUT_MAX_LENGTH_DESCRIPTION: &CStr =
 
 /// `"IDS_SETTINGS_RETRY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_RETRY: &CStr = c"IDS_SETTINGS_RETRY";
-
-/// `"IDS_SETTINGS_SLIDER_MIN_MAX_ARIA_ROLE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SLIDER_MIN_MAX_ARIA_ROLE_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_SLIDER_MIN_MAX_ARIA_ROLE_DESCRIPTION";
-
-/// `"IDS_SETTINGS_START_TIME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_START_TIME: &CStr = c"IDS_SETTINGS_START_TIME";
 
 /// `"IDS_PASSWORDS_PAGE_AUTHENTICATION_PROMPT_BIOMETRIC_SUFFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORDS_PAGE_AUTHENTICATION_PROMPT_BIOMETRIC_SUFFIX: &CStr =
@@ -27850,45 +27830,9 @@ pub const IDS_IDENTITY_DOCS_SUBMENU_OPTION: &CStr = c"IDS_IDENTITY_DOCS_SUBMENU_
 /// `"IDS_TRAVEL_SUBMENU_OPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TRAVEL_SUBMENU_OPTION: &CStr = c"IDS_TRAVEL_SUBMENU_OPTION";
 
-/// `"IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SETTING_INPUT_AREA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SETTING_INPUT_AREA_LABEL: &CStr =
-    c"IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SETTING_INPUT_AREA_LABEL";
-
-/// `"IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SETTING_EDIT_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SETTING_EDIT_BUTTON_LABEL: &CStr =
-    c"IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SETTING_EDIT_BUTTON_LABEL";
-
-/// `"IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SETTING_CLEAR_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SETTING_CLEAR_BUTTON_LABEL: &CStr =
-    c"IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SETTING_CLEAR_BUTTON_LABEL";
-
-/// `"IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_LABEL_NON_MAC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_LABEL_NON_MAC: &CStr =
-    c"IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_LABEL_NON_MAC";
-
-/// `"IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SUB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SUB_LABEL: &CStr =
-    c"IDS_SETTINGS_AUTOFILL_AT_MEMORY_TRIGGER_SUB_LABEL";
-
-/// `"IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_LABEL: &CStr =
-    c"IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_LABEL";
-
-/// `"IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_SUB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_SUB_LABEL: &CStr =
-    c"IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_SUB_LABEL";
-
-/// `"IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_INPUT_AREA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_INPUT_AREA_LABEL: &CStr =
-    c"IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_INPUT_AREA_LABEL";
-
-/// `"IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_EDIT_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_EDIT_BUTTON_LABEL: &CStr =
-    c"IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_EDIT_BUTTON_LABEL";
-
-/// `"IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_CLEAR_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_CLEAR_BUTTON_LABEL: &CStr =
-    c"IDS_SETTINGS_AUTOFILL_AT_MEMORY_SHORTCUT_CLEAR_BUTTON_LABEL";
+/// `"IDS_OFFERS_AND_LOYALTY_CARDS_SUBMENU_OPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OFFERS_AND_LOYALTY_CARDS_SUBMENU_OPTION: &CStr =
+    c"IDS_OFFERS_AND_LOYALTY_CARDS_SUBMENU_OPTION";
 
 /// `"IDS_SETTINGS_YOUR_SAVED_INFO_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_YOUR_SAVED_INFO_DESCRIPTION: &CStr =
@@ -27904,6 +27848,38 @@ pub const IDS_SETTINGS_YOUR_SAVED_INFO_AUTOFILL_SETTINGS_DESCRIPTION: &CStr =
 
 /// `"IDS_SETTINGS_RELATED_SERVICES_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_RELATED_SERVICES_TITLE: &CStr = c"IDS_SETTINGS_RELATED_SERVICES_TITLE";
+
+/// `"IDS_SETTINGS_YOUR_SAVED_INFO_PASSWORD_MANAGER_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_YOUR_SAVED_INFO_PASSWORD_MANAGER_SUBLABEL: &CStr =
+    c"IDS_SETTINGS_YOUR_SAVED_INFO_PASSWORD_MANAGER_SUBLABEL";
+
+/// `"IDS_SETTINGS_YOUR_SAVED_INFO_PAYMENTS_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_YOUR_SAVED_INFO_PAYMENTS_SUBLABEL: &CStr =
+    c"IDS_SETTINGS_YOUR_SAVED_INFO_PAYMENTS_SUBLABEL";
+
+/// `"IDS_SETTINGS_YOUR_SAVED_INFO_PAYMENTS_SUBLABEL_WITHOUT_LOYALTY_CARDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_YOUR_SAVED_INFO_PAYMENTS_SUBLABEL_WITHOUT_LOYALTY_CARDS: &CStr =
+    c"IDS_SETTINGS_YOUR_SAVED_INFO_PAYMENTS_SUBLABEL_WITHOUT_LOYALTY_CARDS";
+
+/// `"IDS_SETTINGS_YOUR_SAVED_INFO_OFFERS_AND_LOYALTY_CARDS_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_YOUR_SAVED_INFO_OFFERS_AND_LOYALTY_CARDS_SUBLABEL: &CStr =
+    c"IDS_SETTINGS_YOUR_SAVED_INFO_OFFERS_AND_LOYALTY_CARDS_SUBLABEL";
+
+/// `"IDS_SETTINGS_YOUR_SAVED_INFO_CONTACT_INFO_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_YOUR_SAVED_INFO_CONTACT_INFO_SUBLABEL: &CStr =
+    c"IDS_SETTINGS_YOUR_SAVED_INFO_CONTACT_INFO_SUBLABEL";
+
+/// `"IDS_SETTINGS_YOUR_SAVED_INFO_IDENTITY_DOCS_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_YOUR_SAVED_INFO_IDENTITY_DOCS_SUBLABEL: &CStr =
+    c"IDS_SETTINGS_YOUR_SAVED_INFO_IDENTITY_DOCS_SUBLABEL";
+
+/// `"IDS_SETTINGS_YOUR_SAVED_INFO_TRAVEL_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_YOUR_SAVED_INFO_TRAVEL_SUBLABEL: &CStr =
+    c"IDS_SETTINGS_YOUR_SAVED_INFO_TRAVEL_SUBLABEL";
+
+/// `"IDS_SETTINGS_YOUR_SAVED_INFO_SHOPPING_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_YOUR_SAVED_INFO_SHOPPING_SUBLABEL: &CStr =
+    c"IDS_SETTINGS_YOUR_SAVED_INFO_SHOPPING_SUBLABEL";
 
 /// `"IDS_PASSWORDS_PAGE_IMPORT_AUTHENTICATION_PROMPT_BIOMETRIC_SUFFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORDS_PAGE_IMPORT_AUTHENTICATION_PROMPT_BIOMETRIC_SUFFIX: &CStr =
@@ -28000,18 +27976,6 @@ pub const IDS_AUTOFILL_VIRTUAL_CARD_UNENROLL_DIALOG_CONFIRM_BUTTON_LABEL: &CStr 
 /// `"IDS_SETTINGS_ADDRESS_REMOVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ADDRESS_REMOVE: &CStr = c"IDS_SETTINGS_ADDRESS_REMOVE";
 
-/// `"IDS_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION: &CStr =
-    c"IDS_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION";
-
-/// `"IDS_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_TITLE: &CStr =
-    c"IDS_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_TITLE";
-
-/// `"IDS_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_BODY: &CStr =
-    c"IDS_SETTINGS_REMOVE_VERIFIED_EMAIL_PERMISSION_BODY";
-
 /// `"IDS_SETTINGS_ADDRESS_REMOVE_CONFIRMATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ADDRESS_REMOVE_CONFIRMATION_TITLE: &CStr =
     c"IDS_SETTINGS_ADDRESS_REMOVE_CONFIRMATION_TITLE";
@@ -28049,6 +28013,14 @@ pub const IDS_SETTINGS_PAYMENTS_MANAGE_WALLET_DATA: &CStr =
 pub const IDS_SETTINGS_PAYMENTS_MANAGE_WALLET_DATA_WITH_OFFERS: &CStr =
     c"IDS_SETTINGS_PAYMENTS_MANAGE_WALLET_DATA_WITH_OFFERS";
 
+/// `"IDS_SETTINGS_PAYMENTS_MANAGE_PAYMENT_METHODS_AND_PASSES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAYMENTS_MANAGE_PAYMENT_METHODS_AND_PASSES: &CStr =
+    c"IDS_SETTINGS_PAYMENTS_MANAGE_PAYMENT_METHODS_AND_PASSES";
+
+/// `"IDS_SETTINGS_PAYMENTS_MANAGE_WALLET_DATA_AND_PASSES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAYMENTS_MANAGE_WALLET_DATA_AND_PASSES: &CStr =
+    c"IDS_SETTINGS_PAYMENTS_MANAGE_WALLET_DATA_AND_PASSES";
+
 /// `"IDS_SETTINGS_REMOTE_WALLET_PASSES_LINK_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_REMOTE_WALLET_PASSES_LINK_LABEL: &CStr =
     c"IDS_SETTINGS_REMOTE_WALLET_PASSES_LINK_LABEL";
@@ -28056,6 +28028,10 @@ pub const IDS_SETTINGS_REMOTE_WALLET_PASSES_LINK_LABEL: &CStr =
 /// `"IDS_SETTINGS_PAYMENTS_SAVED_TO_THIS_DEVICE_ONLY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_PAYMENTS_SAVED_TO_THIS_DEVICE_ONLY: &CStr =
     c"IDS_SETTINGS_PAYMENTS_SAVED_TO_THIS_DEVICE_ONLY";
+
+/// `"IDS_SETTINGS_PAYMENTS_SAVED_TO_GOOGLE_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PAYMENTS_SAVED_TO_GOOGLE_ACCOUNT: &CStr =
+    c"IDS_SETTINGS_PAYMENTS_SAVED_TO_GOOGLE_ACCOUNT";
 
 /// `"IDS_SETTINGS_CREDIT_AND_DEBIT_CARD_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_CREDIT_AND_DEBIT_CARD_TITLE: &CStr =
@@ -28377,6 +28353,9 @@ pub const IDS_SETTINGS_CLEAR_FORM_DATA: &CStr = c"IDS_SETTINGS_CLEAR_FORM_DATA";
 /// `"IDS_SETTINGS_CLEAR_HOSTED_APP_DATA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_CLEAR_HOSTED_APP_DATA: &CStr = c"IDS_SETTINGS_CLEAR_HOSTED_APP_DATA";
 
+/// `"IDS_SETTINGS_CLEAR_SKILLS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CLEAR_SKILLS: &CStr = c"IDS_SETTINGS_CLEAR_SKILLS";
+
 /// `"IDS_SETTINGS_CLEAR_PERIOD_15_MIN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_CLEAR_PERIOD_15_MIN: &CStr = c"IDS_SETTINGS_CLEAR_PERIOD_15_MIN";
 
@@ -28449,6 +28428,9 @@ pub const IDS_SETTINGS_OPEN_FILE_TYPES_AUTOMATICALLY: &CStr =
 /// `"IDS_SETTINGS_DOWNLOADS_SHOW_WHEN_FINISHED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_DOWNLOADS_SHOW_WHEN_FINISHED: &CStr =
     c"IDS_SETTINGS_DOWNLOADS_SHOW_WHEN_FINISHED";
+
+/// `"IDS_SETTINGS_GENERAL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_GENERAL: &CStr = c"IDS_SETTINGS_GENERAL";
 
 /// `"IDS_SETTINGS_ON_STARTUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ON_STARTUP: &CStr = c"IDS_SETTINGS_ON_STARTUP";
@@ -28646,32 +28628,6 @@ pub const IDS_SETTINGS_LANGUAGES_PAGE_TITLE: &CStr = c"IDS_SETTINGS_LANGUAGES_PA
 
 /// `"IDS_SETTINGS_LANGUAGES_CARD_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_LANGUAGES_CARD_TITLE: &CStr = c"IDS_SETTINGS_LANGUAGES_CARD_TITLE";
-
-/// `"IDS_SETTINGS_LANGUAGE_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_LANGUAGE_SEARCH: &CStr = c"IDS_SETTINGS_LANGUAGE_SEARCH";
-
-/// `"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_TO_TOP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_TO_TOP: &CStr =
-    c"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_TO_TOP";
-
-/// `"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_UP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_UP: &CStr =
-    c"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_UP";
-
-/// `"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_DOWN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_DOWN: &CStr =
-    c"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_DOWN";
-
-/// `"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_REMOVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_REMOVE: &CStr =
-    c"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_REMOVE";
-
-/// `"IDS_SETTINGS_LANGUAGES_LANGUAGES_ADD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_LANGUAGES_LANGUAGES_ADD: &CStr = c"IDS_SETTINGS_LANGUAGES_LANGUAGES_ADD";
-
-/// `"IDS_SETTINGS_LANGUAGES_MANAGE_LANGUAGES_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_LANGUAGES_MANAGE_LANGUAGES_TITLE: &CStr =
-    c"IDS_SETTINGS_LANGUAGES_MANAGE_LANGUAGES_TITLE";
 
 /// `"IDS_SETTINGS_LANGUAGES_NO_LANGUAGES_ADDED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_LANGUAGES_NO_LANGUAGES_ADDED: &CStr =
@@ -29088,10 +29044,6 @@ pub const IDS_SETTINGS_SAFETY_CHECK_UNUSED_SITE_PERMISSIONS_ALLOW_AGAIN_LABEL: &
 pub const IDS_SETTINGS_SAFETY_CHECK_UNUSED_SITE_PERMISSIONS_PRIMARY_LABEL: &CStr =
     c"IDS_SETTINGS_SAFETY_CHECK_UNUSED_SITE_PERMISSIONS_PRIMARY_LABEL";
 
-/// `"IDS_SETTINGS_SAFETY_CHECK_UNUSED_SITE_PERMISSIONS_SECONDARY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_UNUSED_SITE_PERMISSIONS_SECONDARY_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_UNUSED_SITE_PERMISSIONS_SECONDARY_LABEL";
-
 /// `"IDS_SETTINGS_SAFETY_HUB_REVOKED_PERMISSIONS_SECONDARY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SAFETY_HUB_REVOKED_PERMISSIONS_SECONDARY_LABEL: &CStr =
     c"IDS_SETTINGS_SAFETY_HUB_REVOKED_PERMISSIONS_SECONDARY_LABEL";
@@ -29115,58 +29067,6 @@ pub const IDS_SETTINGS_SAFETY_CHECK_PASSWORDS_PRIMARY_LABEL: &CStr =
 /// `"IDS_SETTINGS_SAFETY_CHECK_REVIEW_EXTENSIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SAFETY_CHECK_REVIEW_EXTENSIONS: &CStr =
     c"IDS_SETTINGS_SAFETY_CHECK_REVIEW_EXTENSIONS";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_IGNORED_TOAST_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_IGNORED_TOAST_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_IGNORED_TOAST_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_BLOCKED_TOAST_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_BLOCKED_TOAST_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_BLOCKED_TOAST_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_RESET_TOAST_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_RESET_TOAST_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_RESET_TOAST_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_COUNT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_COUNT_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_COUNT_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_DONT_ALLOW_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_DONT_ALLOW_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_DONT_ALLOW_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_DONT_ALLOW_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_DONT_ALLOW_ARIA_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_DONT_ALLOW_ARIA_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_IGNORE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_IGNORE_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_IGNORE_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_IGNORE_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_IGNORE_ARIA_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_IGNORE_ARIA_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_RESET_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_RESET_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_RESET_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_RESET_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_RESET_ARIA_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_RESET_ARIA_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_MORE_ACTIONS_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_MORE_ACTIONS_ARIA_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_REVIEW_NOTIFICATION_PERMISSIONS_MORE_ACTIONS_ARIA_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_BLOCK_ALL_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_BLOCK_ALL_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_BLOCK_ALL_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_BLOCK_ALL_TOAST_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_BLOCK_ALL_TOAST_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_CHECK_NOTIFICATION_PERMISSION_REVIEW_BLOCK_ALL_TOAST_LABEL";
 
 /// `"IDS_SETTINGS_SAFETY_CHECK_TOAST_UNDO_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SAFETY_CHECK_TOAST_UNDO_BUTTON_LABEL: &CStr =
@@ -29323,156 +29223,6 @@ pub const IDS_SETTINGS_ADVANCED_PROTECTION_PROGRAM_DESC: &CStr =
 pub const IDS_SETTINGS_SECURITY_BUNDLE_TOAST_FOR_USER_OPTED_INTO_ENHANCED_BUNDLE: &CStr =
     c"IDS_SETTINGS_SECURITY_BUNDLE_TOAST_FOR_USER_OPTED_INTO_ENHANCED_BUNDLE";
 
-/// `"IDS_SETTINGS_SECURITY_BUNDLE_RESET_TO_DEFAULTS_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_BUNDLE_RESET_TO_DEFAULTS_BUTTON_LABEL: &CStr =
-    c"IDS_SETTINGS_SECURITY_BUNDLE_RESET_TO_DEFAULTS_BUTTON_LABEL";
-
-/// `"IDS_SETTINGS_SECURITY_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_TITLE: &CStr = c"IDS_SETTINGS_SECURITY_TITLE";
-
-/// `"IDS_SETTINGS_SECURITY_STANDARD_BUNDLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_STANDARD_BUNDLE_TITLE: &CStr =
-    c"IDS_SETTINGS_SECURITY_STANDARD_BUNDLE_TITLE";
-
-/// `"IDS_SETTINGS_SECURITY_ENHANCED_BUNDLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_ENHANCED_BUNDLE_TITLE: &CStr =
-    c"IDS_SETTINGS_SECURITY_ENHANCED_BUNDLE_TITLE";
-
-/// `"IDS_SETTINGS_SECURITY_SAFE_BROWSING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SAFE_BROWSING_TITLE: &CStr =
-    c"IDS_SETTINGS_SECURITY_SAFE_BROWSING_TITLE";
-
-/// `"IDS_SETTINGS_SECURITY_SAFE_BROWSING_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SAFE_BROWSING_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_SECURITY_SAFE_BROWSING_DESCRIPTION";
-
-/// `"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_TITLE: &CStr =
-    c"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_TITLE";
-
-/// `"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_SUBTITLE: &CStr =
-    c"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_SUBTITLE";
-
-/// `"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_WHAT_IT_DOES_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_WHAT_IT_DOES_HEADING: &CStr =
-    c"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_WHAT_IT_DOES_HEADING";
-
-/// `"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_WHAT_IT_DOES_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_WHAT_IT_DOES_CONTENT: &CStr =
-    c"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_WHAT_IT_DOES_CONTENT";
-
-/// `"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_HOW_IT_WORKS_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_HOW_IT_WORKS_HEADING: &CStr =
-    c"IDS_SETTINGS_SECURITY_SAFE_BROWSING_STANDARD_HOW_IT_WORKS_HEADING";
-
-/// `"IDS_SETTINGS_SECURITY_BUNDLE_STANDARD_BULLET_ONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_BUNDLE_STANDARD_BULLET_ONE: &CStr =
-    c"IDS_SETTINGS_SECURITY_BUNDLE_STANDARD_BULLET_ONE";
-
-/// `"IDS_SETTINGS_SECURITY_BUNDLE_STANDARD_BULLET_TWO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_BUNDLE_STANDARD_BULLET_TWO: &CStr =
-    c"IDS_SETTINGS_SECURITY_BUNDLE_STANDARD_BULLET_TWO";
-
-/// `"IDS_SETTINGS_SECURITY_BUNDLE_STANDARD_BULLET_THREE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_BUNDLE_STANDARD_BULLET_THREE: &CStr =
-    c"IDS_SETTINGS_SECURITY_BUNDLE_STANDARD_BULLET_THREE";
-
-/// `"IDS_SETTINGS_SECURITY_SAFE_BROWSING_ENHANCED_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SAFE_BROWSING_ENHANCED_TITLE: &CStr =
-    c"IDS_SETTINGS_SECURITY_SAFE_BROWSING_ENHANCED_TITLE";
-
-/// `"IDS_SETTINGS_SECURITY_SAFE_BROWSING_ENHANCED_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SAFE_BROWSING_ENHANCED_SUBTITLE: &CStr =
-    c"IDS_SETTINGS_SECURITY_SAFE_BROWSING_ENHANCED_SUBTITLE";
-
-/// `"IDS_SETTINGS_SECURITY_BUNDLE_ENHANCED_BULLET_TWO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_BUNDLE_ENHANCED_BULLET_TWO: &CStr =
-    c"IDS_SETTINGS_SECURITY_BUNDLE_ENHANCED_BULLET_TWO";
-
-/// `"IDS_SETTINGS_SECURITY_BUNDLE_ENHANCED_BULLET_THREE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_BUNDLE_ENHANCED_BULLET_THREE: &CStr =
-    c"IDS_SETTINGS_SECURITY_BUNDLE_ENHANCED_BULLET_THREE";
-
-/// `"IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_ENHANCED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_ENHANCED: &CStr =
-    c"IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_ENHANCED";
-
-/// `"IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_ENHANCED_CUSTOM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_ENHANCED_CUSTOM: &CStr =
-    c"IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_ENHANCED_CUSTOM";
-
-/// `"IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_ENHANCED_STRICT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_ENHANCED_STRICT: &CStr =
-    c"IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_ENHANCED_STRICT";
-
-/// `"IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_STANDARD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_STANDARD: &CStr =
-    c"IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_STANDARD";
-
-/// `"IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_OFF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_OFF: &CStr =
-    c"IDS_SETTINGS_SECURITY_FEATURE_ROW_STATE_OFF";
-
-/// `"IDS_SETTINGS_SECURITY_ACCOUNT_AND_NETWORK_SECTION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_ACCOUNT_AND_NETWORK_SECTION_TITLE: &CStr =
-    c"IDS_SETTINGS_SECURITY_ACCOUNT_AND_NETWORK_SECTION_TITLE";
-
-/// `"IDS_SETTINGS_SECURITY_ADVANCED_PROTECTION_PROGRAM_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_ADVANCED_PROTECTION_PROGRAM_LABEL: &CStr =
-    c"IDS_SETTINGS_SECURITY_ADVANCED_PROTECTION_PROGRAM_LABEL";
-
-/// `"IDS_SETTINGS_SECURITY_PASSWORDS_LEAK_DETECTION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_PASSWORDS_LEAK_DETECTION_TITLE: &CStr =
-    c"IDS_SETTINGS_SECURITY_PASSWORDS_LEAK_DETECTION_TITLE";
-
-/// `"IDS_SETTINGS_SECURITY_SECURE_DNS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SECURE_DNS_TITLE: &CStr = c"IDS_SETTINGS_SECURITY_SECURE_DNS_TITLE";
-
-/// `"IDS_SETTINGS_SECURITY_SECURE_DNS_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SECURE_DNS_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_SECURITY_SECURE_DNS_DESCRIPTION";
-
-/// `"IDS_SETTINGS_SECURITY_SECURE_DNS_DEFAULT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SECURE_DNS_DEFAULT: &CStr =
-    c"IDS_SETTINGS_SECURITY_SECURE_DNS_DEFAULT";
-
-/// `"IDS_SETTINGS_SECURITY_SECURE_DNS_FALLBACK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SECURE_DNS_FALLBACK: &CStr =
-    c"IDS_SETTINGS_SECURITY_SECURE_DNS_FALLBACK";
-
-/// `"IDS_SETTINGS_SECURITY_SECURE_DNS_CUSTOM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_SECURE_DNS_CUSTOM: &CStr =
-    c"IDS_SETTINGS_SECURITY_SECURE_DNS_CUSTOM";
-
-/// `"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_TITLE: &CStr =
-    c"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_TITLE";
-
-/// `"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_DESCRIPTION";
-
-/// `"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_UNRECOGNIZED_SITES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_UNRECOGNIZED_SITES: &CStr =
-    c"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_UNRECOGNIZED_SITES";
-
-/// `"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_STRICT_FOR_ALL_SITES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_STRICT_FOR_ALL_SITES: &CStr =
-    c"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_STRICT_FOR_ALL_SITES";
-
-/// `"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_STRICT_FOR_ALL_SITES_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_STRICT_FOR_ALL_SITES_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_STRICT_FOR_ALL_SITES_DESCRIPTION";
-
-/// `"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_MANAGE_SITE_EXCEPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_MANAGE_SITE_EXCEPTIONS: &CStr =
-    c"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_MANAGE_SITE_EXCEPTIONS";
-
-/// `"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_MANAGE_SITE_EXCEPTIONS_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_MANAGE_SITE_EXCEPTIONS_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_SECURITY_JAVASCRIPT_GUARDRAILS_MANAGE_SITE_EXCEPTIONS_DESCRIPTION";
-
 /// `"IDS_SETTINGS_SECURE_CONNECTIONS_SECTION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SECURE_CONNECTIONS_SECTION_TITLE: &CStr =
     c"IDS_SETTINGS_SECURE_CONNECTIONS_SECTION_TITLE";
@@ -29527,30 +29277,6 @@ pub const IDS_SETTINGS_HTTPS_FIRST_MODE_ENABLED_BALANCED_LABEL: &CStr =
 pub const IDS_SETTINGS_HTTPS_FIRST_MODE_ENABLED_BALANCED_SUBLABEL: &CStr =
     c"IDS_SETTINGS_HTTPS_FIRST_MODE_ENABLED_BALANCED_SUBLABEL";
 
-/// `"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_TOGGLE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_TOGGLE_LABEL: &CStr =
-    c"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_TOGGLE_LABEL";
-
-/// `"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_TOGGLE_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_TOGGLE_SUBLABEL: &CStr =
-    c"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_TOGGLE_SUBLABEL";
-
-/// `"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_BALANCED_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_BALANCED_LABEL: &CStr =
-    c"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_BALANCED_LABEL";
-
-/// `"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_BALANCED_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_BALANCED_SUBLABEL: &CStr =
-    c"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_BALANCED_SUBLABEL";
-
-/// `"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_STRICT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_STRICT_LABEL: &CStr =
-    c"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_STRICT_LABEL";
-
-/// `"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_STRICT_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_STRICT_SUBLABEL: &CStr =
-    c"IDS_SETTINGS_SECURITY_HTTPS_FIRST_MODE_STRICT_SUBLABEL";
-
 /// `"IDS_SETTINGS_MANAGE_CERTIFICATES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_MANAGE_CERTIFICATES: &CStr = c"IDS_SETTINGS_MANAGE_CERTIFICATES";
 
@@ -29565,52 +29291,6 @@ pub const IDS_SETTINGS_MANAGE_DEVICE_CERTIFICATES: &CStr =
 /// `"IDS_SETTINGS_MANAGE_DEVICE_CERTIFICATES_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_MANAGE_DEVICE_CERTIFICATES_DESCRIPTION: &CStr =
     c"IDS_SETTINGS_MANAGE_DEVICE_CERTIFICATES_DESCRIPTION";
-
-/// `"IDS_SETTINGS_MANAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MANAGE: &CStr = c"IDS_SETTINGS_MANAGE";
-
-/// `"IDS_SETTINGS_SECURE_DNS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURE_DNS: &CStr = c"IDS_SETTINGS_SECURE_DNS";
-
-/// `"IDS_SETTINGS_AUTOMATIC_MODE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOMATIC_MODE_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_AUTOMATIC_MODE_DESCRIPTION";
-
-/// `"IDS_SETTINGS_SECURE_DNS_DROPDOWN_ACCESSIBILITY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURE_DNS_DROPDOWN_ACCESSIBILITY_LABEL: &CStr =
-    c"IDS_SETTINGS_SECURE_DNS_DROPDOWN_ACCESSIBILITY_LABEL";
-
-/// `"IDS_SETTINGS_SECURE_DROPDOWN_MODE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURE_DROPDOWN_MODE_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_SECURE_DROPDOWN_MODE_DESCRIPTION";
-
-/// `"IDS_SETTINGS_SECURE_DROPDOWN_MODE_PRIVACY_POLICY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURE_DROPDOWN_MODE_PRIVACY_POLICY: &CStr =
-    c"IDS_SETTINGS_SECURE_DROPDOWN_MODE_PRIVACY_POLICY";
-
-/// `"IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_MANAGED_ENVIRONMENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_MANAGED_ENVIRONMENT: &CStr =
-    c"IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_MANAGED_ENVIRONMENT";
-
-/// `"IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_PARENTAL_CONTROL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_PARENTAL_CONTROL: &CStr =
-    c"IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_PARENTAL_CONTROL";
-
-/// `"IDS_SETTINGS_SECURE_DNS_CUSTOM_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURE_DNS_CUSTOM_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_SECURE_DNS_CUSTOM_DESCRIPTION";
-
-/// `"IDS_SETTINGS_SECURE_DNS_CUSTOM_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURE_DNS_CUSTOM_PLACEHOLDER: &CStr =
-    c"IDS_SETTINGS_SECURE_DNS_CUSTOM_PLACEHOLDER";
-
-/// `"IDS_SETTINGS_SECURE_DNS_CUSTOM_FORMAT_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURE_DNS_CUSTOM_FORMAT_ERROR: &CStr =
-    c"IDS_SETTINGS_SECURE_DNS_CUSTOM_FORMAT_ERROR";
-
-/// `"IDS_SETTINGS_SECURE_DNS_CUSTOM_CONNECTION_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SECURE_DNS_CUSTOM_CONNECTION_ERROR: &CStr =
-    c"IDS_SETTINGS_SECURE_DNS_CUSTOM_CONNECTION_ERROR";
 
 /// `"IDS_SETTINGS_SECURITY_JAVASCRIPT_OPTIMIZATION_LINK_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SECURITY_JAVASCRIPT_OPTIMIZATION_LINK_TITLE: &CStr =
@@ -29693,8 +29373,11 @@ pub const IDS_SETTINGS_RECENT_PERMISSIONS_BLOCKED_MORE_THAN_TWO_ITEMS: &CStr =
 /// `"IDS_SETTINGS_RESET_PROMPT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_RESET_PROMPT_TITLE: &CStr = c"IDS_SETTINGS_RESET_PROMPT_TITLE";
 
-/// `"IDS_SETTINGS_RESET"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_RESET: &CStr = c"IDS_SETTINGS_RESET";
+/// `"IDS_SETTINGS_RESET_DIALOG_LEARN_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_RESET_DIALOG_LEARN_MORE: &CStr = c"IDS_SETTINGS_RESET_DIALOG_LEARN_MORE";
+
+/// `"IDS_SETTINGS_RESET_ALL_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_RESET_ALL_SETTINGS: &CStr = c"IDS_SETTINGS_RESET_ALL_SETTINGS";
 
 /// `"IDS_SETTINGS_RESET_SETTINGS_TRIGGER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_RESET_SETTINGS_TRIGGER: &CStr = c"IDS_SETTINGS_RESET_SETTINGS_TRIGGER";
@@ -29732,6 +29415,10 @@ pub const IDS_SETTINGS_DEFAULT_SEARCH: &CStr = c"IDS_SETTINGS_DEFAULT_SEARCH";
 /// `"IDS_SETTINGS_SEARCH_EXPLANATION_ACCESSIBILITY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SEARCH_EXPLANATION_ACCESSIBILITY_LABEL: &CStr =
     c"IDS_SETTINGS_SEARCH_EXPLANATION_ACCESSIBILITY_LABEL";
+
+/// `"IDS_SETTINGS_SEARCH_EXPLANATION_LEARN_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SEARCH_EXPLANATION_LEARN_MORE: &CStr =
+    c"IDS_SETTINGS_SEARCH_EXPLANATION_LEARN_MORE";
 
 /// `"IDS_SETTINGS_SEARCH_MANAGE_SEARCH_ENGINES_AND_SITE_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SEARCH_MANAGE_SEARCH_ENGINES_AND_SITE_SEARCH: &CStr =
@@ -29899,6 +29586,38 @@ pub const IDS_SETTINGS_SEARCH_ENGINES_QUERY_URL: &CStr = c"IDS_SETTINGS_SEARCH_E
 /// `"IDS_SETTINGS_SEARCH_ENGINES_QUERY_URL_EXPLANATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SEARCH_ENGINES_QUERY_URL_EXPLANATION: &CStr =
     c"IDS_SETTINGS_SEARCH_ENGINES_QUERY_URL_EXPLANATION";
+
+/// `"IDS_SETTINGS_SEARCH_ENGINES_PICKER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SEARCH_ENGINES_PICKER_TITLE: &CStr =
+    c"IDS_SETTINGS_SEARCH_ENGINES_PICKER_TITLE";
+
+/// `"IDS_SETTINGS_SEARCH_ENGINES_PICKER_SUBTITLE_RANDOM_ORDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SEARCH_ENGINES_PICKER_SUBTITLE_RANDOM_ORDER: &CStr =
+    c"IDS_SETTINGS_SEARCH_ENGINES_PICKER_SUBTITLE_RANDOM_ORDER";
+
+/// `"IDS_SETTINGS_SEARCH_ENGINES_PICKER_SUBTITLE_REGIONAL_ORDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SEARCH_ENGINES_PICKER_SUBTITLE_REGIONAL_ORDER: &CStr =
+    c"IDS_SETTINGS_SEARCH_ENGINES_PICKER_SUBTITLE_REGIONAL_ORDER";
+
+/// `"IDS_SETTINGS_SEARCH_ENGINES_MORE_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SEARCH_ENGINES_MORE_OPTIONS: &CStr =
+    c"IDS_SETTINGS_SEARCH_ENGINES_MORE_OPTIONS";
+
+/// `"IDS_SETTINGS_SEARCH_ENGINES_MORE_ENGINES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SEARCH_ENGINES_MORE_ENGINES: &CStr =
+    c"IDS_SETTINGS_SEARCH_ENGINES_MORE_ENGINES";
+
+/// `"IDS_SETTINGS_SEARCH_ENGINES_SEARCH_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SEARCH_ENGINES_SEARCH_PLACEHOLDER: &CStr =
+    c"IDS_SETTINGS_SEARCH_ENGINES_SEARCH_PLACEHOLDER";
+
+/// `"IDS_SETTINGS_SEARCH_ENGINES_NO_SEARCH_RESULTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SEARCH_ENGINES_NO_SEARCH_RESULTS: &CStr =
+    c"IDS_SETTINGS_SEARCH_ENGINES_NO_SEARCH_RESULTS";
+
+/// `"IDS_SETTINGS_SEARCH_ENGINES_BACK_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SEARCH_ENGINES_BACK_BUTTON: &CStr =
+    c"IDS_SETTINGS_SEARCH_ENGINES_BACK_BUTTON";
 
 /// `"IDS_SETTINGS_SEARCH_ENGINES_MAKE_DEFAULT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SEARCH_ENGINES_MAKE_DEFAULT: &CStr =
@@ -30342,31 +30061,6 @@ pub const IDS_SETTINGS_SITE_SETTINGS_HID_DEVICES_ASK: &CStr =
 /// `"IDS_SETTINGS_SITE_SETTINGS_HID_DEVICES_BLOCKED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SITE_SETTINGS_HID_DEVICES_BLOCKED: &CStr =
     c"IDS_SETTINGS_SITE_SETTINGS_HID_DEVICES_BLOCKED";
-
-/// `"IDS_SITE_SETTINGS_SMART_CARD_READERS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SITE_SETTINGS_SMART_CARD_READERS: &CStr = c"IDS_SITE_SETTINGS_SMART_CARD_READERS";
-
-/// `"IDS_SITE_SETTINGS_SMART_CARD_READERS_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SITE_SETTINGS_SMART_CARD_READERS_DESCRIPTION: &CStr =
-    c"IDS_SITE_SETTINGS_SMART_CARD_READERS_DESCRIPTION";
-
-/// `"IDS_SITE_SETTINGS_SMART_CARDS_DEFAULT_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SITE_SETTINGS_SMART_CARDS_DEFAULT_DESCRIPTION: &CStr =
-    c"IDS_SITE_SETTINGS_SMART_CARDS_DEFAULT_DESCRIPTION";
-
-/// `"IDS_SITE_SETTINGS_SMART_CARDS_ASK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SITE_SETTINGS_SMART_CARDS_ASK: &CStr = c"IDS_SITE_SETTINGS_SMART_CARDS_ASK";
-
-/// `"IDS_SITE_SETTINGS_SMART_CARDS_BLOCKED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SITE_SETTINGS_SMART_CARDS_BLOCKED: &CStr = c"IDS_SITE_SETTINGS_SMART_CARDS_BLOCKED";
-
-/// `"IDS_SITE_SETTINGS_NO_SMART_CARD_READERS_FOUND"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SITE_SETTINGS_NO_SMART_CARD_READERS_FOUND: &CStr =
-    c"IDS_SITE_SETTINGS_NO_SMART_CARD_READERS_FOUND";
-
-/// `"IDS_SITE_SETTINGS_RESET_SMART_CARD_CONFIRMATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SITE_SETTINGS_RESET_SMART_CARD_CONFIRMATION: &CStr =
-    c"IDS_SITE_SETTINGS_RESET_SMART_CARD_CONFIRMATION";
 
 /// `"IDS_SETTINGS_SITE_SETTINGS_IMAGES_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SITE_SETTINGS_IMAGES_DESCRIPTION: &CStr =
@@ -31158,14 +30852,6 @@ pub const IDS_SETTINGS_SITE_SETTINGS_DELETE_ALL_STORAGE_DIALOG_TITLE: &CStr =
 pub const IDS_SETTINGS_SITE_SETTINGS_DELETE_DISPLAYED_STORAGE_DIALOG_TITLE: &CStr =
     c"IDS_SETTINGS_SITE_SETTINGS_DELETE_DISPLAYED_STORAGE_DIALOG_TITLE";
 
-/// `"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_LEARN_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_LEARN_MORE: &CStr =
-    c"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_LEARN_MORE";
-
-/// `"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_LEARN_MORE_ACCESSIBILITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_LEARN_MORE_ACCESSIBILITY: &CStr =
-    c"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_LEARN_MORE_ACCESSIBILITY";
-
 /// `"IDS_SETTINGS_SITE_SETTINGS_CLEAR_ALL_STORAGE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SITE_SETTINGS_CLEAR_ALL_STORAGE_DESCRIPTION: &CStr =
     c"IDS_SETTINGS_SITE_SETTINGS_CLEAR_ALL_STORAGE_DESCRIPTION";
@@ -31185,22 +30871,6 @@ pub const IDS_SETTINGS_SITE_SETTINGS_DELETE_DISPLAYED_STORAGE_LABEL: &CStr =
 /// `"IDS_SETTINGS_SITE_SETTINGS_SITE_DETAILS_SUBPAGE_ACCESSIBILITY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SITE_SETTINGS_SITE_DETAILS_SUBPAGE_ACCESSIBILITY_LABEL: &CStr =
     c"IDS_SETTINGS_SITE_SETTINGS_SITE_DETAILS_SUBPAGE_ACCESSIBILITY_LABEL";
-
-/// `"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_MEMBERSHIP_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_MEMBERSHIP_LABEL: &CStr =
-    c"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_MEMBERSHIP_LABEL";
-
-/// `"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_MORE_ACTIONS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_MORE_ACTIONS_TITLE: &CStr =
-    c"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_MORE_ACTIONS_TITLE";
-
-/// `"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_SHOW_RELATED_SITES_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_SHOW_RELATED_SITES_BUTTON: &CStr =
-    c"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_SHOW_RELATED_SITES_BUTTON";
-
-/// `"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_SITE_DELETE_STORAGE_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_SITE_DELETE_STORAGE_BUTTON: &CStr =
-    c"IDS_SETTINGS_SITE_SETTINGS_RELATED_WEBSITE_SETS_SITE_DELETE_STORAGE_BUTTON";
 
 /// `"IDS_SETTINGS_SITE_SETTINGS_DELETE_ALL_STORAGE_CONFIRMATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SITE_SETTINGS_DELETE_ALL_STORAGE_CONFIRMATION: &CStr =
@@ -31575,10 +31245,6 @@ pub const IDS_SETTINGS_CHANGE_PICTURE_PROFILE_PHOTO: &CStr =
 pub const IDS_SETTINGS_PEOPLE_VERIFY_ACCOUNT_BUTTON: &CStr =
     c"IDS_SETTINGS_PEOPLE_VERIFY_ACCOUNT_BUTTON";
 
-/// `"IDS_SETTINGS_TURN_OFF_SYNC_MANAGED_PROFILE_EXPLANATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_TURN_OFF_SYNC_MANAGED_PROFILE_EXPLANATION: &CStr =
-    c"IDS_SETTINGS_TURN_OFF_SYNC_MANAGED_PROFILE_EXPLANATION";
-
 /// `"IDS_SETTINGS_TURN_OFF_SYNC_AND_SIGN_OUT_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_TURN_OFF_SYNC_AND_SIGN_OUT_DIALOG_TITLE: &CStr =
     c"IDS_SETTINGS_TURN_OFF_SYNC_AND_SIGN_OUT_DIALOG_TITLE";
@@ -31586,10 +31252,6 @@ pub const IDS_SETTINGS_TURN_OFF_SYNC_AND_SIGN_OUT_DIALOG_TITLE: &CStr =
 /// `"IDS_SETTINGS_TURN_OFF_SYNC_AND_SIGN_OUT_DIALOG_TITLE_SUPERVISED_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_TURN_OFF_SYNC_AND_SIGN_OUT_DIALOG_TITLE_SUPERVISED_PROFILE: &CStr =
     c"IDS_SETTINGS_TURN_OFF_SYNC_AND_SIGN_OUT_DIALOG_TITLE_SUPERVISED_PROFILE";
-
-/// `"IDS_SETTINGS_TURN_OFF_SYNC_DIALOG_MANAGED_CONFIRM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_TURN_OFF_SYNC_DIALOG_MANAGED_CONFIRM: &CStr =
-    c"IDS_SETTINGS_TURN_OFF_SYNC_DIALOG_MANAGED_CONFIRM";
 
 /// `"IDS_SETTINGS_TURN_OFF_SYNC_DIALOG_CHECKBOX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_TURN_OFF_SYNC_DIALOG_CHECKBOX: &CStr =
@@ -31602,6 +31264,113 @@ pub const IDS_SETTINGS_SYNC_SETTINGS_SAVED_TOAST_LABEL: &CStr =
 /// `"IDS_SETTINGS_CHROME_SIGNIN_OPTION_SAVED_TOAST_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_CHROME_SIGNIN_OPTION_SAVED_TOAST_LABEL: &CStr =
     c"IDS_SETTINGS_CHROME_SIGNIN_OPTION_SAVED_TOAST_LABEL";
+
+/// `"IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION: &CStr =
+    c"IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION";
+
+/// `"IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION_DESC: &CStr =
+    c"IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION_DESC";
+
+/// `"IDS_SETTINGS_SUGGEST_PREF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SUGGEST_PREF: &CStr = c"IDS_SETTINGS_SUGGEST_PREF";
+
+/// `"IDS_SETTINGS_PEOPLE_SYNCING_TO_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PEOPLE_SYNCING_TO_ACCOUNT: &CStr = c"IDS_SETTINGS_PEOPLE_SYNCING_TO_ACCOUNT";
+
+/// `"IDS_SETTINGS_PEOPLE_SYNC_PAUSED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PEOPLE_SYNC_PAUSED: &CStr = c"IDS_SETTINGS_PEOPLE_SYNC_PAUSED";
+
+/// `"IDS_SETTINGS_PEOPLE_SIGN_IN_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PEOPLE_SIGN_IN_PROMPT: &CStr = c"IDS_SETTINGS_PEOPLE_SIGN_IN_PROMPT";
+
+/// `"IDS_SETTINGS_PEOPLE_SYNC_TURN_OFF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PEOPLE_SYNC_TURN_OFF: &CStr = c"IDS_SETTINGS_PEOPLE_SYNC_TURN_OFF";
+
+/// `"IDS_SETTINGS_SETTINGS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SETTINGS_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_SETTINGS_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_PEOPLE_SYNC_NOT_WORKING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PEOPLE_SYNC_NOT_WORKING: &CStr = c"IDS_SETTINGS_PEOPLE_SYNC_NOT_WORKING";
+
+/// `"IDS_SETTINGS_PEOPLE_SYNC_PASSWORDS_NOT_WORKING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PEOPLE_SYNC_PASSWORDS_NOT_WORKING: &CStr =
+    c"IDS_SETTINGS_PEOPLE_SYNC_PASSWORDS_NOT_WORKING";
+
+/// `"IDS_SETTINGS_PEOPLE_SYNC_ANOTHER_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PEOPLE_SYNC_ANOTHER_ACCOUNT: &CStr =
+    c"IDS_SETTINGS_PEOPLE_SYNC_ANOTHER_ACCOUNT";
+
+/// `"IDS_SETTINGS_ACCOUNT_AWARE_SIGNIN_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ACCOUNT_AWARE_SIGNIN_BUTTON_LABEL: &CStr =
+    c"IDS_SETTINGS_ACCOUNT_AWARE_SIGNIN_BUTTON_LABEL";
+
+/// `"IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_WITH_BOOKMARKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_WITH_BOOKMARKS: &CStr = c"IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_WITH_BOOKMARKS";
+
+/// `"IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_SIMPLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_SIMPLE: &CStr =
+    c"IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_SIMPLE";
+
+/// `"IDS_SETTINGS_CHANGE_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CHANGE_ACCOUNT: &CStr = c"IDS_SETTINGS_CHANGE_ACCOUNT";
+
+/// `"IDS_SETTINGS_AUTOFILL_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_AUTOFILL_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_AUTOFILL_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_HISTORY_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_HISTORY_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_HISTORY_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_EXTENSIONS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_EXTENSIONS_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_EXTENSIONS_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_OPEN_TABS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_OPEN_TABS_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_OPEN_TABS_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_SAVED_TAB_GROUPS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SAVED_TAB_GROUPS_CHECKBOX_LABEL: &CStr =
+    c"IDS_SETTINGS_SAVED_TAB_GROUPS_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_PRODUCT_COMPARISONS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PRODUCT_COMPARISONS_CHECKBOX_LABEL: &CStr =
+    c"IDS_SETTINGS_PRODUCT_COMPARISONS_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_WIFI_CONFIGURATIONS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_WIFI_CONFIGURATIONS_CHECKBOX_LABEL: &CStr =
+    c"IDS_SETTINGS_WIFI_CONFIGURATIONS_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_APPS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_APPS_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_APPS_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_PASSWORDS_AND_PASSKEYS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PASSWORDS_AND_PASSKEYS_CHECKBOX_LABEL: &CStr =
+    c"IDS_SETTINGS_PASSWORDS_AND_PASSKEYS_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_BOOKMARKS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_BOOKMARKS_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_BOOKMARKS_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_READING_LIST_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_READING_LIST_CHECKBOX_LABEL: &CStr =
+    c"IDS_SETTINGS_READING_LIST_CHECKBOX_LABEL";
+
+/// `"IDS_SETTINGS_SYNC_SETTINGS_CANCEL_SYNC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SYNC_SETTINGS_CANCEL_SYNC: &CStr = c"IDS_SETTINGS_SYNC_SETTINGS_CANCEL_SYNC";
+
+/// `"IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_TITLE: &CStr =
+    c"IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_TITLE";
+
+/// `"IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_BODY: &CStr =
+    c"IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_BODY";
+
+/// `"IDS_SYNC_UNAVAILABLE_FOR_NON_GOOGLE_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SYNC_UNAVAILABLE_FOR_NON_GOOGLE_ACCOUNT: &CStr =
+    c"IDS_SYNC_UNAVAILABLE_FOR_NON_GOOGLE_ACCOUNT";
+
+/// `"IDS_SETTINGS_THEME_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_THEME_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_THEME_CHECKBOX_LABEL";
 
 /// `"IDS_SETTINGS_PROFILE_NAME_INPUT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_PROFILE_NAME_INPUT_LABEL: &CStr = c"IDS_SETTINGS_PROFILE_NAME_INPUT_LABEL";
@@ -31648,10 +31417,6 @@ pub const IDS_SETTINGS_ACCOUNT_HISTORY_TOGGLE_SUB_LABEL_OFF: &CStr =
 pub const IDS_SETTINGS_GOOGLE_SERVICES_PAGE_TITLE: &CStr =
     c"IDS_SETTINGS_GOOGLE_SERVICES_PAGE_TITLE";
 
-/// `"IDS_SETTINGS_SYNC_DISCONNECT_EXPLANATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SYNC_DISCONNECT_EXPLANATION: &CStr =
-    c"IDS_SETTINGS_SYNC_DISCONNECT_EXPLANATION";
-
 /// `"IDS_SETTINGS_SYNC_DISCONNECT_AND_SIGN_OUT_EXPLANATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SYNC_DISCONNECT_AND_SIGN_OUT_EXPLANATION: &CStr =
     c"IDS_SETTINGS_SYNC_DISCONNECT_AND_SIGN_OUT_EXPLANATION";
@@ -31664,20 +31429,21 @@ pub const IDS_SETTINGS_SYNC_DISCONNECT_AND_SIGN_OUT_EXPLANATION_SUPERVISED_PROFI
 pub const IDS_SETTINGS_SYNC_DISCONNECT_EXPAND_ACCESSIBILITY_LABEL: &CStr =
     c"IDS_SETTINGS_SYNC_DISCONNECT_EXPAND_ACCESSIBILITY_LABEL";
 
-/// `"IDS_SETTINGS_ENCRYPT_WITH_SYNC_PASSPHRASE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ENCRYPT_WITH_SYNC_PASSPHRASE_LABEL: &CStr =
-    c"IDS_SETTINGS_ENCRYPT_WITH_SYNC_PASSPHRASE_LABEL";
+/// `"IDS_SETTINGS_DEVICE_TAB_VISIBILITY_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_DEVICE_TAB_VISIBILITY_TITLE: &CStr =
+    c"IDS_SETTINGS_DEVICE_TAB_VISIBILITY_TITLE";
 
-/// `"IDS_SETTINGS_PASSPHRASE_EXPLANATION_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PASSPHRASE_EXPLANATION_TEXT: &CStr =
-    c"IDS_SETTINGS_PASSPHRASE_EXPLANATION_TEXT";
+/// `"IDS_SETTINGS_DEVICE_TAB_VISIBILITY_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_DEVICE_TAB_VISIBILITY_SUBLABEL: &CStr =
+    c"IDS_SETTINGS_DEVICE_TAB_VISIBILITY_SUBLABEL";
 
-/// `"IDS_SETTINGS_PASSPHRASE_RESET_HINT_ENCRYPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PASSPHRASE_RESET_HINT_ENCRYPTION: &CStr =
-    c"IDS_SETTINGS_PASSPHRASE_RESET_HINT_ENCRYPTION";
+/// `"IDS_SETTINGS_DEVICE_TAB_VISIBILITY_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_DEVICE_TAB_VISIBILITY_DESCRIPTION: &CStr =
+    c"IDS_SETTINGS_DEVICE_TAB_VISIBILITY_DESCRIPTION";
 
-/// `"IDS_SETTINGS_PASSPHRASE_RECOVER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PASSPHRASE_RECOVER: &CStr = c"IDS_SETTINGS_PASSPHRASE_RECOVER";
+/// `"IDS_SETTINGS_DEVICE_TAB_VISIBILITY_NO_DEVICES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_DEVICE_TAB_VISIBILITY_NO_DEVICES: &CStr =
+    c"IDS_SETTINGS_DEVICE_TAB_VISIBILITY_NO_DEVICES";
 
 /// `"IDS_SETTINGS_PERSONALIZE_GOOGLE_SERVICES_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_PERSONALIZE_GOOGLE_SERVICES_TITLE: &CStr =
@@ -31758,74 +31524,6 @@ pub const IDS_SETTINGS_IMPORT_SUCCESS: &CStr = c"IDS_SETTINGS_IMPORT_SUCCESS";
 /// `"IDS_SETTINGS_IMPORT_NO_PROFILE_FOUND"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_IMPORT_NO_PROFILE_FOUND: &CStr = c"IDS_SETTINGS_IMPORT_NO_PROFILE_FOUND";
 
-/// `"IDS_SETTINGS_HISTORY_SEARCH_SETTING_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_SETTING_LABEL: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_SETTING_LABEL";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_SETTING_SUBLABEL_V2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_SETTING_SUBLABEL_V2: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_SETTING_SUBLABEL_V2";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_LEARN_MORE_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_LEARN_MORE_A11Y_LABEL: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_LEARN_MORE_A11Y_LABEL";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_WHEN_ON_PAGE_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_WHEN_ON_PAGE_CONTENT: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_WHEN_ON_PAGE_CONTENT";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_WHEN_ON_SEARCH_FROM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_WHEN_ON_SEARCH_FROM: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_WHEN_ON_SEARCH_FROM";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_WHEN_ON_LOG_START"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_WHEN_ON_LOG_START: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_WHEN_ON_LOG_START";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_CONSIDER_DATA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_CONSIDER_DATA: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_CONSIDER_DATA";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_CONSIDER_DATA_ENCRYPTED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_CONSIDER_DATA_ENCRYPTED: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_CONSIDER_DATA_ENCRYPTED";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_SUBLABEL_ON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_SUBLABEL_ON: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_SUBLABEL_ON";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_SUBLABEL_OFF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_SUBLABEL_OFF: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_SUBLABEL_OFF";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_SETTING_SUBLABEL_V2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_SETTING_SUBLABEL_V2: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_SETTING_SUBLABEL_V2";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_WHEN_ON_PAGE_CONTENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_WHEN_ON_PAGE_CONTENT: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_WHEN_ON_PAGE_CONTENT";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_WHEN_ON_RECALL_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_WHEN_ON_RECALL_INFO: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_WHEN_ON_RECALL_INFO";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_CONSIDER_DATA_ENCRYPTED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_CONSIDER_DATA_ENCRYPTED: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_CONSIDER_DATA_ENCRYPTED";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_CONSIDER_OUTDATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_CONSIDER_OUTDATED: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_CONSIDER_OUTDATED";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_SUBLABEL_ON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_SUBLABEL_ON: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_SUBLABEL_ON";
-
-/// `"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_SUBLABEL_OFF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_SUBLABEL_OFF: &CStr =
-    c"IDS_SETTINGS_HISTORY_SEARCH_WITH_ANSWERS_SUBLABEL_OFF";
-
 /// `"IDS_SETTINGS_GOOGLE_SEARCH_AI_MODE_WORKSPACE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_GOOGLE_SEARCH_AI_MODE_WORKSPACE_LABEL: &CStr =
     c"IDS_SETTINGS_GOOGLE_SEARCH_AI_MODE_WORKSPACE_LABEL";
@@ -31839,21 +31537,6 @@ pub const IDS_SETTINGS_PAGE_ZOOM_LABEL: &CStr = c"IDS_SETTINGS_PAGE_ZOOM_LABEL";
 
 /// `"IDS_SETTINGS_FONT_SIZE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_FONT_SIZE_LABEL: &CStr = c"IDS_SETTINGS_FONT_SIZE_LABEL";
-
-/// `"IDS_SETTINGS_VERY_SMALL_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_VERY_SMALL_FONT: &CStr = c"IDS_SETTINGS_VERY_SMALL_FONT";
-
-/// `"IDS_SETTINGS_SMALL_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SMALL_FONT: &CStr = c"IDS_SETTINGS_SMALL_FONT";
-
-/// `"IDS_SETTINGS_MEDIUM_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_MEDIUM_FONT: &CStr = c"IDS_SETTINGS_MEDIUM_FONT";
-
-/// `"IDS_SETTINGS_LARGE_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_LARGE_FONT: &CStr = c"IDS_SETTINGS_LARGE_FONT";
-
-/// `"IDS_SETTINGS_VERY_LARGE_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_VERY_LARGE_FONT: &CStr = c"IDS_SETTINGS_VERY_LARGE_FONT";
 
 /// `"IDS_SETTINGS_CUSTOMIZE_FONTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_CUSTOMIZE_FONTS: &CStr = c"IDS_SETTINGS_CUSTOMIZE_FONTS";
@@ -31884,9 +31567,6 @@ pub const IDS_SETTINGS_TINY_FONT_SIZE: &CStr = c"IDS_SETTINGS_TINY_FONT_SIZE";
 
 /// `"IDS_SETTINGS_HUGE_FONT_SIZE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_HUGE_FONT_SIZE: &CStr = c"IDS_SETTINGS_HUGE_FONT_SIZE";
-
-/// `"IDS_SETTINGS_QUICK_BROWN_FOX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_QUICK_BROWN_FOX: &CStr = c"IDS_SETTINGS_QUICK_BROWN_FOX";
 
 /// `"IDS_SETTINGS_SYSTEM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SYSTEM: &CStr = c"IDS_SETTINGS_SYSTEM";
@@ -31922,6 +31602,68 @@ pub const IDS_SETTINGS_SYSTEM_PROXY_SETTINGS_YOUR_DEVICE_LABEL: &CStr =
 /// `"IDS_SETTINGS_SYSTEM_PROXY_SETTINGS_MULTIPLE_SOURCES_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SYSTEM_PROXY_SETTINGS_MULTIPLE_SOURCES_LABEL: &CStr =
     c"IDS_SETTINGS_SYSTEM_PROXY_SETTINGS_MULTIPLE_SOURCES_LABEL";
+
+/// `"IDS_SETTINGS_SYSTEM_FEATURE_ON_DEVICE_AI_ENABLED_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SYSTEM_FEATURE_ON_DEVICE_AI_ENABLED_LABEL: &CStr =
+    c"IDS_SETTINGS_SYSTEM_FEATURE_ON_DEVICE_AI_ENABLED_LABEL";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_SECTION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_SECTION_TITLE: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_SECTION_TITLE";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_ROW_SUB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_ROW_SUB_LABEL: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_ROW_SUB_LABEL";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_CAPABILITIES_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_CAPABILITIES_LABEL: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_CAPABILITIES_LABEL";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_WHEN_ON_FEATURES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_WHEN_ON_FEATURES: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_WHEN_ON_FEATURES";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_TURN_OFF_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_TURN_OFF_DIALOG_TITLE: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_TURN_OFF_DIALOG_TITLE";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_TURN_OFF_DIALOG_CONFIRM_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_TURN_OFF_DIALOG_CONFIRM_BUTTON: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_TURN_OFF_DIALOG_CONFIRM_BUTTON";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_MODELS_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_MODELS_HEADER: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_MODELS_HEADER";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_NO_MODELS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_NO_MODELS: &CStr = c"IDS_SETTINGS_ON_DEVICE_AI_NO_MODELS";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_MODEL_EXPAND_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_MODEL_EXPAND_A11Y_LABEL: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_MODEL_EXPAND_A11Y_LABEL";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_MODEL_DELETE_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_MODEL_DELETE_A11Y_LABEL: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_MODEL_DELETE_A11Y_LABEL";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_MODEL_METADATA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_MODEL_METADATA: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_MODEL_METADATA";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_SEARCH: &CStr = c"IDS_SETTINGS_ON_DEVICE_AI_SEARCH";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_MODEL_REMOVED_TOAST_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_MODEL_REMOVED_TOAST_LABEL: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_MODEL_REMOVED_TOAST_LABEL";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_MODEL_DOWNLOADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_MODEL_DOWNLOADING: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_MODEL_DOWNLOADING";
+
+/// `"IDS_SETTINGS_ON_DEVICE_AI_MODEL_UPDATING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ON_DEVICE_AI_MODEL_UPDATING: &CStr =
+    c"IDS_SETTINGS_ON_DEVICE_AI_MODEL_UPDATING";
 
 /// `"IDS_PAGE_NOT_AVAILABLE_FOR_GUEST_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PAGE_NOT_AVAILABLE_FOR_GUEST_HEADING: &CStr =
@@ -32308,10 +32050,6 @@ pub const IDS_SETTINGS_SAFETY_HUB_SB_NAVIGATION_ARIA_LABEL: &CStr =
 pub const IDS_SETTINGS_SAFETY_HUB_GO_SITE_SETTINGS_ITEM: &CStr =
     c"IDS_SETTINGS_SAFETY_HUB_GO_SITE_SETTINGS_ITEM";
 
-/// `"IDS_SETTINGS_SAFETY_HUB_GO_NOTIFICATION_SETTINGS_ITEM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_HUB_GO_NOTIFICATION_SETTINGS_ITEM: &CStr =
-    c"IDS_SETTINGS_SAFETY_HUB_GO_NOTIFICATION_SETTINGS_ITEM";
-
 /// `"IDS_SETTINGS_SAFETY_HUB_USER_EDU_INCOGNITO_SUBHEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SAFETY_HUB_USER_EDU_INCOGNITO_SUBHEADER: &CStr =
     c"IDS_SETTINGS_SAFETY_HUB_USER_EDU_INCOGNITO_SUBHEADER";
@@ -32324,21 +32062,9 @@ pub const IDS_SETTINGS_SAFETY_HUB_USER_EDU_SAFE_BROWSING_HEADER: &CStr =
 pub const IDS_SETTINGS_SAFETY_HUB_VERSION_CARD_SUBHEADER_RESTART: &CStr =
     c"IDS_SETTINGS_SAFETY_HUB_VERSION_CARD_SUBHEADER_RESTART";
 
-/// `"IDS_SETTINGS_SAFETY_HUB_NOTIFICATION_PERMISSIONS_PRIMARY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_HUB_NOTIFICATION_PERMISSIONS_PRIMARY_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_HUB_NOTIFICATION_PERMISSIONS_PRIMARY_LABEL";
-
-/// `"IDS_SETTINGS_SAFETY_HUB_NOTIFICATION_PERMISSIONS_SECONDARY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_HUB_NOTIFICATION_PERMISSIONS_SECONDARY_LABEL: &CStr =
-    c"IDS_SETTINGS_SAFETY_HUB_NOTIFICATION_PERMISSIONS_SECONDARY_LABEL";
-
 /// `"IDS_SETTINGS_SAFETY_HUB_REVOKED_PERMISSIONS_MENU_NOTIFICATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SAFETY_HUB_REVOKED_PERMISSIONS_MENU_NOTIFICATION: &CStr =
     c"IDS_SETTINGS_SAFETY_HUB_REVOKED_PERMISSIONS_MENU_NOTIFICATION";
-
-/// `"IDS_SETTINGS_SAFETY_HUB_REVIEW_NOTIFICATION_PERMISSIONS_MENU_NOTIFICATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_HUB_REVIEW_NOTIFICATION_PERMISSIONS_MENU_NOTIFICATION: &CStr =
-    c"IDS_SETTINGS_SAFETY_HUB_REVIEW_NOTIFICATION_PERMISSIONS_MENU_NOTIFICATION";
 
 /// `"IDS_SETTINGS_SAFETY_HUB_COMPROMISED_PASSWORDS_MENU_NOTIFICATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SAFETY_HUB_COMPROMISED_PASSWORDS_MENU_NOTIFICATION: &CStr =
@@ -32367,14 +32093,6 @@ pub const IDS_SETTINGS_SAFETY_HUB_EXTENSIONS_MODULE_UPPERCASE_NAME: &CStr =
 /// `"IDS_SETTINGS_SAFETY_HUB_EXTENSIONS_MODULE_LOWERCASE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SAFETY_HUB_EXTENSIONS_MODULE_LOWERCASE_NAME: &CStr =
     c"IDS_SETTINGS_SAFETY_HUB_EXTENSIONS_MODULE_LOWERCASE_NAME";
-
-/// `"IDS_SETTINGS_SAFETY_HUB_NOTIFICATIONS_MODULE_UPPERCASE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_HUB_NOTIFICATIONS_MODULE_UPPERCASE_NAME: &CStr =
-    c"IDS_SETTINGS_SAFETY_HUB_NOTIFICATIONS_MODULE_UPPERCASE_NAME";
-
-/// `"IDS_SETTINGS_SAFETY_HUB_NOTIFICATIONS_MODULE_LOWERCASE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAFETY_HUB_NOTIFICATIONS_MODULE_LOWERCASE_NAME: &CStr =
-    c"IDS_SETTINGS_SAFETY_HUB_NOTIFICATIONS_MODULE_LOWERCASE_NAME";
 
 /// `"IDS_SETTINGS_SAFETY_HUB_PERMISSIONS_MODULE_UPPERCASE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SAFETY_HUB_PERMISSIONS_MODULE_UPPERCASE_NAME: &CStr =
@@ -32518,9 +32236,6 @@ pub const IDS_SETTINGS_SKILLS_GALLERY_HEADER: &CStr = c"IDS_SETTINGS_SKILLS_GALL
 /// `"IDS_SETTINGS_SKILLS_GALLERY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SKILLS_GALLERY_LABEL: &CStr = c"IDS_SETTINGS_SKILLS_GALLERY_LABEL";
 
-/// `"IDS_SETTINGS_SYNC_GO_TO_SKILLS_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SYNC_GO_TO_SKILLS_BUTTON: &CStr = c"IDS_SETTINGS_SYNC_GO_TO_SKILLS_BUTTON";
-
 /// `"IDS_SETTINGS_SKILLS_WHEN_ON_BULLET_ONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SKILLS_WHEN_ON_BULLET_ONE: &CStr = c"IDS_SETTINGS_SKILLS_WHEN_ON_BULLET_ONE";
 
@@ -32558,6 +32273,86 @@ pub const IDS_SETTINGS_SUBPAGE_BACK_BUTTON_ARIA_ROLE_DESCRIPTION: &CStr =
 /// `"IDS_SETTINGS_SUBPAGE_LEARN_MORE_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SUBPAGE_LEARN_MORE_ARIA_LABEL: &CStr =
     c"IDS_SETTINGS_SUBPAGE_LEARN_MORE_ARIA_LABEL";
+
+/// `"IDS_SETTINGS_CONTINUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CONTINUE: &CStr = c"IDS_SETTINGS_CONTINUE";
+
+/// `"IDS_SETTINGS_MORE_ACTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_MORE_ACTIONS: &CStr = c"IDS_SETTINGS_MORE_ACTIONS";
+
+/// `"IDS_SETTINGS_ADVANCED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ADVANCED: &CStr = c"IDS_SETTINGS_ADVANCED";
+
+/// `"IDS_SETTINGS_BASIC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_BASIC: &CStr = c"IDS_SETTINGS_BASIC";
+
+/// `"IDS_SETTINGS_MENU_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_MENU_BUTTON_LABEL: &CStr = c"IDS_SETTINGS_MENU_BUTTON_LABEL";
+
+/// `"IDS_SETTINGS_MENU_EXTENSIONS_LINK_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_MENU_EXTENSIONS_LINK_TOOLTIP: &CStr =
+    c"IDS_SETTINGS_MENU_EXTENSIONS_LINK_TOOLTIP";
+
+/// `"IDS_SETTINGS_SEARCH_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SEARCH_PROMPT: &CStr = c"IDS_SETTINGS_SEARCH_PROMPT";
+
+/// `"IDS_SETTINGS_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SETTINGS: &CStr = c"IDS_SETTINGS_SETTINGS";
+
+/// `"IDS_SETTINGS_ALT_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ALT_PAGE_TITLE: &CStr = c"IDS_SETTINGS_ALT_PAGE_TITLE";
+
+/// `"IDS_SETTINGS_SUBPAGE_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SUBPAGE_BUTTON: &CStr = c"IDS_SETTINGS_SUBPAGE_BUTTON";
+
+/// `"IDS_SETTINGS_CONTROLLED_BY_EXTENSION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CONTROLLED_BY_EXTENSION: &CStr = c"IDS_SETTINGS_CONTROLLED_BY_EXTENSION";
+
+/// `"IDS_SETTINGS_CLEAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CLEAR: &CStr = c"IDS_SETTINGS_CLEAR";
+
+/// `"IDS_SETTINGS_CUSTOM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CUSTOM: &CStr = c"IDS_SETTINGS_CUSTOM";
+
+/// `"IDS_SETTINGS_DELETE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_DELETE: &CStr = c"IDS_SETTINGS_DELETE";
+
+/// `"IDS_SETTINGS_EDIT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_EDIT: &CStr = c"IDS_SETTINGS_EDIT";
+
+/// `"IDS_SETTINGS_MANAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_MANAGE: &CStr = c"IDS_SETTINGS_MANAGE";
+
+/// `"IDS_SETTINGS_NOT_VALID_WEB_ADDRESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_NOT_VALID_WEB_ADDRESS: &CStr = c"IDS_SETTINGS_NOT_VALID_WEB_ADDRESS";
+
+/// `"IDS_SETTINGS_NOT_VALID_WEB_ADDRESS_FOR_CONTENT_TYPE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_NOT_VALID_WEB_ADDRESS_FOR_CONTENT_TYPE: &CStr =
+    c"IDS_SETTINGS_NOT_VALID_WEB_ADDRESS_FOR_CONTENT_TYPE";
+
+/// `"IDS_SETTINGS_RESET"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_RESET: &CStr = c"IDS_SETTINGS_RESET";
+
+/// `"IDS_SETTINGS_VERY_SMALL_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_VERY_SMALL_FONT: &CStr = c"IDS_SETTINGS_VERY_SMALL_FONT";
+
+/// `"IDS_SETTINGS_SMALL_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SMALL_FONT: &CStr = c"IDS_SETTINGS_SMALL_FONT";
+
+/// `"IDS_SETTINGS_MEDIUM_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_MEDIUM_FONT: &CStr = c"IDS_SETTINGS_MEDIUM_FONT";
+
+/// `"IDS_SETTINGS_LARGE_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_LARGE_FONT: &CStr = c"IDS_SETTINGS_LARGE_FONT";
+
+/// `"IDS_SETTINGS_VERY_LARGE_FONT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_VERY_LARGE_FONT: &CStr = c"IDS_SETTINGS_VERY_LARGE_FONT";
+
+/// `"IDS_SETTINGS_QUICK_BROWN_FOX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_QUICK_BROWN_FOX: &CStr = c"IDS_SETTINGS_QUICK_BROWN_FOX";
+
+/// `"IDS_SETTINGS_RESTART"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_RESTART: &CStr = c"IDS_SETTINGS_RESTART";
 
 /// `"IDS_SETTINGS_CAPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_CAPTIONS: &CStr = c"IDS_SETTINGS_CAPTIONS";
@@ -32684,150 +32479,87 @@ pub const IDS_SETTINGS_CAPTIONS_MAKE_DEFAULT_LANGUAGE_LABEL: &CStr =
 pub const IDS_SETTINGS_CAPTIONS_DEFAULT_LANGUAGE_LABEL: &CStr =
     c"IDS_SETTINGS_CAPTIONS_DEFAULT_LANGUAGE_LABEL";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_TITLE: &CStr = c"IDS_SETTINGS_NEARBY_SHARE_TITLE";
+/// `"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_TITLE: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_TITLE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_TITLE_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_TITLE_PH: &CStr = c"IDS_SETTINGS_NEARBY_SHARE_TITLE_PH";
+/// `"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_SUBTITLE: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_CAPTION_SUBTITLE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_SET_UP_BUTTON_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_SET_UP_BUTTON_TITLE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_SET_UP_BUTTON_TITLE";
+/// `"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_TITLE: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_TITLE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_ROW_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_ROW_TITLE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_ROW_TITLE";
+/// `"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_SUBTITLE: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_ENABLE_LIVE_TRANSLATE_SUBTITLE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_DIALOG_TITLE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_DIALOG_TITLE";
+/// `"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_PROGRESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_PROGRESS: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_PROGRESS";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_FIELD_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_FIELD_LABEL: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_FIELD_LABEL";
+/// `"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_COMPLETE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_COMPLETE: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_COMPLETE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_EDIT_DEVICE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_EDIT_DEVICE_NAME: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_EDIT_DEVICE_NAME";
+/// `"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_FAST_INITIATION_NOTIFICATION_TOGGLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_FAST_INITIATION_NOTIFICATION_TOGGLE_TITLE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_FAST_INITIATION_NOTIFICATION_TOGGLE_TITLE";
+/// `"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR_REBOOT_REQUIRED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR_REBOOT_REQUIRED: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_LIVE_CAPTION_DOWNLOAD_ERROR_REBOOT_REQUIRED";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_FAST_INITIATION_NOTIFICATION_TOGGLE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_FAST_INITIATION_NOTIFICATION_TOGGLE_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_FAST_INITIATION_NOTIFICATION_TOGGLE_DESCRIPTION";
+/// `"IDS_SETTINGS_CAPTIONS_MASK_OFFENSIVE_WORDS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_MASK_OFFENSIVE_WORDS_TITLE: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_MASK_OFFENSIVE_WORDS_TITLE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_FAST_INITIATION_NOTIFICATION_TOGGLE_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_FAST_INITIATION_NOTIFICATION_TOGGLE_ARIA_LABEL: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_FAST_INITIATION_NOTIFICATION_TOGGLE_ARIA_LABEL";
+/// `"IDS_SETTINGS_CAPTIONS_SPEECH_RECOGNITION_SMALL_EXPERT_MODEL_SECTION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_SPEECH_RECOGNITION_SMALL_EXPERT_MODEL_SECTION_TITLE: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_SPEECH_RECOGNITION_SMALL_EXPERT_MODEL_SECTION_TITLE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_ARIA_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_ARIA_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DEVICE_NAME_ARIA_DESCRIPTION";
+/// `"IDS_SETTINGS_CAPTIONS_SPEECH_RECOGNITION_SMALL_EXPERT_MODEL_SECTION_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_SPEECH_RECOGNITION_SMALL_EXPERT_MODEL_SECTION_SUBTITLE: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_SPEECH_RECOGNITION_SMALL_EXPERT_MODEL_SECTION_SUBTITLE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_CONFIRM_DEVICE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_CONFIRM_DEVICE_NAME: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_CONFIRM_DEVICE_NAME";
+/// `"IDS_SETTINGS_CAPTIONS_SPEECH_RECOGNITION_SMALL_EXPERT_MODEL_DELETE_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_CAPTIONS_SPEECH_RECOGNITION_SMALL_EXPERT_MODEL_DELETE_BUTTON: &CStr =
+    c"IDS_SETTINGS_CAPTIONS_SPEECH_RECOGNITION_SMALL_EXPERT_MODEL_DELETE_BUTTON";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_MANAGE_CONTACTS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_MANAGE_CONTACTS_LABEL: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_MANAGE_CONTACTS_LABEL";
+/// `"IDS_SETTINGS_MORE_ACTIONS_BUTTON_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_MORE_ACTIONS_BUTTON_ARIA_LABEL: &CStr =
+    c"IDS_SETTINGS_MORE_ACTIONS_BUTTON_ARIA_LABEL";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_MANAGE_CONTACTS_ROW_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_MANAGE_CONTACTS_ROW_TITLE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_MANAGE_CONTACTS_ROW_TITLE";
+/// `"IDS_SETTINGS_ACCESSIBILITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ACCESSIBILITY: &CStr = c"IDS_SETTINGS_ACCESSIBILITY";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_EDIT_DATA_USAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_EDIT_DATA_USAGE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_EDIT_DATA_USAGE";
+/// `"IDS_SETTINGS_ACCESSIBILITY_WEB_STORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ACCESSIBILITY_WEB_STORE: &CStr = c"IDS_SETTINGS_ACCESSIBILITY_WEB_STORE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_UPDATE_DATA_USAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_UPDATE_DATA_USAGE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_UPDATE_DATA_USAGE";
+/// `"IDS_SETTINGS_MORE_FEATURES_LINK_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_MORE_FEATURES_LINK_DESCRIPTION: &CStr =
+    c"IDS_SETTINGS_MORE_FEATURES_LINK_DESCRIPTION";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_DIALOG_TITLE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_DIALOG_TITLE";
+/// `"IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_TITLE: &CStr =
+    c"IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_TITLE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_WIFI_ONLY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_WIFI_ONLY_LABEL: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_WIFI_ONLY_LABEL";
+/// `"IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_SUBTITLE: &CStr =
+    c"IDS_SETTINGS_ACCESSIBLE_IMAGE_LABELS_SUBTITLE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_WIFI_ONLY_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_WIFI_ONLY_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_WIFI_ONLY_DESCRIPTION";
+/// `"IDS_SETTINGS_ENABLE_CARET_BROWSING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ENABLE_CARET_BROWSING_TITLE: &CStr =
+    c"IDS_SETTINGS_ENABLE_CARET_BROWSING_TITLE";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_MOBILE_DATA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_MOBILE_DATA_LABEL: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_MOBILE_DATA_LABEL";
+/// `"IDS_SETTINGS_SLIDER_MIN_MAX_ARIA_ROLE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SLIDER_MIN_MAX_ARIA_ROLE_DESCRIPTION: &CStr =
+    c"IDS_SETTINGS_SLIDER_MIN_MAX_ARIA_ROLE_DESCRIPTION";
 
-/// `"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_MOBILE_DATA_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_MOBILE_DATA_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_MOBILE_DATA_DESCRIPTION";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_MOBILE_DATA_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_MOBILE_DATA_TOOLTIP: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_MOBILE_DATA_TOOLTIP";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_OFFLINE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_OFFLINE_LABEL: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_OFFLINE_LABEL";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_OFFLINE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_OFFLINE_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_OFFLINE_DESCRIPTION";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_EDIT_BUTTON_DATA_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_EDIT_BUTTON_DATA_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_EDIT_BUTTON_DATA_DESCRIPTION";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_EDIT_BUTTON_WIFI_ONLY_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_EDIT_BUTTON_WIFI_ONLY_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_EDIT_BUTTON_WIFI_ONLY_DESCRIPTION";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_EDIT_BUTTON_OFFLINE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_EDIT_BUTTON_OFFLINE_DESCRIPTION: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_DATA_USAGE_EDIT_BUTTON_OFFLINE_DESCRIPTION";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_CONTACT_VISIBILITY_ROW_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_CONTACT_VISIBILITY_ROW_TITLE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_CONTACT_VISIBILITY_ROW_TITLE";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_EDIT_VISIBILITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_EDIT_VISIBILITY: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_EDIT_VISIBILITY";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_VISIBILITY_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_VISIBILITY_DIALOG_TITLE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_VISIBILITY_DIALOG_TITLE";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_VISIBILITY_DIALOG_SAVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_VISIBILITY_DIALOG_SAVE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_VISIBILITY_DIALOG_SAVE";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_DESCRIPTION: &CStr = c"IDS_SETTINGS_NEARBY_SHARE_DESCRIPTION";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_HIGH_VISIBILITY_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_HIGH_VISIBILITY_TITLE: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_HIGH_VISIBILITY_TITLE";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_HIGH_VISIBILITY_ON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_HIGH_VISIBILITY_ON: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_HIGH_VISIBILITY_ON";
-
-/// `"IDS_SETTINGS_NEARBY_SHARE_HIGH_VISIBILITY_OFF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEARBY_SHARE_HIGH_VISIBILITY_OFF: &CStr =
-    c"IDS_SETTINGS_NEARBY_SHARE_HIGH_VISIBILITY_OFF";
-
-/// `"IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION: &CStr =
-    c"IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION";
-
-/// `"IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION_DESC: &CStr =
-    c"IDS_SETTINGS_ENABLE_URL_KEYED_ANONYMIZED_DATA_COLLECTION_DESC";
+/// `"IDS_SETTINGS_ENABLE_CARET_BROWSING_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ENABLE_CARET_BROWSING_SUBTITLE: &CStr =
+    c"IDS_SETTINGS_ENABLE_CARET_BROWSING_SUBTITLE";
 
 /// `"IDS_SETTINGS_SPELLING_PREF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SPELLING_PREF: &CStr = c"IDS_SETTINGS_SPELLING_PREF";
@@ -32838,53 +32570,9 @@ pub const IDS_SETTINGS_ENABLE_LOGGING_PREF: &CStr = c"IDS_SETTINGS_ENABLE_LOGGIN
 /// `"IDS_SETTINGS_ENABLE_LOGGING_PREF_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ENABLE_LOGGING_PREF_DESC: &CStr = c"IDS_SETTINGS_ENABLE_LOGGING_PREF_DESC";
 
-/// `"IDS_SETTINGS_SUGGEST_PREF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SUGGEST_PREF: &CStr = c"IDS_SETTINGS_SUGGEST_PREF";
-
-/// `"IDS_SETTINGS_PEOPLE_SIGNED_IN_TO_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_SIGNED_IN_TO_ACCOUNT: &CStr =
-    c"IDS_SETTINGS_PEOPLE_SIGNED_IN_TO_ACCOUNT";
-
-/// `"IDS_SETTINGS_PEOPLE_SYNCING_TO_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_SYNCING_TO_ACCOUNT: &CStr = c"IDS_SETTINGS_PEOPLE_SYNCING_TO_ACCOUNT";
-
-/// `"IDS_SETTINGS_PEOPLE_SYNC_PAUSED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_SYNC_PAUSED: &CStr = c"IDS_SETTINGS_PEOPLE_SYNC_PAUSED";
-
-/// `"IDS_SETTINGS_PEOPLE_SIGN_IN_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_SIGN_IN_PROMPT: &CStr = c"IDS_SETTINGS_PEOPLE_SIGN_IN_PROMPT";
-
-/// `"IDS_SETTINGS_PEOPLE_SYNC_TURN_OFF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_SYNC_TURN_OFF: &CStr = c"IDS_SETTINGS_PEOPLE_SYNC_TURN_OFF";
-
-/// `"IDS_SETTINGS_SETTINGS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SETTINGS_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_SETTINGS_CHECKBOX_LABEL";
-
-/// `"IDS_SETTINGS_PEOPLE_SYNC_NOT_WORKING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_SYNC_NOT_WORKING: &CStr = c"IDS_SETTINGS_PEOPLE_SYNC_NOT_WORKING";
-
-/// `"IDS_SETTINGS_PEOPLE_SYNC_PASSWORDS_NOT_WORKING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_SYNC_PASSWORDS_NOT_WORKING: &CStr =
-    c"IDS_SETTINGS_PEOPLE_SYNC_PASSWORDS_NOT_WORKING";
-
-/// `"IDS_SETTINGS_SYNC_ADVANCED_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SYNC_ADVANCED_PAGE_TITLE: &CStr = c"IDS_SETTINGS_SYNC_ADVANCED_PAGE_TITLE";
-
 /// `"IDS_SETTINGS_NEW_SYNC_ADVANCED_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_NEW_SYNC_ADVANCED_PAGE_TITLE: &CStr =
     c"IDS_SETTINGS_NEW_SYNC_ADVANCED_PAGE_TITLE";
-
-/// `"IDS_SETTINGS_PEOPLE_SYNC_ANOTHER_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_SYNC_ANOTHER_ACCOUNT: &CStr =
-    c"IDS_SETTINGS_PEOPLE_SYNC_ANOTHER_ACCOUNT";
-
-/// `"IDS_SETTINGS_TURN_ON_SYNC_BUTTON_UPDATE_SETTINGS_UI_ENABLED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_TURN_ON_SYNC_BUTTON_UPDATE_SETTINGS_UI_ENABLED: &CStr =
-    c"IDS_SETTINGS_TURN_ON_SYNC_BUTTON_UPDATE_SETTINGS_UI_ENABLED";
-
-/// `"IDS_SETTINGS_ACCOUNT_AWARE_SIGNIN_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ACCOUNT_AWARE_SIGNIN_BUTTON_LABEL: &CStr =
-    c"IDS_SETTINGS_ACCOUNT_AWARE_SIGNIN_BUTTON_LABEL";
 
 /// `"IDS_SETTINGS_ERROR_PASSWORDS_USER_ERROR_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ERROR_PASSWORDS_USER_ERROR_DESCRIPTION: &CStr =
@@ -32894,59 +32582,12 @@ pub const IDS_SETTINGS_ERROR_PASSWORDS_USER_ERROR_DESCRIPTION: &CStr =
 pub const IDS_SETTINGS_ERROR_RECOVERABILITY_DEGRADED_FOR_PASSWORDS_USER_ERROR_DESCRIPTION: &CStr =
     c"IDS_SETTINGS_ERROR_RECOVERABILITY_DEGRADED_FOR_PASSWORDS_USER_ERROR_DESCRIPTION";
 
-/// `"IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL: &CStr =
-    c"IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL";
-
-/// `"IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_WITH_BOOKMARKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_WITH_BOOKMARKS: &CStr = c"IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_WITH_BOOKMARKS";
-
-/// `"IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_SIMPLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_SIMPLE: &CStr =
-    c"IDS_SETTINGS_PEOPLE_ACCOUNT_AWARE_SIGNIN_ACCOUNT_ROW_SUBTITLE_WITH_EMAIL_SIMPLE";
-
-/// `"IDS_SETTINGS_CHANGE_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_CHANGE_ACCOUNT: &CStr = c"IDS_SETTINGS_CHANGE_ACCOUNT";
-
-/// `"IDS_SETTINGS_SYNC_DISCONNECT_CONFIRM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SYNC_DISCONNECT_CONFIRM: &CStr = c"IDS_SETTINGS_SYNC_DISCONNECT_CONFIRM";
-
 /// `"IDS_SETTINGS_PEOPLE_SIGN_OUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_PEOPLE_SIGN_OUT: &CStr = c"IDS_SETTINGS_PEOPLE_SIGN_OUT";
-
-/// `"IDS_SETTINGS_AUTOFILL_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_AUTOFILL_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_AUTOFILL_CHECKBOX_LABEL";
-
-/// `"IDS_SETTINGS_HISTORY_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_HISTORY_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_HISTORY_CHECKBOX_LABEL";
-
-/// `"IDS_SETTINGS_EXTENSIONS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_EXTENSIONS_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_EXTENSIONS_CHECKBOX_LABEL";
-
-/// `"IDS_SETTINGS_OPEN_TABS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_OPEN_TABS_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_OPEN_TABS_CHECKBOX_LABEL";
-
-/// `"IDS_SETTINGS_SAVED_TAB_GROUPS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SAVED_TAB_GROUPS_CHECKBOX_LABEL: &CStr =
-    c"IDS_SETTINGS_SAVED_TAB_GROUPS_CHECKBOX_LABEL";
-
-/// `"IDS_SETTINGS_PRODUCT_COMPARISONS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PRODUCT_COMPARISONS_CHECKBOX_LABEL: &CStr =
-    c"IDS_SETTINGS_PRODUCT_COMPARISONS_CHECKBOX_LABEL";
-
-/// `"IDS_SETTINGS_WIFI_CONFIGURATIONS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_WIFI_CONFIGURATIONS_CHECKBOX_LABEL: &CStr =
-    c"IDS_SETTINGS_WIFI_CONFIGURATIONS_CHECKBOX_LABEL";
 
 /// `"IDS_SETTINGS_SYNC_EVERYTHING_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SYNC_EVERYTHING_CHECKBOX_LABEL: &CStr =
     c"IDS_SETTINGS_SYNC_EVERYTHING_CHECKBOX_LABEL";
-
-/// `"IDS_SETTINGS_APPS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_APPS_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_APPS_CHECKBOX_LABEL";
-
-/// `"IDS_SETTINGS_APPS_CHECKBOX_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_APPS_CHECKBOX_SUBLABEL: &CStr = c"IDS_SETTINGS_APPS_CHECKBOX_SUBLABEL";
 
 /// `"IDS_SETTINGS_NON_PERSONALIZED_SERVICES_SECTION_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_NON_PERSONALIZED_SERVICES_SECTION_LABEL: &CStr =
@@ -32958,10 +32599,6 @@ pub const IDS_SETTINGS_CUSTOMIZE_SYNC: &CStr = c"IDS_SETTINGS_CUSTOMIZE_SYNC";
 /// `"IDS_SETTINGS_SYNC_DATA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SYNC_DATA: &CStr = c"IDS_SETTINGS_SYNC_DATA";
 
-/// `"IDS_SETTINGS_PASSWORDS_AND_PASSKEYS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_PASSWORDS_AND_PASSKEYS_CHECKBOX_LABEL: &CStr =
-    c"IDS_SETTINGS_PASSWORDS_AND_PASSKEYS_CHECKBOX_LABEL";
-
 /// `"IDS_SETTINGS_PASSPHRASE_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_PASSPHRASE_PLACEHOLDER: &CStr = c"IDS_SETTINGS_PASSPHRASE_PLACEHOLDER";
 
@@ -32971,20 +32608,9 @@ pub const IDS_SETTINGS_EXISTING_PASSPHRASE_TITLE: &CStr = c"IDS_SETTINGS_EXISTIN
 /// `"IDS_SETTINGS_SUBMIT_PASSPHRASE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SUBMIT_PASSPHRASE: &CStr = c"IDS_SETTINGS_SUBMIT_PASSPHRASE";
 
-/// `"IDS_SETTINGS_ENCRYPT_WITH_GOOGLE_CREDENTIALS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_ENCRYPT_WITH_GOOGLE_CREDENTIALS_LABEL: &CStr =
-    c"IDS_SETTINGS_ENCRYPT_WITH_GOOGLE_CREDENTIALS_LABEL";
-
 /// `"IDS_SETTINGS_ENCRYPT_ACCOUNT_DATA_WITH_GOOGLE_CREDENTIALS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ENCRYPT_ACCOUNT_DATA_WITH_GOOGLE_CREDENTIALS_LABEL: &CStr =
     c"IDS_SETTINGS_ENCRYPT_ACCOUNT_DATA_WITH_GOOGLE_CREDENTIALS_LABEL";
-
-/// `"IDS_SETTINGS_BOOKMARKS_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_BOOKMARKS_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_BOOKMARKS_CHECKBOX_LABEL";
-
-/// `"IDS_SETTINGS_READING_LIST_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_READING_LIST_CHECKBOX_LABEL: &CStr =
-    c"IDS_SETTINGS_READING_LIST_CHECKBOX_LABEL";
 
 /// `"IDS_SETTINGS_ENCRYPTION_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ENCRYPTION_OPTIONS: &CStr = c"IDS_SETTINGS_ENCRYPTION_OPTIONS";
@@ -32999,10 +32625,6 @@ pub const IDS_SETTINGS_EMPTY_PASSPHRASE_ERROR: &CStr = c"IDS_SETTINGS_EMPTY_PASS
 /// `"IDS_SETTINGS_INCORRECT_PASSPHRASE_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_INCORRECT_PASSPHRASE_ERROR: &CStr =
     c"IDS_SETTINGS_INCORRECT_PASSPHRASE_ERROR";
-
-/// `"IDS_SETTINGS_NEW_MANAGE_SYNCED_DATA_TITLE_UNIFIED_CONSENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_NEW_MANAGE_SYNCED_DATA_TITLE_UNIFIED_CONSENT: &CStr =
-    c"IDS_SETTINGS_NEW_MANAGE_SYNCED_DATA_TITLE_UNIFIED_CONSENT";
 
 /// `"IDS_SETTINGS_NEW_SYNC_ADVANCED_BROWSER_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_NEW_SYNC_ADVANCED_BROWSER_PAGE_TITLE: &CStr =
@@ -33019,37 +32641,363 @@ pub const IDS_SETTINGS_PASSPHRASE_CONFIRMATION_PLACEHOLDER: &CStr =
 /// `"IDS_SETTINGS_SYNC_LOADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SYNC_LOADING: &CStr = c"IDS_SETTINGS_SYNC_LOADING";
 
-/// `"IDS_SETTINGS_SYNC_TIMEOUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SYNC_TIMEOUT: &CStr = c"IDS_SETTINGS_SYNC_TIMEOUT";
-
 /// `"IDS_SETTINGS_SYNC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_SYNC: &CStr = c"IDS_SETTINGS_SYNC";
 
-/// `"IDS_SETTINGS_SYNC_SETTINGS_CANCEL_SYNC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SYNC_SETTINGS_CANCEL_SYNC: &CStr = c"IDS_SETTINGS_SYNC_SETTINGS_CANCEL_SYNC";
+/// `"IDS_SETTINGS_PASSPHRASE_RECOVER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_PASSPHRASE_RECOVER: &CStr = c"IDS_SETTINGS_PASSPHRASE_RECOVER";
 
-/// `"IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_TITLE: &CStr =
-    c"IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_TITLE";
+/// `"IDS_SETTINGS_SECURE_DNS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SECURE_DNS: &CStr = c"IDS_SETTINGS_SECURE_DNS";
 
-/// `"IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_BODY: &CStr =
-    c"IDS_SETTINGS_SYNC_SETUP_CANCEL_DIALOG_BODY";
+/// `"IDS_SETTINGS_AUTOMATIC_MODE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_AUTOMATIC_MODE_DESCRIPTION: &CStr =
+    c"IDS_SETTINGS_AUTOMATIC_MODE_DESCRIPTION";
 
-/// `"IDS_SYNC_UNAVAILABLE_FOR_NON_GOOGLE_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_UNAVAILABLE_FOR_NON_GOOGLE_ACCOUNT: &CStr =
-    c"IDS_SYNC_UNAVAILABLE_FOR_NON_GOOGLE_ACCOUNT";
+/// `"IDS_SETTINGS_SECURE_DNS_DROPDOWN_ACCESSIBILITY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SECURE_DNS_DROPDOWN_ACCESSIBILITY_LABEL: &CStr =
+    c"IDS_SETTINGS_SECURE_DNS_DROPDOWN_ACCESSIBILITY_LABEL";
+
+/// `"IDS_SETTINGS_SECURE_DROPDOWN_MODE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SECURE_DROPDOWN_MODE_DESCRIPTION: &CStr =
+    c"IDS_SETTINGS_SECURE_DROPDOWN_MODE_DESCRIPTION";
+
+/// `"IDS_SETTINGS_SECURE_DROPDOWN_MODE_PRIVACY_POLICY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SECURE_DROPDOWN_MODE_PRIVACY_POLICY: &CStr =
+    c"IDS_SETTINGS_SECURE_DROPDOWN_MODE_PRIVACY_POLICY";
+
+/// `"IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_MANAGED_ENVIRONMENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_MANAGED_ENVIRONMENT: &CStr =
+    c"IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_MANAGED_ENVIRONMENT";
+
+/// `"IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_PARENTAL_CONTROL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_PARENTAL_CONTROL: &CStr =
+    c"IDS_SETTINGS_SECURE_DNS_DISABLED_FOR_PARENTAL_CONTROL";
+
+/// `"IDS_SETTINGS_SECURE_DNS_CUSTOM_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SECURE_DNS_CUSTOM_DESCRIPTION: &CStr =
+    c"IDS_SETTINGS_SECURE_DNS_CUSTOM_DESCRIPTION";
+
+/// `"IDS_SETTINGS_SECURE_DNS_CUSTOM_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SECURE_DNS_CUSTOM_PLACEHOLDER: &CStr =
+    c"IDS_SETTINGS_SECURE_DNS_CUSTOM_PLACEHOLDER";
+
+/// `"IDS_SETTINGS_SECURE_DNS_CUSTOM_FORMAT_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SECURE_DNS_CUSTOM_FORMAT_ERROR: &CStr =
+    c"IDS_SETTINGS_SECURE_DNS_CUSTOM_FORMAT_ERROR";
+
+/// `"IDS_SETTINGS_SECURE_DNS_CUSTOM_CONNECTION_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_SECURE_DNS_CUSTOM_CONNECTION_ERROR: &CStr =
+    c"IDS_SETTINGS_SECURE_DNS_CUSTOM_CONNECTION_ERROR";
+
+/// `"IDS_SETTINGS_LANGUAGE_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_LANGUAGE_SEARCH: &CStr = c"IDS_SETTINGS_LANGUAGE_SEARCH";
+
+/// `"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_TO_TOP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_TO_TOP: &CStr =
+    c"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_TO_TOP";
+
+/// `"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_UP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_UP: &CStr =
+    c"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_UP";
+
+/// `"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_DOWN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_DOWN: &CStr =
+    c"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_MOVE_DOWN";
+
+/// `"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_REMOVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_REMOVE: &CStr =
+    c"IDS_SETTINGS_LANGUAGES_LANGUAGES_LIST_REMOVE";
+
+/// `"IDS_SETTINGS_LANGUAGES_LANGUAGES_ADD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_LANGUAGES_LANGUAGES_ADD: &CStr = c"IDS_SETTINGS_LANGUAGES_LANGUAGES_ADD";
+
+/// `"IDS_SETTINGS_LANGUAGES_MANAGE_LANGUAGES_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_LANGUAGES_MANAGE_LANGUAGES_TITLE: &CStr =
+    c"IDS_SETTINGS_LANGUAGES_MANAGE_LANGUAGES_TITLE";
 
 /// `"IDS_SETTINGS_ABOUT_UPGRADE_CHECK_STARTED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_ABOUT_UPGRADE_CHECK_STARTED: &CStr =
     c"IDS_SETTINGS_ABOUT_UPGRADE_CHECK_STARTED";
 
-/// `"IDS_SETTINGS_UPDATE_TO_ROLLBACK_VERSION_DISALLOWED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_UPDATE_TO_ROLLBACK_VERSION_DISALLOWED: &CStr =
-    c"IDS_SETTINGS_UPDATE_TO_ROLLBACK_VERSION_DISALLOWED";
+/// `"IDS_SETTINGS_ABOUT_PAGE_RELAUNCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_ABOUT_PAGE_RELAUNCH: &CStr = c"IDS_SETTINGS_ABOUT_PAGE_RELAUNCH";
 
-/// `"IDS_SETTINGS_THEME_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SETTINGS_THEME_CHECKBOX_LABEL: &CStr = c"IDS_SETTINGS_THEME_CHECKBOX_LABEL";
+/// `"IDS_SETTINGS_TAG_APPEARANCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_APPEARANCE: &CStr = c"IDS_SETTINGS_TAG_APPEARANCE";
+
+/// `"IDS_SETTINGS_TAG_THEME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_THEME: &CStr = c"IDS_SETTINGS_TAG_THEME";
+
+/// `"IDS_SETTINGS_TAG_COLOR_SCHEME_MODE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_COLOR_SCHEME_MODE: &CStr = c"IDS_SETTINGS_TAG_COLOR_SCHEME_MODE";
+
+/// `"IDS_SETTINGS_TAG_CUSTOMIZE_TOOLBAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_CUSTOMIZE_TOOLBAR: &CStr = c"IDS_SETTINGS_TAG_CUSTOMIZE_TOOLBAR";
+
+/// `"IDS_SETTINGS_TAG_SHOW_HOME_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SHOW_HOME_BUTTON: &CStr = c"IDS_SETTINGS_TAG_SHOW_HOME_BUTTON";
+
+/// `"IDS_SETTINGS_TAG_SHOW_BOOKMARKS_BAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SHOW_BOOKMARKS_BAR: &CStr = c"IDS_SETTINGS_TAG_SHOW_BOOKMARKS_BAR";
+
+/// `"IDS_SETTINGS_TAG_TAB_STRIP_POSITION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_TAB_STRIP_POSITION: &CStr = c"IDS_SETTINGS_TAG_TAB_STRIP_POSITION";
+
+/// `"IDS_SETTINGS_TAG_SIDE_PANEL_POSITION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SIDE_PANEL_POSITION: &CStr = c"IDS_SETTINGS_TAG_SIDE_PANEL_POSITION";
+
+/// `"IDS_SETTINGS_TAG_PAGE_ZOOM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PAGE_ZOOM: &CStr = c"IDS_SETTINGS_TAG_PAGE_ZOOM";
+
+/// `"IDS_SETTINGS_TAG_SECURITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SECURITY: &CStr = c"IDS_SETTINGS_TAG_SECURITY";
+
+/// `"IDS_SETTINGS_TAG_SAFE_BROWSING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SAFE_BROWSING: &CStr = c"IDS_SETTINGS_TAG_SAFE_BROWSING";
+
+/// `"IDS_SETTINGS_TAG_PASSWORDS_LEAK_DETECTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PASSWORDS_LEAK_DETECTION: &CStr =
+    c"IDS_SETTINGS_TAG_PASSWORDS_LEAK_DETECTION";
+
+/// `"IDS_SETTINGS_TAG_SECURE_CONNECTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SECURE_CONNECTIONS: &CStr = c"IDS_SETTINGS_TAG_SECURE_CONNECTIONS";
+
+/// `"IDS_SETTINGS_TAG_HTTPS_ONLY_MODE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_HTTPS_ONLY_MODE: &CStr = c"IDS_SETTINGS_TAG_HTTPS_ONLY_MODE";
+
+/// `"IDS_SETTINGS_TAG_SECURE_DNS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SECURE_DNS: &CStr = c"IDS_SETTINGS_TAG_SECURE_DNS";
+
+/// `"IDS_SETTINGS_TAG_SECURITY_KEYS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SECURITY_KEYS: &CStr = c"IDS_SETTINGS_TAG_SECURITY_KEYS";
+
+/// `"IDS_SETTINGS_TAG_MANAGE_CERTIFICATES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_MANAGE_CERTIFICATES: &CStr = c"IDS_SETTINGS_TAG_MANAGE_CERTIFICATES";
+
+/// `"IDS_SETTINGS_TAG_PRIVACY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PRIVACY: &CStr = c"IDS_SETTINGS_TAG_PRIVACY";
+
+/// `"IDS_SETTINGS_TAG_PRIVACY_GUIDE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PRIVACY_GUIDE: &CStr = c"IDS_SETTINGS_TAG_PRIVACY_GUIDE";
+
+/// `"IDS_SETTINGS_TAG_THIRD_PARTY_COOKIES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_THIRD_PARTY_COOKIES: &CStr = c"IDS_SETTINGS_TAG_THIRD_PARTY_COOKIES";
+
+/// `"IDS_SETTINGS_TAG_CLEAR_BROWSING_DATA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_CLEAR_BROWSING_DATA: &CStr = c"IDS_SETTINGS_TAG_CLEAR_BROWSING_DATA";
+
+/// `"IDS_SETTINGS_TAG_SAFETY_HUB_PAGE_CARD_SECTION_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SAFETY_HUB_PAGE_CARD_SECTION_HEADER: &CStr =
+    c"IDS_SETTINGS_TAG_SAFETY_HUB_PAGE_CARD_SECTION_HEADER";
+
+/// `"IDS_SETTINGS_TAG_SAFETY_HUB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SAFETY_HUB: &CStr = c"IDS_SETTINGS_TAG_SAFETY_HUB";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS: &CStr = c"IDS_SETTINGS_TAG_SITE_SETTINGS";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_ALL_SITES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_ALL_SITES: &CStr =
+    c"IDS_SETTINGS_TAG_SITE_SETTINGS_ALL_SITES";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_LOCATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_LOCATION: &CStr =
+    c"IDS_SETTINGS_TAG_SITE_SETTINGS_LOCATION";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_CAMERA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_CAMERA: &CStr = c"IDS_SETTINGS_TAG_SITE_SETTINGS_CAMERA";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_MIC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_MIC: &CStr = c"IDS_SETTINGS_TAG_SITE_SETTINGS_MIC";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_NOTIFICATIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_NOTIFICATIONS: &CStr =
+    c"IDS_SETTINGS_TAG_SITE_SETTINGS_NOTIFICATIONS";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_POPUPS_REDIRECTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_POPUPS_REDIRECTS: &CStr =
+    c"IDS_SETTINGS_TAG_SITE_SETTINGS_POPUPS_REDIRECTS";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_ADS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_ADS: &CStr = c"IDS_SETTINGS_TAG_SITE_SETTINGS_ADS";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_JAVASCRIPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_JAVASCRIPT: &CStr =
+    c"IDS_SETTINGS_TAG_SITE_SETTINGS_JAVASCRIPT";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_IMAGES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_IMAGES: &CStr = c"IDS_SETTINGS_TAG_SITE_SETTINGS_IMAGES";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_SOUND"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_SOUND: &CStr = c"IDS_SETTINGS_TAG_SITE_SETTINGS_SOUND";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_AUTOMATIC_DOWNLOADS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_AUTOMATIC_DOWNLOADS: &CStr =
+    c"IDS_SETTINGS_TAG_SITE_SETTINGS_AUTOMATIC_DOWNLOADS";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_PDF_DOCUMENTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_PDF_DOCUMENTS: &CStr =
+    c"IDS_SETTINGS_TAG_SITE_SETTINGS_PDF_DOCUMENTS";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_CLIPBOARD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_CLIPBOARD: &CStr =
+    c"IDS_SETTINGS_TAG_SITE_SETTINGS_CLIPBOARD";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_HANDLERS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_HANDLERS: &CStr =
+    c"IDS_SETTINGS_TAG_SITE_SETTINGS_HANDLERS";
+
+/// `"IDS_SETTINGS_TAG_SITE_SETTINGS_ZOOM_LEVELS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SITE_SETTINGS_ZOOM_LEVELS: &CStr =
+    c"IDS_SETTINGS_TAG_SITE_SETTINGS_ZOOM_LEVELS";
+
+/// `"IDS_SETTINGS_TAG_HOME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_HOME: &CStr = c"IDS_SETTINGS_TAG_HOME";
+
+/// `"IDS_SETTINGS_TAG_PEOPLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PEOPLE: &CStr = c"IDS_SETTINGS_TAG_PEOPLE";
+
+/// `"IDS_SETTINGS_TAG_YOUR_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_YOUR_ACCOUNT: &CStr = c"IDS_SETTINGS_TAG_YOUR_ACCOUNT";
+
+/// `"IDS_SETTINGS_TAG_SYNC_AND_GOOGLE_SERVICES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SYNC_AND_GOOGLE_SERVICES: &CStr =
+    c"IDS_SETTINGS_TAG_SYNC_AND_GOOGLE_SERVICES";
+
+/// `"IDS_SETTINGS_TAG_MANAGE_GOOGLE_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_MANAGE_GOOGLE_ACCOUNT: &CStr = c"IDS_SETTINGS_TAG_MANAGE_GOOGLE_ACCOUNT";
+
+/// `"IDS_SETTINGS_TAG_CUSTOMIZE_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_CUSTOMIZE_PROFILE: &CStr = c"IDS_SETTINGS_TAG_CUSTOMIZE_PROFILE";
+
+/// `"IDS_SETTINGS_TAG_SIGN_OUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SIGN_OUT: &CStr = c"IDS_SETTINGS_TAG_SIGN_OUT";
+
+/// `"IDS_SETTINGS_TAG_IMPORT_DATA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_IMPORT_DATA: &CStr = c"IDS_SETTINGS_TAG_IMPORT_DATA";
+
+/// `"IDS_SETTINGS_TAG_PASSWORD_MANAGER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PASSWORD_MANAGER: &CStr = c"IDS_SETTINGS_TAG_PASSWORD_MANAGER";
+
+/// `"IDS_SETTINGS_TAG_PASSWORDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PASSWORDS: &CStr = c"IDS_SETTINGS_TAG_PASSWORDS";
+
+/// `"IDS_SETTINGS_TAG_PASSKEYS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PASSKEYS: &CStr = c"IDS_SETTINGS_TAG_PASSKEYS";
+
+/// `"IDS_SETTINGS_TAG_PAYMENT_METHODS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PAYMENT_METHODS: &CStr = c"IDS_SETTINGS_TAG_PAYMENT_METHODS";
+
+/// `"IDS_SETTINGS_TAG_PAYMENTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PAYMENTS: &CStr = c"IDS_SETTINGS_TAG_PAYMENTS";
+
+/// `"IDS_SETTINGS_TAG_CREDIT_AND_DEBIT_CARDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_CREDIT_AND_DEBIT_CARDS: &CStr =
+    c"IDS_SETTINGS_TAG_CREDIT_AND_DEBIT_CARDS";
+
+/// `"IDS_SETTINGS_TAG_IBANS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_IBANS: &CStr = c"IDS_SETTINGS_TAG_IBANS";
+
+/// `"IDS_SETTINGS_TAG_LOYALTY_CARDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_LOYALTY_CARDS: &CStr = c"IDS_SETTINGS_TAG_LOYALTY_CARDS";
+
+/// `"IDS_SETTINGS_TAG_CONTACT_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_CONTACT_INFO: &CStr = c"IDS_SETTINGS_TAG_CONTACT_INFO";
+
+/// `"IDS_SETTINGS_TAG_ADDRESSES_AND_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_ADDRESSES_AND_MORE: &CStr = c"IDS_SETTINGS_TAG_ADDRESSES_AND_MORE";
+
+/// `"IDS_SETTINGS_TAG_ADDRESSES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_ADDRESSES: &CStr = c"IDS_SETTINGS_TAG_ADDRESSES";
+
+/// `"IDS_SETTINGS_TAG_IDENTITY_DOCS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_IDENTITY_DOCS: &CStr = c"IDS_SETTINGS_TAG_IDENTITY_DOCS";
+
+/// `"IDS_SETTINGS_TAG_DRIVERS_LICENSES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_DRIVERS_LICENSES: &CStr = c"IDS_SETTINGS_TAG_DRIVERS_LICENSES";
+
+/// `"IDS_SETTINGS_TAG_IDENTITY_CARDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_IDENTITY_CARDS: &CStr = c"IDS_SETTINGS_TAG_IDENTITY_CARDS";
+
+/// `"IDS_SETTINGS_TAG_PASSPORTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PASSPORTS: &CStr = c"IDS_SETTINGS_TAG_PASSPORTS";
+
+/// `"IDS_SETTINGS_TAG_TRAVEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_TRAVEL: &CStr = c"IDS_SETTINGS_TAG_TRAVEL";
+
+/// `"IDS_SETTINGS_TAG_TRAVEL_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_TRAVEL_INFO: &CStr = c"IDS_SETTINGS_TAG_TRAVEL_INFO";
+
+/// `"IDS_SETTINGS_TAG_VEHICLES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_VEHICLES: &CStr = c"IDS_SETTINGS_TAG_VEHICLES";
+
+/// `"IDS_SETTINGS_TAG_AUTOFILL_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_AUTOFILL_SETTINGS: &CStr = c"IDS_SETTINGS_TAG_AUTOFILL_SETTINGS";
+
+/// `"IDS_SETTINGS_TAG_SHOPPING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SHOPPING: &CStr = c"IDS_SETTINGS_TAG_SHOPPING";
+
+/// `"IDS_SETTINGS_TAG_SUGGESTIONS_FROM_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SUGGESTIONS_FROM_GEMINI: &CStr =
+    c"IDS_SETTINGS_TAG_SUGGESTIONS_FROM_GEMINI";
+
+/// `"IDS_SETTINGS_TAG_GOOGLE_WALLET"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_GOOGLE_WALLET: &CStr = c"IDS_SETTINGS_TAG_GOOGLE_WALLET";
+
+/// `"IDS_SETTINGS_TAG_PERFORMANCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PERFORMANCE: &CStr = c"IDS_SETTINGS_TAG_PERFORMANCE";
+
+/// `"IDS_SETTINGS_TAG_MEMORY_SAVER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_MEMORY_SAVER: &CStr = c"IDS_SETTINGS_TAG_MEMORY_SAVER";
+
+/// `"IDS_SETTINGS_TAG_ENERGY_SAVER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_ENERGY_SAVER: &CStr = c"IDS_SETTINGS_TAG_ENERGY_SAVER";
+
+/// `"IDS_SETTINGS_TAG_AI_CONTROLS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_AI_CONTROLS: &CStr = c"IDS_SETTINGS_TAG_AI_CONTROLS";
+
+/// `"IDS_SETTINGS_TAG_HELP_ME_WRITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_HELP_ME_WRITE: &CStr = c"IDS_SETTINGS_TAG_HELP_ME_WRITE";
+
+/// `"IDS_SETTINGS_TAG_HISTORY_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_HISTORY_SEARCH: &CStr = c"IDS_SETTINGS_TAG_HISTORY_SEARCH";
+
+/// `"IDS_SETTINGS_TAG_SEARCH_ENGINE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SEARCH_ENGINE: &CStr = c"IDS_SETTINGS_TAG_SEARCH_ENGINE";
+
+/// `"IDS_SETTINGS_TAG_DEFAULT_BROWSER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_DEFAULT_BROWSER: &CStr = c"IDS_SETTINGS_TAG_DEFAULT_BROWSER";
+
+/// `"IDS_SETTINGS_TAG_ON_STARTUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_ON_STARTUP: &CStr = c"IDS_SETTINGS_TAG_ON_STARTUP";
+
+/// `"IDS_SETTINGS_TAG_LANGUAGES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_LANGUAGES: &CStr = c"IDS_SETTINGS_TAG_LANGUAGES";
+
+/// `"IDS_SETTINGS_TAG_PREFERRED_LANGUAGES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_PREFERRED_LANGUAGES: &CStr = c"IDS_SETTINGS_TAG_PREFERRED_LANGUAGES";
+
+/// `"IDS_SETTINGS_TAG_SPELL_CHECK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SPELL_CHECK: &CStr = c"IDS_SETTINGS_TAG_SPELL_CHECK";
+
+/// `"IDS_SETTINGS_TAG_DOWNLOADS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_DOWNLOADS: &CStr = c"IDS_SETTINGS_TAG_DOWNLOADS";
+
+/// `"IDS_SETTINGS_TAG_SYSTEM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_SYSTEM: &CStr = c"IDS_SETTINGS_TAG_SYSTEM";
+
+/// `"IDS_SETTINGS_TAG_RESET_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_RESET_SETTINGS: &CStr = c"IDS_SETTINGS_TAG_RESET_SETTINGS";
+
+/// `"IDS_SETTINGS_TAG_ACCESSIBILITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_ACCESSIBILITY: &CStr = c"IDS_SETTINGS_TAG_ACCESSIBILITY";
+
+/// `"IDS_SETTINGS_TAG_LIVE_CAPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_LIVE_CAPTION: &CStr = c"IDS_SETTINGS_TAG_LIVE_CAPTION";
+
+/// `"IDS_SETTINGS_TAG_ABOUT_CHROME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SETTINGS_TAG_ABOUT_CHROME: &CStr = c"IDS_SETTINGS_TAG_ABOUT_CHROME";
 
 /// `"IDS_SETTINGS_CERTIFICATE_MANAGER_V2_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS_CERTIFICATE_MANAGER_V2_TITLE: &CStr =
@@ -33579,6 +33527,9 @@ pub const IDS_EXTENSIONS_VIEW_INACTIVE: &CStr = c"IDS_EXTENSIONS_VIEW_INACTIVE";
 /// `"IDS_EXTENSIONS_VIEW_INCOGNITO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_VIEW_INCOGNITO: &CStr = c"IDS_EXTENSIONS_VIEW_INCOGNITO";
 
+/// `"IDS_EXTENSIONS_VIEW_ISOLATED_MODE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSIONS_VIEW_ISOLATED_MODE: &CStr = c"IDS_EXTENSIONS_VIEW_ISOLATED_MODE";
+
 /// `"IDS_EXTENSIONS_DEVELOPER_MODE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_DEVELOPER_MODE: &CStr = c"IDS_EXTENSIONS_DEVELOPER_MODE";
 
@@ -33806,6 +33757,10 @@ pub const IDS_EXTENSIONS_ITEM_NO_ACTIVE_VIEWS: &CStr = c"IDS_EXTENSIONS_ITEM_NO_
 
 /// `"IDS_EXTENSIONS_ITEM_ALLOW_INCOGNITO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_ITEM_ALLOW_INCOGNITO: &CStr = c"IDS_EXTENSIONS_ITEM_ALLOW_INCOGNITO";
+
+/// `"IDS_EXTENSIONS_ITEM_ALLOW_ISOLATED_MODE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSIONS_ITEM_ALLOW_ISOLATED_MODE: &CStr =
+    c"IDS_EXTENSIONS_ITEM_ALLOW_ISOLATED_MODE";
 
 /// `"IDS_EXTENSIONS_ITEM_ALLOW_USER_SCRIPTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_ITEM_ALLOW_USER_SCRIPTS: &CStr = c"IDS_EXTENSIONS_ITEM_ALLOW_USER_SCRIPTS";
@@ -34144,6 +34099,9 @@ pub const IDS_EXTENSIONS_SIDEBAR_DISCOVER_MORE: &CStr = c"IDS_EXTENSIONS_SIDEBAR
 pub const IDS_EXTENSIONS_MODERN_WEB_GUIDANCE_PROMO: &CStr =
     c"IDS_EXTENSIONS_MODERN_WEB_GUIDANCE_PROMO";
 
+/// `"IDS_EXTENSIONS_WHATS_NEW_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSIONS_WHATS_NEW_PROMO: &CStr = c"IDS_EXTENSIONS_WHATS_NEW_PROMO";
+
 /// `"IDS_EXTENSIONS_SIDEBAR_KEYBOARD_SHORTCUTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_SIDEBAR_KEYBOARD_SHORTCUTS: &CStr =
     c"IDS_EXTENSIONS_SIDEBAR_KEYBOARD_SHORTCUTS";
@@ -34351,524 +34309,6 @@ pub const IDS_EXTENSIONS_ZERO_STATE_IPH_WEB_STORE_LINK: &CStr =
 /// `"IDS_EXTENSIONS_ZERO_STATE_IPH_DISMISS_BUTTON_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_ZERO_STATE_IPH_DISMISS_BUTTON_TEXT: &CStr =
     c"IDS_EXTENSIONS_ZERO_STATE_IPH_DISMISS_BUTTON_TEXT";
-
-/// `"IDS_NEARBY_CONFIRMATION_PAGE_ADD_CONTACT_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONFIRMATION_PAGE_ADD_CONTACT_SUBTITLE: &CStr =
-    c"IDS_NEARBY_CONFIRMATION_PAGE_ADD_CONTACT_SUBTITLE";
-
-/// `"IDS_NEARBY_CONFIRMATION_PAGE_ADD_CONTACT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONFIRMATION_PAGE_ADD_CONTACT_TITLE: &CStr =
-    c"IDS_NEARBY_CONFIRMATION_PAGE_ADD_CONTACT_TITLE";
-
-/// `"IDS_NEARBY_CONFIRMATION_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONFIRMATION_PAGE_TITLE: &CStr = c"IDS_NEARBY_CONFIRMATION_PAGE_TITLE";
-
-/// `"IDS_QUICK_SHARE_V2_VISIBILITY_SECTION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_QUICK_SHARE_V2_VISIBILITY_SECTION_TITLE: &CStr =
-    c"IDS_QUICK_SHARE_V2_VISIBILITY_SECTION_TITLE";
-
-/// `"IDS_QUICK_SHARE_V2_VISIBILITY_SECTION_SUBTITLE_ON_DISABLED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_QUICK_SHARE_V2_VISIBILITY_SECTION_SUBTITLE_ON_DISABLED: &CStr =
-    c"IDS_QUICK_SHARE_V2_VISIBILITY_SECTION_SUBTITLE_ON_DISABLED";
-
-/// `"IDS_QUICK_SHARE_V2_VISIBILITY_YOUR_DEVICES_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_QUICK_SHARE_V2_VISIBILITY_YOUR_DEVICES_SUBLABEL: &CStr =
-    c"IDS_QUICK_SHARE_V2_VISIBILITY_YOUR_DEVICES_SUBLABEL";
-
-/// `"IDS_QUICK_SHARE_V2_VISIBILITY_CONTACTS_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_QUICK_SHARE_V2_VISIBILITY_CONTACTS_SUBLABEL: &CStr =
-    c"IDS_QUICK_SHARE_V2_VISIBILITY_CONTACTS_SUBLABEL";
-
-/// `"IDS_QUICK_SHARE_V2_VISIBILITY_EVERYONE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_QUICK_SHARE_V2_VISIBILITY_EVERYONE_LABEL: &CStr =
-    c"IDS_QUICK_SHARE_V2_VISIBILITY_EVERYONE_LABEL";
-
-/// `"IDS_QUICK_SHARE_V2_VISIBILITY_EVERYONE_SUBLABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_QUICK_SHARE_V2_VISIBILITY_EVERYONE_SUBLABEL: &CStr =
-    c"IDS_QUICK_SHARE_V2_VISIBILITY_EVERYONE_SUBLABEL";
-
-/// `"IDS_QUICK_SHARE_V2_VISIBILITY_ONLY_FOR_TEN_MINUTES_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_QUICK_SHARE_V2_VISIBILITY_ONLY_FOR_TEN_MINUTES_LABEL: &CStr =
-    c"IDS_QUICK_SHARE_V2_VISIBILITY_ONLY_FOR_TEN_MINUTES_LABEL";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_DOWNLOAD_FAILED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_DOWNLOAD_FAILED: &CStr =
-    c"IDS_NEARBY_CONTACT_VISIBILITY_DOWNLOAD_FAILED";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_DOWNLOADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_DOWNLOADING: &CStr =
-    c"IDS_NEARBY_CONTACT_VISIBILITY_DOWNLOADING";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_NO_CONTACTS_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_NO_CONTACTS_SUBTITLE: &CStr =
-    c"IDS_NEARBY_CONTACT_VISIBILITY_NO_CONTACTS_SUBTITLE";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_NO_CONTACTS_SUBTITLE_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_NO_CONTACTS_SUBTITLE_PH: &CStr =
-    c"IDS_NEARBY_CONTACT_VISIBILITY_NO_CONTACTS_SUBTITLE_PH";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_NO_CONTACTS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_NO_CONTACTS_TITLE: &CStr =
-    c"IDS_NEARBY_CONTACT_VISIBILITY_NO_CONTACTS_TITLE";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_NUM_UNREACHABLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_NUM_UNREACHABLE: &CStr =
-    c"IDS_NEARBY_CONTACT_VISIBILITY_NUM_UNREACHABLE";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_NUM_UNREACHABLE_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_NUM_UNREACHABLE_PH: &CStr =
-    c"IDS_NEARBY_CONTACT_VISIBILITY_NUM_UNREACHABLE_PH";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_OWN_ALL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_OWN_ALL: &CStr = c"IDS_NEARBY_CONTACT_VISIBILITY_OWN_ALL";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_OWN_ALL_SELF_SHARE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_OWN_ALL_SELF_SHARE: &CStr =
-    c"IDS_NEARBY_CONTACT_VISIBILITY_OWN_ALL_SELF_SHARE";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_OWN_NONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_OWN_NONE: &CStr = c"IDS_NEARBY_CONTACT_VISIBILITY_OWN_NONE";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_OWN_SOME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_OWN_SOME: &CStr = c"IDS_NEARBY_CONTACT_VISIBILITY_OWN_SOME";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_OWN_SOME_SELF_SHARE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_OWN_SOME_SELF_SHARE: &CStr =
-    c"IDS_NEARBY_CONTACT_VISIBILITY_OWN_SOME_SELF_SHARE";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_ZERO_STATE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_ZERO_STATE_TEXT: &CStr =
-    c"IDS_NEARBY_CONTACT_VISIBILITY_ZERO_STATE_TEXT";
-
-/// `"IDS_NEARBY_CONTACT_VISIBILITY_OWN_YOUR_DEVICES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CONTACT_VISIBILITY_OWN_YOUR_DEVICES: &CStr =
-    c"IDS_NEARBY_CONTACT_VISIBILITY_OWN_YOUR_DEVICES";
-
-/// `"IDS_NEARBY_DEVICE_NAME_EMPTY_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_DEVICE_NAME_EMPTY_ERROR: &CStr = c"IDS_NEARBY_DEVICE_NAME_EMPTY_ERROR";
-
-/// `"IDS_NEARBY_DEVICE_NAME_TOO_LONG_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_DEVICE_NAME_TOO_LONG_ERROR: &CStr = c"IDS_NEARBY_DEVICE_NAME_TOO_LONG_ERROR";
-
-/// `"IDS_NEARBY_DEVICE_NAME_INVALID_CHARACTERS_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_DEVICE_NAME_INVALID_CHARACTERS_ERROR: &CStr =
-    c"IDS_NEARBY_DEVICE_NAME_INVALID_CHARACTERS_ERROR";
-
-/// `"IDS_NEARBY_DISCOVERY_PAGE_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_DISCOVERY_PAGE_INFO: &CStr = c"IDS_NEARBY_DISCOVERY_PAGE_INFO";
-
-/// `"IDS_NEARBY_DISCOVERY_PAGE_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_DISCOVERY_PAGE_SUBTITLE: &CStr = c"IDS_NEARBY_DISCOVERY_PAGE_SUBTITLE";
-
-/// `"IDS_NEARBY_DISCOVERY_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_DISCOVERY_PAGE_TITLE: &CStr = c"IDS_NEARBY_DISCOVERY_PAGE_TITLE";
-
-/// `"IDS_NEARBY_DISCOVERY_PAGE_TITLE_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_DISCOVERY_PAGE_TITLE_PH: &CStr = c"IDS_NEARBY_DISCOVERY_PAGE_TITLE_PH";
-
-/// `"IDS_NEARBY_DISCOVERY_PAGE_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_DISCOVERY_PAGE_PLACEHOLDER: &CStr = c"IDS_NEARBY_DISCOVERY_PAGE_PLACEHOLDER";
-
-/// `"IDS_NEARBY_ONBOARDING_PAGE_DEVICE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ONBOARDING_PAGE_DEVICE_NAME: &CStr = c"IDS_NEARBY_ONBOARDING_PAGE_DEVICE_NAME";
-
-/// `"IDS_NEARBY_ONBOARDING_PAGE_DEVICE_NAME_HELP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ONBOARDING_PAGE_DEVICE_NAME_HELP: &CStr =
-    c"IDS_NEARBY_ONBOARDING_PAGE_DEVICE_NAME_HELP";
-
-/// `"IDS_NEARBY_ONBOARDING_PAGE_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ONBOARDING_PAGE_SUBTITLE: &CStr = c"IDS_NEARBY_ONBOARDING_PAGE_SUBTITLE";
-
-/// `"IDS_NEARBY_ONBOARDING_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ONBOARDING_PAGE_TITLE: &CStr = c"IDS_NEARBY_ONBOARDING_PAGE_TITLE";
-
-/// `"IDS_NEARBY_ONBOARDING_PAGE_TITLE_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ONBOARDING_PAGE_TITLE_PH: &CStr = c"IDS_NEARBY_ONBOARDING_PAGE_TITLE_PH";
-
-/// `"IDS_NEARBY_ONBOARDING_PAGE_DEVICE_VISIBILITY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ONBOARDING_PAGE_DEVICE_VISIBILITY: &CStr =
-    c"IDS_NEARBY_ONBOARDING_PAGE_DEVICE_VISIBILITY";
-
-/// `"IDS_NEARBY_ONBOARDING_PAGE_DEVICE_VISIBILITY_HELP_ALL_CONTACTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ONBOARDING_PAGE_DEVICE_VISIBILITY_HELP_ALL_CONTACTS: &CStr =
-    c"IDS_NEARBY_ONBOARDING_PAGE_DEVICE_VISIBILITY_HELP_ALL_CONTACTS";
-
-/// `"IDS_NEARBY_VISIBILITY_PAGE_MANAGE_CONTACTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBILITY_PAGE_MANAGE_CONTACTS: &CStr =
-    c"IDS_NEARBY_VISIBILITY_PAGE_MANAGE_CONTACTS";
-
-/// `"IDS_NEARBY_VISIBILITY_PAGE_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBILITY_PAGE_SUBTITLE: &CStr = c"IDS_NEARBY_VISIBILITY_PAGE_SUBTITLE";
-
-/// `"IDS_NEARBY_VISIBILITY_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBILITY_PAGE_TITLE: &CStr = c"IDS_NEARBY_VISIBILITY_PAGE_TITLE";
-
-/// `"IDS_NEARBY_SHARE_FEATURE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_SHARE_FEATURE_NAME: &CStr = c"IDS_NEARBY_SHARE_FEATURE_NAME";
-
-/// `"IDS_NEARBY_SHARE_FEATURE_NAME_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_SHARE_FEATURE_NAME_PH: &CStr = c"IDS_NEARBY_SHARE_FEATURE_NAME_PH";
-
-/// `"IDS_NEARBY_ACTIONS_ACCEPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ACTIONS_ACCEPT: &CStr = c"IDS_NEARBY_ACTIONS_ACCEPT";
-
-/// `"IDS_NEARBY_ACTIONS_CANCEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ACTIONS_CANCEL: &CStr = c"IDS_NEARBY_ACTIONS_CANCEL";
-
-/// `"IDS_NEARBY_ACTIONS_CLOSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ACTIONS_CLOSE: &CStr = c"IDS_NEARBY_ACTIONS_CLOSE";
-
-/// `"IDS_NEARBY_ACTIONS_CONFIRM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ACTIONS_CONFIRM: &CStr = c"IDS_NEARBY_ACTIONS_CONFIRM";
-
-/// `"IDS_NEARBY_ACTIONS_DECLINE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ACTIONS_DECLINE: &CStr = c"IDS_NEARBY_ACTIONS_DECLINE";
-
-/// `"IDS_NEARBY_ACTIONS_NEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ACTIONS_NEXT: &CStr = c"IDS_NEARBY_ACTIONS_NEXT";
-
-/// `"IDS_NEARBY_ACTIONS_REJECT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ACTIONS_REJECT: &CStr = c"IDS_NEARBY_ACTIONS_REJECT";
-
-/// `"IDS_NEARBY_DEFAULT_DEVICE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_DEFAULT_DEVICE_NAME: &CStr = c"IDS_NEARBY_DEFAULT_DEVICE_NAME";
-
-/// `"IDS_NEARBY_ERROR_CANCELLED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ERROR_CANCELLED: &CStr = c"IDS_NEARBY_ERROR_CANCELLED";
-
-/// `"IDS_NEARBY_ERROR_CANT_RECEIVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ERROR_CANT_RECEIVE: &CStr = c"IDS_NEARBY_ERROR_CANT_RECEIVE";
-
-/// `"IDS_NEARBY_ERROR_CANT_SHARE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ERROR_CANT_SHARE: &CStr = c"IDS_NEARBY_ERROR_CANT_SHARE";
-
-/// `"IDS_NEARBY_ERROR_NO_RESPONSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ERROR_NO_RESPONSE: &CStr = c"IDS_NEARBY_ERROR_NO_RESPONSE";
-
-/// `"IDS_NEARBY_ERROR_TRANSFER_IN_PROGRESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ERROR_TRANSFER_IN_PROGRESS: &CStr = c"IDS_NEARBY_ERROR_TRANSFER_IN_PROGRESS";
-
-/// `"IDS_NEARBY_ERROR_NOT_ENOUGH_SPACE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ERROR_NOT_ENOUGH_SPACE: &CStr = c"IDS_NEARBY_ERROR_NOT_ENOUGH_SPACE";
-
-/// `"IDS_NEARBY_ERROR_REJECTED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ERROR_REJECTED: &CStr = c"IDS_NEARBY_ERROR_REJECTED";
-
-/// `"IDS_NEARBY_ERROR_SOMETHING_WRONG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ERROR_SOMETHING_WRONG: &CStr = c"IDS_NEARBY_ERROR_SOMETHING_WRONG";
-
-/// `"IDS_NEARBY_ERROR_TIME_OUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ERROR_TIME_OUT: &CStr = c"IDS_NEARBY_ERROR_TIME_OUT";
-
-/// `"IDS_NEARBY_ERROR_TRY_AGAIN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ERROR_TRY_AGAIN: &CStr = c"IDS_NEARBY_ERROR_TRY_AGAIN";
-
-/// `"IDS_NEARBY_ERROR_UNSUPPORTED_FILE_TYPE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ERROR_UNSUPPORTED_FILE_TYPE: &CStr = c"IDS_NEARBY_ERROR_UNSUPPORTED_FILE_TYPE";
-
-/// `"IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_APPS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_APPS: &CStr =
-    c"IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_APPS";
-
-/// `"IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_APPS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_APPS: &CStr =
-    c"IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_APPS";
-
-/// `"IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_IMAGES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_IMAGES: &CStr =
-    c"IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_IMAGES";
-
-/// `"IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_IMAGES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_IMAGES: &CStr =
-    c"IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_IMAGES";
-
-/// `"IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_UNKNOWN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_UNKNOWN: &CStr =
-    c"IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_UNKNOWN";
-
-/// `"IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_UNKNOWN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_UNKNOWN: &CStr =
-    c"IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_UNKNOWN";
-
-/// `"IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_VIDEOS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_VIDEOS: &CStr =
-    c"IDS_NEARBY_FILE_ATTACHMENTS_CAPITALIZED_VIDEOS";
-
-/// `"IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_VIDEOS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_VIDEOS: &CStr =
-    c"IDS_NEARBY_FILE_ATTACHMENTS_NOT_CAPITALIZED_VIDEOS";
-
-/// `"IDS_NEARBY_SECURE_CONNECTION_ID"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_SECURE_CONNECTION_ID: &CStr = c"IDS_NEARBY_SECURE_CONNECTION_ID";
-
-/// `"IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_ADDRESSES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_ADDRESSES: &CStr =
-    c"IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_ADDRESSES";
-
-/// `"IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_ADDRESSES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_ADDRESSES: &CStr =
-    c"IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_ADDRESSES";
-
-/// `"IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_LINKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_LINKS: &CStr =
-    c"IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_LINKS";
-
-/// `"IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_LINKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_LINKS: &CStr =
-    c"IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_LINKS";
-
-/// `"IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_PHONE_NUMBERS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_PHONE_NUMBERS: &CStr =
-    c"IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_PHONE_NUMBERS";
-
-/// `"IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_PHONE_NUMBERS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_PHONE_NUMBERS: &CStr =
-    c"IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_PHONE_NUMBERS";
-
-/// `"IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_UNKNOWN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_UNKNOWN: &CStr =
-    c"IDS_NEARBY_TEXT_ATTACHMENTS_CAPITALIZED_UNKNOWN";
-
-/// `"IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_UNKNOWN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_UNKNOWN: &CStr =
-    c"IDS_NEARBY_TEXT_ATTACHMENTS_NOT_CAPITALIZED_UNKNOWN";
-
-/// `"IDS_NEARBY_CAPITALIZED_UNKNOWN_ATTACHMENTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_CAPITALIZED_UNKNOWN_ATTACHMENTS: &CStr =
-    c"IDS_NEARBY_CAPITALIZED_UNKNOWN_ATTACHMENTS";
-
-/// `"IDS_NEARBY_NOT_CAPITALIZED_UNKNOWN_ATTACHMENTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOT_CAPITALIZED_UNKNOWN_ATTACHMENTS: &CStr =
-    c"IDS_NEARBY_NOT_CAPITALIZED_UNKNOWN_ATTACHMENTS";
-
-/// `"IDS_NEARBY_HIGH_VISIBILITY_SUB_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_HIGH_VISIBILITY_SUB_TITLE: &CStr = c"IDS_NEARBY_HIGH_VISIBILITY_SUB_TITLE";
-
-/// `"IDS_NEARBY_HIGH_VISIBILITY_SUB_TITLE_MINUTES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_HIGH_VISIBILITY_SUB_TITLE_MINUTES: &CStr =
-    c"IDS_NEARBY_HIGH_VISIBILITY_SUB_TITLE_MINUTES";
-
-/// `"IDS_NEARBY_HIGH_VISIBILITY_SUB_TITLE_SECONDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_HIGH_VISIBILITY_SUB_TITLE_SECONDS: &CStr =
-    c"IDS_NEARBY_HIGH_VISIBILITY_SUB_TITLE_SECONDS";
-
-/// `"IDS_NEARBY_HIGH_VISIBILITY_HELP_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_HIGH_VISIBILITY_HELP_TEXT: &CStr = c"IDS_NEARBY_HIGH_VISIBILITY_HELP_TEXT";
-
-/// `"IDS_NEARBY_HIGH_VISIBILITY_TIMEOUT_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_HIGH_VISIBILITY_TIMEOUT_TEXT: &CStr =
-    c"IDS_NEARBY_HIGH_VISIBILITY_TIMEOUT_TEXT";
-
-/// `"IDS_NEARBY_HIGH_VISIBILITY_TRANSFER_IN_PROGRESS_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_HIGH_VISIBILITY_TRANSFER_IN_PROGRESS_ERROR: &CStr =
-    c"IDS_NEARBY_HIGH_VISIBILITY_TRANSFER_IN_PROGRESS_ERROR";
-
-/// `"IDS_NEARBY_HIGH_VISIBILITY_TRANSFER_IN_PROGRESS_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_HIGH_VISIBILITY_TRANSFER_IN_PROGRESS_DESCRIPTION: &CStr =
-    c"IDS_NEARBY_HIGH_VISIBILITY_TRANSFER_IN_PROGRESS_DESCRIPTION";
-
-/// `"IDS_NEARBY_HIGH_VISIBILITY_CONNECTION_MEDIUM_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_HIGH_VISIBILITY_CONNECTION_MEDIUM_ERROR: &CStr =
-    c"IDS_NEARBY_HIGH_VISIBILITY_CONNECTION_MEDIUM_ERROR";
-
-/// `"IDS_NEARBY_HIGH_VISIBILITY_CONNECTION_MEDIUM_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_HIGH_VISIBILITY_CONNECTION_MEDIUM_DESCRIPTION: &CStr =
-    c"IDS_NEARBY_HIGH_VISIBILITY_CONNECTION_MEDIUM_DESCRIPTION";
-
-/// `"IDS_NEARBY_HIGH_VISIBILITY_CONNECTION_MEDIUM_DESCRIPTION_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_HIGH_VISIBILITY_CONNECTION_MEDIUM_DESCRIPTION_PH: &CStr =
-    c"IDS_NEARBY_HIGH_VISIBILITY_CONNECTION_MEDIUM_DESCRIPTION_PH";
-
-/// `"IDS_NEARBY_RECEIVE_CONFIRM_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_RECEIVE_CONFIRM_PAGE_TITLE: &CStr = c"IDS_NEARBY_RECEIVE_CONFIRM_PAGE_TITLE";
-
-/// `"IDS_NEARBY_RECEIVE_CONFIRM_PAGE_CONNECTION_ID"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_RECEIVE_CONFIRM_PAGE_CONNECTION_ID: &CStr =
-    c"IDS_NEARBY_RECEIVE_CONFIRM_PAGE_CONNECTION_ID";
-
-/// `"IDS_NEARBY_PREVIEW_TITLE_MULTIPLE_FILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_PREVIEW_TITLE_MULTIPLE_FILE: &CStr = c"IDS_NEARBY_PREVIEW_TITLE_MULTIPLE_FILE";
-
-/// `"IDS_NEARBY_ACCOUNT_ROW_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ACCOUNT_ROW_LABEL: &CStr = c"IDS_NEARBY_ACCOUNT_ROW_LABEL";
-
-/// `"IDS_NEARBY_ACCOUNT_ROW_LABEL_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_ACCOUNT_ROW_LABEL_PH: &CStr = c"IDS_NEARBY_ACCOUNT_ROW_LABEL_PH";
-
-/// `"IDS_NEARBY_SETTINGS_HELP_CAPTION_TOP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_SETTINGS_HELP_CAPTION_TOP: &CStr = c"IDS_NEARBY_SETTINGS_HELP_CAPTION_TOP";
-
-/// `"IDS_NEARBY_SETTINGS_HELP_CAPTION_TOP_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_SETTINGS_HELP_CAPTION_TOP_PH: &CStr =
-    c"IDS_NEARBY_SETTINGS_HELP_CAPTION_TOP_PH";
-
-/// `"IDS_NEARBY_SETTINGS_HELP_CAPTION_BOTTOM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_SETTINGS_HELP_CAPTION_BOTTOM: &CStr =
-    c"IDS_NEARBY_SETTINGS_HELP_CAPTION_BOTTOM";
-
-/// `"IDS_NEARBY_VISIBLITY_ALL_CONTACTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBLITY_ALL_CONTACTS: &CStr = c"IDS_NEARBY_VISIBLITY_ALL_CONTACTS";
-
-/// `"IDS_NEARBY_VISIBLITY_ALL_CONTACTS_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBLITY_ALL_CONTACTS_DESCRIPTION: &CStr =
-    c"IDS_NEARBY_VISIBLITY_ALL_CONTACTS_DESCRIPTION";
-
-/// `"IDS_NEARBY_VISIBILITY_CONTACTS_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBILITY_CONTACTS_BUTTON: &CStr = c"IDS_NEARBY_VISIBILITY_CONTACTS_BUTTON";
-
-/// `"IDS_NEARBY_VISIBLITY_SOME_CONTACTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBLITY_SOME_CONTACTS: &CStr = c"IDS_NEARBY_VISIBLITY_SOME_CONTACTS";
-
-/// `"IDS_NEARBY_VISIBLITY_SOME_CONTACTS_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBLITY_SOME_CONTACTS_DESCRIPTION: &CStr =
-    c"IDS_NEARBY_VISIBLITY_SOME_CONTACTS_DESCRIPTION";
-
-/// `"IDS_NEARBY_VISIBILITY_YOUR_DEVICES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBILITY_YOUR_DEVICES: &CStr = c"IDS_NEARBY_VISIBILITY_YOUR_DEVICES";
-
-/// `"IDS_NEARBY_VISIBILITY_YOUR_DEVICES_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBILITY_YOUR_DEVICES_DESCRIPTION: &CStr =
-    c"IDS_NEARBY_VISIBILITY_YOUR_DEVICES_DESCRIPTION";
-
-/// `"IDS_NEARBY_VISIBILITY_ALL_CONTACTS_TOGGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBILITY_ALL_CONTACTS_TOGGLE: &CStr =
-    c"IDS_NEARBY_VISIBILITY_ALL_CONTACTS_TOGGLE";
-
-/// `"IDS_NEARBY_VISIBLITY_HIDDEN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBLITY_HIDDEN: &CStr = c"IDS_NEARBY_VISIBLITY_HIDDEN";
-
-/// `"IDS_NEARBY_VISIBLITY_HIDDEN_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBLITY_HIDDEN_DESCRIPTION: &CStr =
-    c"IDS_NEARBY_VISIBLITY_HIDDEN_DESCRIPTION";
-
-/// `"IDS_NEARBY_VISIBLITY_UNKNOWN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBLITY_UNKNOWN: &CStr = c"IDS_NEARBY_VISIBLITY_UNKNOWN";
-
-/// `"IDS_NEARBY_VISIBLITY_UNKNOWN_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_VISIBLITY_UNKNOWN_DESCRIPTION: &CStr =
-    c"IDS_NEARBY_VISIBLITY_UNKNOWN_DESCRIPTION";
-
-/// `"IDS_NEARBY_NOTIFICATION_ACTION_COPY_TO_CLIPBOARD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_ACTION_COPY_TO_CLIPBOARD: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_ACTION_COPY_TO_CLIPBOARD";
-
-/// `"IDS_NEARBY_NOTIFICATION_ACTION_OPEN_FOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_ACTION_OPEN_FOLDER: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_ACTION_OPEN_FOLDER";
-
-/// `"IDS_NEARBY_NOTIFICATION_ACTION_OPEN_NETWORK_LIST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_ACTION_OPEN_NETWORK_LIST: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_ACTION_OPEN_NETWORK_LIST";
-
-/// `"IDS_NEARBY_NOTIFICATION_ACTION_OPEN_URL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_ACTION_OPEN_URL: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_ACTION_OPEN_URL";
-
-/// `"IDS_NEARBY_NOTIFICATION_ACCEPT_ACTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_ACCEPT_ACTION: &CStr = c"IDS_NEARBY_NOTIFICATION_ACCEPT_ACTION";
-
-/// `"IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_MESSAGE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_MESSAGE";
-
-/// `"IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_MESSAGE_WIFI_CREDENTIALS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_MESSAGE_WIFI_CREDENTIALS: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_MESSAGE_WIFI_CREDENTIALS";
-
-/// `"IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_TITLE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_TITLE";
-
-/// `"IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_TITLE_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_TITLE_PH: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_CONNECTION_REQUEST_TITLE_PH";
-
-/// `"IDS_NEARBY_NOTIFICATION_DECLINE_ACTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_DECLINE_ACTION: &CStr = c"IDS_NEARBY_NOTIFICATION_DECLINE_ACTION";
-
-/// `"IDS_NEARBY_NOTIFICATION_ONBOARDING_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_ONBOARDING_MESSAGE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_ONBOARDING_MESSAGE";
-
-/// `"IDS_NEARBY_NOTIFICATION_ONBOARDING_MESSAGE_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_ONBOARDING_MESSAGE_PH: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_ONBOARDING_MESSAGE_PH";
-
-/// `"IDS_NEARBY_NOTIFICATION_GO_VISIBLE_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_GO_VISIBLE_MESSAGE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_GO_VISIBLE_MESSAGE";
-
-/// `"IDS_NEARBY_NOTIFICATION_ONBOARDING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_ONBOARDING_TITLE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_ONBOARDING_TITLE";
-
-/// `"IDS_NEARBY_NOTIFICATION_SET_UP_ACTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_SET_UP_ACTION: &CStr = c"IDS_NEARBY_NOTIFICATION_SET_UP_ACTION";
-
-/// `"IDS_NEARBY_NOTIFICATION_GO_VISIBLE_ACTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_GO_VISIBLE_ACTION: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_GO_VISIBLE_ACTION";
-
-/// `"IDS_NEARBY_NOTIFICATION_VISIBILITY_REMINDER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_VISIBILITY_REMINDER_TITLE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_VISIBILITY_REMINDER_TITLE";
-
-/// `"IDS_NEARBY_NOTIFICATION_VISIBILITY_REMINDER_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_VISIBILITY_REMINDER_MESSAGE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_VISIBILITY_REMINDER_MESSAGE";
-
-/// `"IDS_NEARBY_NOTIFICATION_GO_TO_SETTINGS_ACTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_GO_TO_SETTINGS_ACTION: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_GO_TO_SETTINGS_ACTION";
-
-/// `"IDS_NEARBY_NOTIFICATION_DISMISS_ACTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_DISMISS_ACTION: &CStr = c"IDS_NEARBY_NOTIFICATION_DISMISS_ACTION";
-
-/// `"IDS_NEARBY_NOTIFICATION_RECEIVE_FAILURE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_RECEIVE_FAILURE_TITLE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_RECEIVE_FAILURE_TITLE";
-
-/// `"IDS_NEARBY_NOTIFICATION_RECEIVE_FAILURE_TITLE_WIFI_CREDENTIALS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_RECEIVE_FAILURE_TITLE_WIFI_CREDENTIALS: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_RECEIVE_FAILURE_TITLE_WIFI_CREDENTIALS";
-
-/// `"IDS_NEARBY_NOTIFICATION_RECEIVE_PROGRESS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_RECEIVE_PROGRESS_TITLE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_RECEIVE_PROGRESS_TITLE";
-
-/// `"IDS_NEARBY_NOTIFICATION_RECEIVE_PROGRESS_TITLE_WIFI_CREDENTIALS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_RECEIVE_PROGRESS_TITLE_WIFI_CREDENTIALS: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_RECEIVE_PROGRESS_TITLE_WIFI_CREDENTIALS";
-
-/// `"IDS_NEARBY_NOTIFICATION_RECEIVE_SUCCESS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_RECEIVE_SUCCESS_TITLE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_RECEIVE_SUCCESS_TITLE";
-
-/// `"IDS_NEARBY_NOTIFICATION_RECEIVE_SUCCESS_TITLE_WIFI_CREDENTIALS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_RECEIVE_SUCCESS_TITLE_WIFI_CREDENTIALS: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_RECEIVE_SUCCESS_TITLE_WIFI_CREDENTIALS";
-
-/// `"IDS_NEARBY_NOTIFICATION_SEND_FAILURE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_SEND_FAILURE_TITLE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_SEND_FAILURE_TITLE";
-
-/// `"IDS_NEARBY_NOTIFICATION_SEND_PROGRESS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_SEND_PROGRESS_TITLE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_SEND_PROGRESS_TITLE";
-
-/// `"IDS_NEARBY_NOTIFICATION_SEND_SUCCESS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_SEND_SUCCESS_TITLE: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_SEND_SUCCESS_TITLE";
-
-/// `"IDS_NEARBY_NOTIFICATION_SOURCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_SOURCE: &CStr = c"IDS_NEARBY_NOTIFICATION_SOURCE";
-
-/// `"IDS_NEARBY_NOTIFICATION_SOURCE_PH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_SOURCE_PH: &CStr = c"IDS_NEARBY_NOTIFICATION_SOURCE_PH";
-
-/// `"IDS_NEARBY_NOTIFICATION_SENDER_CANCELLED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEARBY_NOTIFICATION_SENDER_CANCELLED: &CStr =
-    c"IDS_NEARBY_NOTIFICATION_SENDER_CANCELLED";
 
 /// `"IDS_WHATS_NEW_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_WHATS_NEW_TITLE: &CStr = c"IDS_WHATS_NEW_TITLE";
@@ -35124,10 +34564,6 @@ pub const IDS_PASSWORD_MANAGER_UI_IMPORT_VIEW_PASSWORDS: &CStr =
 /// `"IDS_PASSWORD_MANAGER_UI_IMPORT_ALREADY_ACTIVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORD_MANAGER_UI_IMPORT_ALREADY_ACTIVE: &CStr =
     c"IDS_PASSWORD_MANAGER_UI_IMPORT_ALREADY_ACTIVE";
-
-/// `"IDS_PASSWORD_MANAGER_UI_IMPORT_SUCCESS_TIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORD_MANAGER_UI_IMPORT_SUCCESS_TIP: &CStr =
-    c"IDS_PASSWORD_MANAGER_UI_IMPORT_SUCCESS_TIP";
 
 /// `"IDS_PASSWORD_MANAGER_UI_IMPORT_FAILURES_SUMMARY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORD_MANAGER_UI_IMPORT_FAILURES_SUMMARY: &CStr =
@@ -36401,18 +35837,6 @@ pub const IDS_PRINT_PREVIEW_BUTTON_SELECT: &CStr = c"IDS_PRINT_PREVIEW_BUTTON_SE
 /// `"IDS_PRINT_PREVIEW_BUTTON_GO_BACK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PRINT_PREVIEW_BUTTON_GO_BACK: &CStr = c"IDS_PRINT_PREVIEW_BUTTON_GO_BACK";
 
-/// `"IDS_PRINT_PREVIEW_RESOLVE_EXTENSION_USB_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PRINT_PREVIEW_RESOLVE_EXTENSION_USB_DIALOG_TITLE: &CStr =
-    c"IDS_PRINT_PREVIEW_RESOLVE_EXTENSION_USB_DIALOG_TITLE";
-
-/// `"IDS_PRINT_PREVIEW_RESOLVE_EXTENSION_USB_PERMISSION_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PRINT_PREVIEW_RESOLVE_EXTENSION_USB_PERMISSION_MESSAGE: &CStr =
-    c"IDS_PRINT_PREVIEW_RESOLVE_EXTENSION_USB_PERMISSION_MESSAGE";
-
-/// `"IDS_PRINT_PREVIEW_RESOLVE_EXTENSION_USB_ERROR_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PRINT_PREVIEW_RESOLVE_EXTENSION_USB_ERROR_MESSAGE: &CStr =
-    c"IDS_PRINT_PREVIEW_RESOLVE_EXTENSION_USB_ERROR_MESSAGE";
-
 /// `"IDS_PRINT_PREVIEW_MANAGED_SETTINGS_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PRINT_PREVIEW_MANAGED_SETTINGS_TEXT: &CStr =
     c"IDS_PRINT_PREVIEW_MANAGED_SETTINGS_TEXT";
@@ -36444,8 +35868,8 @@ pub const IDS_SKILL_CARD_ACTION_MENU_LABEL: &CStr = c"IDS_SKILL_CARD_ACTION_MENU
 /// `"IDS_ADD_NEW_SKILL_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ADD_NEW_SKILL_LABEL: &CStr = c"IDS_ADD_NEW_SKILL_LABEL";
 
-/// `"IDS_SKILLS_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SKILLS_MENU: &CStr = c"IDS_SKILLS_MENU";
+/// `"IDS_EXTENSIONS_AND_SKILLS_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSIONS_AND_SKILLS_MENU: &CStr = c"IDS_EXTENSIONS_AND_SKILLS_MENU";
 
 /// `"IDS_SKILLS_MENU_MANAGE_SKILLS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SKILLS_MENU_MANAGE_SKILLS: &CStr = c"IDS_SKILLS_MENU_MANAGE_SKILLS";
@@ -36472,12 +35896,24 @@ pub const IDS_SKILLS_SIDEBAR_FOOTER_BRANDING: &CStr = c"IDS_SKILLS_SIDEBAR_FOOTE
 /// `"IDS_SKILLS_ERROR_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SKILLS_ERROR_PAGE_TITLE: &CStr = c"IDS_SKILLS_ERROR_PAGE_TITLE";
 
+/// `"IDS_SKILLS_UNSUPPORTED_ERROR_PAGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SKILLS_UNSUPPORTED_ERROR_PAGE_TITLE: &CStr =
+    c"IDS_SKILLS_UNSUPPORTED_ERROR_PAGE_TITLE";
+
 /// `"IDS_SKILLS_ERROR_PAGE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SKILLS_ERROR_PAGE_DESCRIPTION: &CStr = c"IDS_SKILLS_ERROR_PAGE_DESCRIPTION";
 
 /// `"IDS_SKILLS_DISABLED_ERROR_PAGE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SKILLS_DISABLED_ERROR_PAGE_DESCRIPTION: &CStr =
     c"IDS_SKILLS_DISABLED_ERROR_PAGE_DESCRIPTION";
+
+/// `"IDS_SKILLS_UNSUPPORTED_ERROR_PAGE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SKILLS_UNSUPPORTED_ERROR_PAGE_DESCRIPTION: &CStr =
+    c"IDS_SKILLS_UNSUPPORTED_ERROR_PAGE_DESCRIPTION";
+
+/// `"IDS_SKILLS_UNSUPPORTED_ERROR_PAGE_DESCRIPTION_NO_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SKILLS_UNSUPPORTED_ERROR_PAGE_DESCRIPTION_NO_LINK: &CStr =
+    c"IDS_SKILLS_UNSUPPORTED_ERROR_PAGE_DESCRIPTION_NO_LINK";
 
 /// `"IDS_SKILLS_REMOTE_AUTHORITY_UNREACHABLE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SKILLS_REMOTE_AUTHORITY_UNREACHABLE_DESCRIPTION: &CStr =
@@ -36683,9 +36119,6 @@ pub const IDS_PERMISSIONS_BUBBLE_PROMPT_ACCESSIBLE_TITLE_TWO_PERMS_MORE: &CStr =
 pub const IDS_PERMISSIONS_BUBBLE_PROMPT_THIS_FILE: &CStr =
     c"IDS_PERMISSIONS_BUBBLE_PROMPT_THIS_FILE";
 
-/// `"IDS_PERMISSION_CUSTOMIZE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PERMISSION_CUSTOMIZE: &CStr = c"IDS_PERMISSION_CUSTOMIZE";
-
 /// `"IDS_ALTERNATE_NAV_URL_VIEW_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ALTERNATE_NAV_URL_VIEW_LABEL: &CStr = c"IDS_ALTERNATE_NAV_URL_VIEW_LABEL";
 
@@ -36730,15 +36163,6 @@ pub const IDS_HISTORY_NO_SYNCED_RESULTS: &CStr = c"IDS_HISTORY_NO_SYNCED_RESULTS
 
 /// `"IDS_HISTORY_OPEN_TABS_MENU_ITEM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_OPEN_TABS_MENU_ITEM: &CStr = c"IDS_HISTORY_OPEN_TABS_MENU_ITEM";
-
-/// `"IDS_HISTORY_TURN_ON_SYNC_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_TURN_ON_SYNC_BUTTON: &CStr = c"IDS_HISTORY_TURN_ON_SYNC_BUTTON";
-
-/// `"IDS_HISTORY_TURN_ON_SYNC_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_TURN_ON_SYNC_PROMO: &CStr = c"IDS_HISTORY_TURN_ON_SYNC_PROMO";
-
-/// `"IDS_HISTORY_TURN_ON_SYNC_PROMO_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HISTORY_TURN_ON_SYNC_PROMO_DESC: &CStr = c"IDS_HISTORY_TURN_ON_SYNC_PROMO_DESC";
 
 /// `"IDS_HISTORY_SIGNIN_ON_PHONE_PROMO_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_SIGNIN_ON_PHONE_PROMO_TITLE: &CStr =
@@ -36827,17 +36251,13 @@ pub const IDS_INSPECT_ELEMENT_ANDROID: &CStr = c"IDS_INSPECT_ELEMENT_ANDROID";
 /// `"IDS_CONTENT_CONTEXT_INSPECTELEMENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_INSPECTELEMENT: &CStr = c"IDS_CONTENT_CONTEXT_INSPECTELEMENT";
 
-/// `"IDS_CONTENT_CONTEXT_INSPECTELEMENT_WITH_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_INSPECTELEMENT_WITH_GEMINI: &CStr =
-    c"IDS_CONTENT_CONTEXT_INSPECTELEMENT_WITH_GEMINI";
-
-/// `"IDS_CONTENT_CONTEXT_INSPECTELEMENT_WITH_DEVTOOLS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_INSPECTELEMENT_WITH_DEVTOOLS: &CStr =
-    c"IDS_CONTENT_CONTEXT_INSPECTELEMENT_WITH_DEVTOOLS";
-
 /// `"IDS_CONTENT_CONTEXT_SAVE_TO_MEMORY_BANKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_SAVE_TO_MEMORY_BANKS: &CStr =
     c"IDS_CONTENT_CONTEXT_SAVE_TO_MEMORY_BANKS";
+
+/// `"IDS_CONTENT_CONTEXT_BROWSE_MEMORY_BANKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTENT_CONTEXT_BROWSE_MEMORY_BANKS: &CStr =
+    c"IDS_CONTENT_CONTEXT_BROWSE_MEMORY_BANKS";
 
 /// `"IDS_CONTENT_CONTEXT_ACCESSIBILITY_LABELS_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_ACCESSIBILITY_LABELS_DIALOG_TITLE: &CStr =
@@ -36874,11 +36294,8 @@ pub const IDS_NEW_WINDOW: &CStr = c"IDS_NEW_WINDOW";
 /// `"IDS_NEW_INCOGNITO_WINDOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_INCOGNITO_WINDOW: &CStr = c"IDS_NEW_INCOGNITO_WINDOW";
 
-/// `"IDS_INCOGNITO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_INCOGNITO: &CStr = c"IDS_INCOGNITO";
-
-/// `"IDS_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ISOLATED: &CStr = c"IDS_ISOLATED";
+/// `"IDS_NEW_ISOLATED_WINDOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NEW_ISOLATED_WINDOW: &CStr = c"IDS_NEW_ISOLATED_WINDOW";
 
 /// `"IDS_PROFILE_ROW_SYNC_IS_ON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_ROW_SYNC_IS_ON: &CStr = c"IDS_PROFILE_ROW_SYNC_IS_ON";
@@ -36958,9 +36375,6 @@ pub const IDS_CONTENT_CONTEXT_READING_MODE: &CStr = c"IDS_CONTENT_CONTEXT_READIN
 /// `"IDS_CONTENT_CONTEXT_LISTEN_TO_THIS_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_LISTEN_TO_THIS_PAGE: &CStr =
     c"IDS_CONTENT_CONTEXT_LISTEN_TO_THIS_PAGE";
-
-/// `"IDS_CONTENT_CONTEXT_CLOSE_GLIC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_CLOSE_GLIC: &CStr = c"IDS_CONTENT_CONTEXT_CLOSE_GLIC";
 
 /// `"IDS_CONTENT_CONTEXT_ARCHIVE_GLIC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_ARCHIVE_GLIC: &CStr = c"IDS_CONTENT_CONTEXT_ARCHIVE_GLIC";
@@ -37067,9 +36481,6 @@ pub const IDS_CONTENT_CONTEXT_COPYLINKTOTEXT_V2: &CStr = c"IDS_CONTENT_CONTEXT_C
 pub const IDS_CONTENT_CONTEXT_ADD_LINK_TO_READING_LIST: &CStr =
     c"IDS_CONTENT_CONTEXT_ADD_LINK_TO_READING_LIST";
 
-/// `"IDS_CONTENT_CONTEXT_ADD_A_NOTE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_ADD_A_NOTE: &CStr = c"IDS_CONTENT_CONTEXT_ADD_A_NOTE";
-
 /// `"IDS_CONTENT_CONTEXT_REMOVELINKTOTEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_REMOVELINKTOTEXT: &CStr = c"IDS_CONTENT_CONTEXT_REMOVELINKTOTEXT";
 
@@ -37087,10 +36498,6 @@ pub const IDS_CONTENT_CONTEXT_COPYIMAGE: &CStr = c"IDS_CONTENT_CONTEXT_COPYIMAGE
 
 /// `"IDS_CONTENT_CONTEXT_OPENIMAGENEWTAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_OPENIMAGENEWTAB: &CStr = c"IDS_CONTENT_CONTEXT_OPENIMAGENEWTAB";
-
-/// `"IDS_CONTENT_CONTEXT_OPEN_ORIGINAL_IMAGE_NEW_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_OPEN_ORIGINAL_IMAGE_NEW_TAB: &CStr =
-    c"IDS_CONTENT_CONTEXT_OPEN_ORIGINAL_IMAGE_NEW_TAB";
 
 /// `"IDS_CONTENT_CONTEXT_LOAD_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_LOAD_IMAGE: &CStr = c"IDS_CONTENT_CONTEXT_LOAD_IMAGE";
@@ -37175,10 +36582,6 @@ pub const IDS_CONTENT_CONTEXT_ACCESSIBILITY_LABELS_SEND: &CStr =
 pub const IDS_CONTENT_CONTEXT_ACCESSIBILITY_LABELS_SEND_ONCE: &CStr =
     c"IDS_CONTENT_CONTEXT_ACCESSIBILITY_LABELS_SEND_ONCE";
 
-/// `"IDS_CONTENT_CONTEXT_RUN_LAYOUT_EXTRACTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_RUN_LAYOUT_EXTRACTION: &CStr =
-    c"IDS_CONTENT_CONTEXT_RUN_LAYOUT_EXTRACTION";
-
 /// `"IDS_CONTENT_CONTEXT_SPELLING_ASK_GOOGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_SPELLING_ASK_GOOGLE: &CStr =
     c"IDS_CONTENT_CONTEXT_SPELLING_ASK_GOOGLE";
@@ -37212,25 +36615,11 @@ pub const IDS_CONTENT_CONTEXT_PARTIAL_TRANSLATE: &CStr = c"IDS_CONTENT_CONTEXT_P
 pub const IDS_CONTENT_CONTEXT_PARTIAL_TRANSLATE_V2: &CStr =
     c"IDS_CONTENT_CONTEXT_PARTIAL_TRANSLATE_V2";
 
-/// `"IDS_CONTENT_CONTEXT_PARTIAL_TRANSLATE_SELECTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_PARTIAL_TRANSLATE_SELECTION: &CStr =
-    c"IDS_CONTENT_CONTEXT_PARTIAL_TRANSLATE_SELECTION";
-
 /// `"IDS_CONTENT_CONTEXT_SEARCHWEBFOR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_SEARCHWEBFOR: &CStr = c"IDS_CONTENT_CONTEXT_SEARCHWEBFOR";
 
-/// `"IDS_CONTENT_CONTEXT_SEARCHWEBFORNEWTAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_SEARCHWEBFORNEWTAB: &CStr = c"IDS_CONTENT_CONTEXT_SEARCHWEBFORNEWTAB";
-
-/// `"IDS_CONTENT_CONTEXT_SEARCHWEBFORIMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_SEARCHWEBFORIMAGE: &CStr = c"IDS_CONTENT_CONTEXT_SEARCHWEBFORIMAGE";
-
 /// `"IDS_CONTENT_CONTEXT_SEARCHLENSFORIMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_SEARCHLENSFORIMAGE: &CStr = c"IDS_CONTENT_CONTEXT_SEARCHLENSFORIMAGE";
-
-/// `"IDS_CONTENT_CONTEXT_LENS_REGION_SEARCH_ALT1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_LENS_REGION_SEARCH_ALT1: &CStr =
-    c"IDS_CONTENT_CONTEXT_LENS_REGION_SEARCH_ALT1";
 
 /// `"IDS_CONTENT_CONTEXT_LENS_REGION_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_LENS_REGION_SEARCH: &CStr = c"IDS_CONTENT_CONTEXT_LENS_REGION_SEARCH";
@@ -37238,29 +36627,12 @@ pub const IDS_CONTENT_CONTEXT_LENS_REGION_SEARCH: &CStr = c"IDS_CONTENT_CONTEXT_
 /// `"IDS_CONTENT_CONTEXT_GOTOURL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_GOTOURL: &CStr = c"IDS_CONTENT_CONTEXT_GOTOURL";
 
-/// `"IDS_CONTENT_CONTEXT_GENERATEPASSWORD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_GENERATEPASSWORD: &CStr = c"IDS_CONTENT_CONTEXT_GENERATEPASSWORD";
-
 /// `"IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_USE_PASSKEY_FROM_ANOTHER_DEVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_USE_PASSKEY_FROM_ANOTHER_DEVICE: &CStr =
     c"IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_USE_PASSKEY_FROM_ANOTHER_DEVICE";
 
-/// `"IDS_CONTENT_CONTEXT_MORE_APPS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_MORE_APPS: &CStr = c"IDS_CONTENT_CONTEXT_MORE_APPS";
-
-/// `"IDS_CONTENT_CONTEXT_OPEN_WITH_APP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_OPEN_WITH_APP: &CStr = c"IDS_CONTENT_CONTEXT_OPEN_WITH_APP";
-
 /// `"IDS_CONTENT_CONTEXT_AUTOFILL_FEEDBACK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_AUTOFILL_FEEDBACK: &CStr = c"IDS_CONTENT_CONTEXT_AUTOFILL_FEEDBACK";
-
-/// `"IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_AT_MEMORY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_AT_MEMORY: &CStr =
-    c"IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_AT_MEMORY";
-
-/// `"IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_SELECT_PASSWORD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_SELECT_PASSWORD: &CStr =
-    c"IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_SELECT_PASSWORD";
 
 /// `"IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_IMPORT_PASSWORDS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_IMPORT_PASSWORDS: &CStr =
@@ -37274,17 +36646,15 @@ pub const IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_SUGGEST_PASSWORD: &CSt
 pub const IDS_YOUR_SAVED_INFO_CONTACT_INFO_SUBMENU_OPTION: &CStr =
     c"IDS_YOUR_SAVED_INFO_CONTACT_INFO_SUBMENU_OPTION";
 
-/// `"IDS_SHARE_MENU_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SHARE_MENU_TITLE: &CStr = c"IDS_SHARE_MENU_TITLE";
-
 /// `"IDS_CONTENT_CONTEXT_PLUGIN_RUN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_PLUGIN_RUN: &CStr = c"IDS_CONTENT_CONTEXT_PLUGIN_RUN";
 
 /// `"IDS_CONTENT_CONTEXT_PLUGIN_HIDE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_PLUGIN_HIDE: &CStr = c"IDS_CONTENT_CONTEXT_PLUGIN_HIDE";
 
-/// `"IDS_CONTENT_CONTEXT_ENABLE_FLASH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_ENABLE_FLASH: &CStr = c"IDS_CONTENT_CONTEXT_ENABLE_FLASH";
+/// `"IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_SELECT_PASSWORD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_SELECT_PASSWORD: &CStr =
+    c"IDS_CONTENT_CONTEXT_AUTOFILL_FALLBACK_PASSWORDS_SELECT_PASSWORD";
 
 /// `"IDS_CONTENT_CONTEXT_SPELLCHECK_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTENT_CONTEXT_SPELLCHECK_MENU: &CStr = c"IDS_CONTENT_CONTEXT_SPELLCHECK_MENU";
@@ -37303,11 +36673,39 @@ pub const IDS_CONTENT_CONTEXT_CHECK_SPELLING_WHILE_TYPING: &CStr =
 /// `"IDS_APP_MENU_SEARCH_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APP_MENU_SEARCH_PLACEHOLDER: &CStr = c"IDS_APP_MENU_SEARCH_PLACEHOLDER";
 
+/// `"IDS_APP_MENU_SEARCH_BOOKMARKS_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_APP_MENU_SEARCH_BOOKMARKS_HEADER: &CStr = c"IDS_APP_MENU_SEARCH_BOOKMARKS_HEADER";
+
+/// `"IDS_APP_MENU_SEARCH_RECENT_TABS_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_APP_MENU_SEARCH_RECENT_TABS_HEADER: &CStr = c"IDS_APP_MENU_SEARCH_RECENT_TABS_HEADER";
+
+/// `"IDS_APP_MENU_SEARCH_TAB_GROUPS_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_APP_MENU_SEARCH_TAB_GROUPS_HEADER: &CStr = c"IDS_APP_MENU_SEARCH_TAB_GROUPS_HEADER";
+
+/// `"IDS_APP_MENU_SEARCH_IN_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_APP_MENU_SEARCH_IN_SETTINGS: &CStr = c"IDS_APP_MENU_SEARCH_IN_SETTINGS";
+
+/// `"IDS_APP_MENU_SEARCH_SECONDARY_TEXT_WITH_VALUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_APP_MENU_SEARCH_SECONDARY_TEXT_WITH_VALUE: &CStr =
+    c"IDS_APP_MENU_SEARCH_SECONDARY_TEXT_WITH_VALUE";
+
 /// `"IDS_APP_MENU_TOOLS_AND_ACTIONS_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APP_MENU_TOOLS_AND_ACTIONS_HEADER: &CStr = c"IDS_APP_MENU_TOOLS_AND_ACTIONS_HEADER";
 
-/// `"IDS_APP_MENU_INCOGNITO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_MENU_INCOGNITO: &CStr = c"IDS_APP_MENU_INCOGNITO";
+/// `"IDS_FIND_EDIT_AND_MORE_TOOLS_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_FIND_EDIT_AND_MORE_TOOLS_MENU: &CStr = c"IDS_FIND_EDIT_AND_MORE_TOOLS_MENU";
+
+/// `"IDS_APP_MENU_MORE_TOOLS_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_APP_MENU_MORE_TOOLS_HEADER: &CStr = c"IDS_APP_MENU_MORE_TOOLS_HEADER";
+
+/// `"IDS_APP_MENU_BLOCK_INCOGNITO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_APP_MENU_BLOCK_INCOGNITO: &CStr = c"IDS_APP_MENU_BLOCK_INCOGNITO";
+
+/// `"IDS_APP_MENU_BLOCK_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_APP_MENU_BLOCK_ISOLATED: &CStr = c"IDS_APP_MENU_BLOCK_ISOLATED";
+
+/// `"IDS_APP_MENU_BLOCK_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_APP_MENU_BLOCK_TOOLTIP: &CStr = c"IDS_APP_MENU_BLOCK_TOOLTIP";
 
 /// `"IDS_PROFILE_ROW_VERIFY_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_ROW_VERIFY_MESSAGE: &CStr = c"IDS_PROFILE_ROW_VERIFY_MESSAGE";
@@ -37318,11 +36716,11 @@ pub const IDS_RELAUNCH_TO_UPDATE_ALT: &CStr = c"IDS_RELAUNCH_TO_UPDATE_ALT";
 /// `"IDS_RELAUNCH_TO_UPDATE_ALT_MINOR_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_RELAUNCH_TO_UPDATE_ALT_MINOR_TEXT: &CStr = c"IDS_RELAUNCH_TO_UPDATE_ALT_MINOR_TEXT";
 
+/// `"IDS_SCHEDULED_RESTART_MENU_ITEM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SCHEDULED_RESTART_MENU_ITEM: &CStr = c"IDS_SCHEDULED_RESTART_MENU_ITEM";
+
 /// `"IDS_SHOW_AS_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SHOW_AS_TAB: &CStr = c"IDS_SHOW_AS_TAB";
-
-/// `"IDS_NEW_ISOLATED_WINDOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_ISOLATED_WINDOW: &CStr = c"IDS_NEW_ISOLATED_WINDOW";
 
 /// `"IDS_PROFILE_ROW_SIGNED_IN_MESSAGE_WITH_EMAIL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_ROW_SIGNED_IN_MESSAGE_WITH_EMAIL: &CStr =
@@ -37330,12 +36728,6 @@ pub const IDS_PROFILE_ROW_SIGNED_IN_MESSAGE_WITH_EMAIL: &CStr =
 
 /// `"IDS_PROFILE_ROW_SIGNED_IN_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_ROW_SIGNED_IN_MESSAGE: &CStr = c"IDS_PROFILE_ROW_SIGNED_IN_MESSAGE";
-
-/// `"IDS_PROFILE_ROW_TURN_ON_SYNC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROFILE_ROW_TURN_ON_SYNC: &CStr = c"IDS_PROFILE_ROW_TURN_ON_SYNC";
-
-/// `"IDS_PROFILE_ROW_SYNC_ERROR_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROFILE_ROW_SYNC_ERROR_MESSAGE: &CStr = c"IDS_PROFILE_ROW_SYNC_ERROR_MESSAGE";
 
 /// `"IDS_EDIT2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EDIT2: &CStr = c"IDS_EDIT2";
@@ -37430,9 +36822,6 @@ pub const IDS_DEV_TOOLS_CONSOLE: &CStr = c"IDS_DEV_TOOLS_CONSOLE";
 
 /// `"IDS_DEV_TOOLS_DEVICES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEV_TOOLS_DEVICES: &CStr = c"IDS_DEV_TOOLS_DEVICES";
-
-/// `"IDS_TAKE_SCREENSHOT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAKE_SCREENSHOT: &CStr = c"IDS_TAKE_SCREENSHOT";
 
 /// `"IDS_CHROMELABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CHROMELABS: &CStr = c"IDS_CHROMELABS";
@@ -37532,26 +36921,14 @@ pub const IDS_EXTENSIONS_SUBMENU_CHROME_WEBSTORE_ITEM: &CStr =
 /// `"IDS_SHOW_PERFORMANCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SHOW_PERFORMANCE: &CStr = c"IDS_SHOW_PERFORMANCE";
 
-/// `"IDS_SHOW_SEARCH_COMPANION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SHOW_SEARCH_COMPANION: &CStr = c"IDS_SHOW_SEARCH_COMPANION";
-
 /// `"IDS_SHOW_TRANSLATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SHOW_TRANSLATE: &CStr = c"IDS_SHOW_TRANSLATE";
 
 /// `"IDS_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SETTINGS: &CStr = c"IDS_SETTINGS";
 
-/// `"IDS_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OPTIONS: &CStr = c"IDS_OPTIONS";
-
 /// `"IDS_HELP_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HELP_PAGE: &CStr = c"IDS_HELP_PAGE";
-
-/// `"IDS_BETA_FORUM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BETA_FORUM: &CStr = c"IDS_BETA_FORUM";
-
-/// `"IDS_GET_HELP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GET_HELP: &CStr = c"IDS_GET_HELP";
 
 /// `"IDS_EXIT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXIT: &CStr = c"IDS_EXIT";
@@ -37560,9 +36937,6 @@ pub const IDS_EXIT: &CStr = c"IDS_EXIT";
 pub const IDS_AUTOCOMPLETE_MATCH_DESCRIPTION_SEPARATOR: &CStr =
     c"IDS_AUTOCOMPLETE_MATCH_DESCRIPTION_SEPARATOR";
 
-/// `"IDS_MANAGE_SEARCH_ENGINES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MANAGE_SEARCH_ENGINES: &CStr = c"IDS_MANAGE_SEARCH_ENGINES";
-
 /// `"IDS_MANAGE_SEARCH_ENGINES_AND_SITE_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MANAGE_SEARCH_ENGINES_AND_SITE_SEARCH: &CStr =
     c"IDS_MANAGE_SEARCH_ENGINES_AND_SITE_SEARCH";
@@ -37570,14 +36944,6 @@ pub const IDS_MANAGE_SEARCH_ENGINES_AND_SITE_SEARCH: &CStr =
 /// `"IDS_MANAGE_SEARCH_ENGINES_AND_SHORTCUTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MANAGE_SEARCH_ENGINES_AND_SHORTCUTS: &CStr =
     c"IDS_MANAGE_SEARCH_ENGINES_AND_SHORTCUTS";
-
-/// `"IDS_SEARCH_ENGINES_EDITOR_KEYWORD_COLUMN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SEARCH_ENGINES_EDITOR_KEYWORD_COLUMN: &CStr =
-    c"IDS_SEARCH_ENGINES_EDITOR_KEYWORD_COLUMN";
-
-/// `"IDS_SEARCH_ENGINES_EDITOR_DESCRIPTION_COLUMN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SEARCH_ENGINES_EDITOR_DESCRIPTION_COLUMN: &CStr =
-    c"IDS_SEARCH_ENGINES_EDITOR_DESCRIPTION_COLUMN";
 
 /// `"IDS_SEARCH_ENGINES_EDITOR_DEFAULT_ENGINE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SEARCH_ENGINES_EDITOR_DEFAULT_ENGINE: &CStr =
@@ -37776,13 +37142,6 @@ pub const IDS_DOWNLOAD_INTERRUPTED_STATUS_UNREACHABLE: &CStr =
 pub const IDS_DOWNLOAD_INTERRUPTED_DESCRIPTION_UNREACHABLE: &CStr =
     c"IDS_DOWNLOAD_INTERRUPTED_DESCRIPTION_UNREACHABLE";
 
-/// `"IDS_DOWNLOAD_NOTIFICATION_LABEL_OPEN_WHEN_COMPLETE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOWNLOAD_NOTIFICATION_LABEL_OPEN_WHEN_COMPLETE: &CStr =
-    c"IDS_DOWNLOAD_NOTIFICATION_LABEL_OPEN_WHEN_COMPLETE";
-
-/// `"IDS_DOWNLOAD_NOTIFICATION_LABEL_OPEN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOWNLOAD_NOTIFICATION_LABEL_OPEN: &CStr = c"IDS_DOWNLOAD_NOTIFICATION_LABEL_OPEN";
-
 /// `"IDS_DOWNLOAD_STATUS_STARTING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DOWNLOAD_STATUS_STARTING: &CStr = c"IDS_DOWNLOAD_STATUS_STARTING";
 
@@ -37797,9 +37156,6 @@ pub const IDS_DOWNLOAD_STATUS_OPEN_IN: &CStr = c"IDS_DOWNLOAD_STATUS_OPEN_IN";
 
 /// `"IDS_DOWNLOAD_STATUS_OPEN_WHEN_COMPLETE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DOWNLOAD_STATUS_OPEN_WHEN_COMPLETE: &CStr = c"IDS_DOWNLOAD_STATUS_OPEN_WHEN_COMPLETE";
-
-/// `"IDS_DOWNLOAD_STATUS_IN_PROGRESS_SHORT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOWNLOAD_STATUS_IN_PROGRESS_SHORT: &CStr = c"IDS_DOWNLOAD_STATUS_IN_PROGRESS_SHORT";
 
 /// `"IDS_DOWNLOAD_STATUS_CANCELLED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DOWNLOAD_STATUS_CANCELLED: &CStr = c"IDS_DOWNLOAD_STATUS_CANCELLED";
@@ -37827,12 +37183,6 @@ pub const IDS_PROMPT_UNCOMMON_DOWNLOAD_CONTENT: &CStr = c"IDS_PROMPT_UNCOMMON_DO
 pub const IDS_PROMPT_UNCOMMON_DOWNLOAD_CONTENT_IN_ADVANCED_PROTECTION: &CStr =
     c"IDS_PROMPT_UNCOMMON_DOWNLOAD_CONTENT_IN_ADVANCED_PROTECTION";
 
-/// `"IDS_PROMPT_DEEP_SCANNING_APP_DOWNLOAD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMPT_DEEP_SCANNING_APP_DOWNLOAD: &CStr = c"IDS_PROMPT_DEEP_SCANNING_APP_DOWNLOAD";
-
-/// `"IDS_PROMPT_CONFIRM_INSECURE_DOWNLOAD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMPT_CONFIRM_INSECURE_DOWNLOAD: &CStr = c"IDS_PROMPT_CONFIRM_INSECURE_DOWNLOAD";
-
 /// `"IDS_PROMPT_DOWNLOAD_BLOCKED_TOO_LARGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROMPT_DOWNLOAD_BLOCKED_TOO_LARGE: &CStr = c"IDS_PROMPT_DOWNLOAD_BLOCKED_TOO_LARGE";
 
@@ -37856,18 +37206,11 @@ pub const IDS_PROMPT_DOWNLOAD_FORCED_SAVE_TO_CLOUD: &CStr =
 pub const IDS_PROMPT_DOWNLOAD_BLOCKED_SCAN_FAILED: &CStr =
     c"IDS_PROMPT_DOWNLOAD_BLOCKED_SCAN_FAILED";
 
-/// `"IDS_PROMPT_DOWNLOAD_DEEP_SCANNED_OPENED_DANGEROUS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMPT_DOWNLOAD_DEEP_SCANNED_OPENED_DANGEROUS: &CStr =
-    c"IDS_PROMPT_DOWNLOAD_DEEP_SCANNED_OPENED_DANGEROUS";
-
 /// `"IDS_PROMPT_DOWNLOAD_INSECURE_WARNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROMPT_DOWNLOAD_INSECURE_WARNING: &CStr = c"IDS_PROMPT_DOWNLOAD_INSECURE_WARNING";
 
 /// `"IDS_PROMPT_DOWNLOAD_INSECURE_BLOCKED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROMPT_DOWNLOAD_INSECURE_BLOCKED: &CStr = c"IDS_PROMPT_DOWNLOAD_INSECURE_BLOCKED";
-
-/// `"IDS_PROMPT_APP_DEEP_SCANNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMPT_APP_DEEP_SCANNING: &CStr = c"IDS_PROMPT_APP_DEEP_SCANNING";
 
 /// `"IDS_PROMPT_DEEP_SCANNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROMPT_DEEP_SCANNING: &CStr = c"IDS_PROMPT_DEEP_SCANNING";
@@ -37959,9 +37302,6 @@ pub const IDS_DISCARD_DOWNLOAD: &CStr = c"IDS_DISCARD_DOWNLOAD";
 
 /// `"IDS_OPEN_DOWNLOAD_NOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OPEN_DOWNLOAD_NOW: &CStr = c"IDS_OPEN_DOWNLOAD_NOW";
-
-/// `"IDS_SCAN_DOWNLOAD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SCAN_DOWNLOAD: &CStr = c"IDS_SCAN_DOWNLOAD";
 
 /// `"IDS_REVIEW_DOWNLOAD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_REVIEW_DOWNLOAD: &CStr = c"IDS_REVIEW_DOWNLOAD";
@@ -38149,10 +37489,6 @@ pub const IDS_DEEP_SCANNING_ACCESSIBLE_ALERT: &CStr = c"IDS_DEEP_SCANNING_ACCESS
 pub const IDS_PROMPT_DOWNLOAD_INSECURE_BLOCKED_ACCESSIBLE_ALERT: &CStr =
     c"IDS_PROMPT_DOWNLOAD_INSECURE_BLOCKED_ACCESSIBLE_ALERT";
 
-/// `"IDS_DOWNLOAD_NOTIFICATION_COPY_TO_CLIPBOARD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DOWNLOAD_NOTIFICATION_COPY_TO_CLIPBOARD: &CStr =
-    c"IDS_DOWNLOAD_NOTIFICATION_COPY_TO_CLIPBOARD";
-
 /// `"IDS_DOWNLOAD_MENU_SHOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DOWNLOAD_MENU_SHOW: &CStr = c"IDS_DOWNLOAD_MENU_SHOW";
 
@@ -38170,6 +37506,9 @@ pub const IDS_DOWNLOAD_MENU_PLATFORM_OPEN: &CStr = c"IDS_DOWNLOAD_MENU_PLATFORM_
 
 /// `"IDS_DOWNLOAD_MENU_PLATFORM_OPEN_ALWAYS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DOWNLOAD_MENU_PLATFORM_OPEN_ALWAYS: &CStr = c"IDS_DOWNLOAD_MENU_PLATFORM_OPEN_ALWAYS";
+
+/// `"IDS_DOWNLOAD_MENU_OPEN_WITH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DOWNLOAD_MENU_OPEN_WITH: &CStr = c"IDS_DOWNLOAD_MENU_OPEN_WITH";
 
 /// `"IDS_DOWNLOAD_MENU_CANCEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DOWNLOAD_MENU_CANCEL: &CStr = c"IDS_DOWNLOAD_MENU_CANCEL";
@@ -38723,13 +38062,6 @@ pub const IDS_CREATE_SHORTCUT_NOT_APPS_DIALOG_TITLE: &CStr =
 pub const IDS_CREATE_SHORTCUT_NOT_APPS_AX_BUBBLE_LABEL: &CStr =
     c"IDS_CREATE_SHORTCUT_NOT_APPS_AX_BUBBLE_LABEL";
 
-/// `"IDS_INSTALL_TO_OS_LAUNCH_SURFACE_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_INSTALL_TO_OS_LAUNCH_SURFACE_BUBBLE_TITLE: &CStr =
-    c"IDS_INSTALL_TO_OS_LAUNCH_SURFACE_BUBBLE_TITLE";
-
-/// `"IDS_INSTALL_PWA_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_INSTALL_PWA_BUTTON_LABEL: &CStr = c"IDS_INSTALL_PWA_BUTTON_LABEL";
-
 /// `"IDS_INSTALL_PWA_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_INSTALL_PWA_DIALOG_TITLE: &CStr = c"IDS_INSTALL_PWA_DIALOG_TITLE";
 
@@ -38864,17 +38196,6 @@ pub const IDS_WEBAPP_UPDATE_NEW_ICON: &CStr = c"IDS_WEBAPP_UPDATE_NEW_ICON";
 /// `"IDS_WEBAPP_UPDATE_NEGATIVE_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_WEBAPP_UPDATE_NEGATIVE_BUTTON: &CStr = c"IDS_WEBAPP_UPDATE_NEGATIVE_BUTTON";
 
-/// `"IDS_FINISH_POLICY_WEB_APP_INSTALLATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FINISH_POLICY_WEB_APP_INSTALLATION: &CStr = c"IDS_FINISH_POLICY_WEB_APP_INSTALLATION";
-
-/// `"IDS_FINISH_POLICY_WEB_APP_INSTALATION_RESTART"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FINISH_POLICY_WEB_APP_INSTALATION_RESTART: &CStr =
-    c"IDS_FINISH_POLICY_WEB_APP_INSTALATION_RESTART";
-
-/// `"IDS_FINISH_POLICY_WEB_APP_INSTALLATION_NOT_NOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FINISH_POLICY_WEB_APP_INSTALLATION_NOT_NOW: &CStr =
-    c"IDS_FINISH_POLICY_WEB_APP_INSTALLATION_NOT_NOW";
-
 /// `"IDS_ADD_TO_OS_LAUNCH_SURFACE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ADD_TO_OS_LAUNCH_SURFACE: &CStr = c"IDS_ADD_TO_OS_LAUNCH_SURFACE";
 
@@ -38895,9 +38216,6 @@ pub const IDS_APPLICATION_INFO_WEB_STORE_LINK: &CStr = c"IDS_APPLICATION_INFO_WE
 
 /// `"IDS_APPLICATION_INFO_HOMEPAGE_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APPLICATION_INFO_HOMEPAGE_LINK: &CStr = c"IDS_APPLICATION_INFO_HOMEPAGE_LINK";
-
-/// `"IDS_ARC_APPLICATION_INFO_MANAGE_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ARC_APPLICATION_INFO_MANAGE_LINK: &CStr = c"IDS_ARC_APPLICATION_INFO_MANAGE_LINK";
 
 /// `"IDS_APPLICATION_INFO_APP_OVERVIEW_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APPLICATION_INFO_APP_OVERVIEW_TITLE: &CStr =
@@ -39182,17 +38500,9 @@ pub const IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_COMPACT_ALLOW_BUTTON: &CStr 
 pub const IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_CONTINUE_BLOCKING_BUTTON: &CStr =
     c"IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_CONTINUE_BLOCKING_BUTTON";
 
-/// `"IDS_NOTIFICATIONS_QUIET_PERMISSION_EARLY_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NOTIFICATIONS_QUIET_PERMISSION_EARLY_PROMO: &CStr =
-    c"IDS_NOTIFICATIONS_QUIET_PERMISSION_EARLY_PROMO";
-
 /// `"IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_CROWD_DENY_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_CROWD_DENY_DESCRIPTION: &CStr =
     c"IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_CROWD_DENY_DESCRIPTION";
-
-/// `"IDS_GEOLOCATION_QUIET_PERMISSION_BUBBLE_CROWD_DENY_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GEOLOCATION_QUIET_PERMISSION_BUBBLE_CROWD_DENY_DESCRIPTION: &CStr =
-    c"IDS_GEOLOCATION_QUIET_PERMISSION_BUBBLE_CROWD_DENY_DESCRIPTION";
 
 /// `"IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_ABUSIVE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_ABUSIVE_DESCRIPTION: &CStr =
@@ -39205,9 +38515,6 @@ pub const IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_DISRUPTIVE_DESCRIPTION: &CSt
 /// `"IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_PREDICTION_SERVICE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_PREDICTION_SERVICE_DESCRIPTION: &CStr =
     c"IDS_NOTIFICATIONS_QUIET_PERMISSION_BUBBLE_PREDICTION_SERVICE_DESCRIPTION";
-
-/// `"IDS_GEOLOCATION_OFF_EXPLANATORY_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GEOLOCATION_OFF_EXPLANATORY_TEXT: &CStr = c"IDS_GEOLOCATION_OFF_EXPLANATORY_TEXT";
 
 /// `"IDS_GEOLOCATION_QUIET_PERMISSION_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GEOLOCATION_QUIET_PERMISSION_BUBBLE_TITLE: &CStr =
@@ -39244,10 +38551,6 @@ pub const IDS_COOKIE_CONTROLS_BUBBLE_COOKIES_ALLOWED_TITLE: &CStr =
 /// `"IDS_COOKIE_CONTROLS_BUBBLE_SITE_NOT_WORKING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_COOKIE_CONTROLS_BUBBLE_SITE_NOT_WORKING_TITLE: &CStr =
     c"IDS_COOKIE_CONTROLS_BUBBLE_SITE_NOT_WORKING_TITLE";
-
-/// `"IDS_TRACKING_PROTECTION_BUBBLE_SITE_NOT_WORKING_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TRACKING_PROTECTION_BUBBLE_SITE_NOT_WORKING_DESCRIPTION: &CStr =
-    c"IDS_TRACKING_PROTECTION_BUBBLE_SITE_NOT_WORKING_DESCRIPTION";
 
 /// `"IDS_COOKIE_CONTROLS_BUBBLE_SITE_NOT_WORKING_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_COOKIE_CONTROLS_BUBBLE_SITE_NOT_WORKING_DESCRIPTION: &CStr =
@@ -39694,20 +38997,6 @@ pub const IDS_CERT_DUMP_ERROR: &CStr = c"IDS_CERT_DUMP_ERROR";
 /// `"IDS_CERT_EXTENSION_DUMP_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CERT_EXTENSION_DUMP_ERROR: &CStr = c"IDS_CERT_EXTENSION_DUMP_ERROR";
 
-/// `"IDS_CERTIFICATE_MANAGER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CERTIFICATE_MANAGER_TITLE: &CStr = c"IDS_CERTIFICATE_MANAGER_TITLE";
-
-/// `"IDS_CERT_MANAGER_HARDWARE_BACKED_KEY_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CERT_MANAGER_HARDWARE_BACKED_KEY_FORMAT: &CStr =
-    c"IDS_CERT_MANAGER_HARDWARE_BACKED_KEY_FORMAT";
-
-/// `"IDS_CERT_MANAGER_HARDWARE_BACKED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CERT_MANAGER_HARDWARE_BACKED: &CStr = c"IDS_CERT_MANAGER_HARDWARE_BACKED";
-
-/// `"IDS_CERT_MANAGER_EXTENSION_PROVIDED_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CERT_MANAGER_EXTENSION_PROVIDED_FORMAT: &CStr =
-    c"IDS_CERT_MANAGER_EXTENSION_PROVIDED_FORMAT";
-
 /// `"IDS_DEV_TOOLS_SHARED_PROCESS_INFOBAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEV_TOOLS_SHARED_PROCESS_INFOBAR: &CStr = c"IDS_DEV_TOOLS_SHARED_PROCESS_INFOBAR";
 
@@ -39806,14 +39095,6 @@ pub const IDS_TAB_SHARING_INFOBAR_STOP_BUTTON: &CStr = c"IDS_TAB_SHARING_INFOBAR
 /// `"IDS_TAB_SHARING_INFOBAR_SWITCH_TO_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_SHARING_INFOBAR_SWITCH_TO_BUTTON: &CStr =
     c"IDS_TAB_SHARING_INFOBAR_SWITCH_TO_BUTTON";
-
-/// `"IDS_TAB_SHARING_INFOBAR_SWITCH_TO_CAPTURER_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_SHARING_INFOBAR_SWITCH_TO_CAPTURER_BUTTON: &CStr =
-    c"IDS_TAB_SHARING_INFOBAR_SWITCH_TO_CAPTURER_BUTTON";
-
-/// `"IDS_TAB_SHARING_INFOBAR_SWITCH_TO_CAPTURED_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_SHARING_INFOBAR_SWITCH_TO_CAPTURED_BUTTON: &CStr =
-    c"IDS_TAB_SHARING_INFOBAR_SWITCH_TO_CAPTURED_BUTTON";
 
 /// `"IDS_TAB_SHARING_INFOBAR_CAPTURED_SURFACE_CONTROL_PERMISSION_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_SHARING_INFOBAR_CAPTURED_SURFACE_CONTROL_PERMISSION_BUTTON: &CStr =
@@ -40058,34 +39339,14 @@ pub const IDS_TASK_MANAGER_PDF_SUBFRAME_PREFIX: &CStr = c"IDS_TASK_MANAGER_PDF_S
 pub const IDS_TASK_MANAGER_PDF_SUBFRAME_INCOGNITO_PREFIX: &CStr =
     c"IDS_TASK_MANAGER_PDF_SUBFRAME_INCOGNITO_PREFIX";
 
-/// `"IDS_TASK_MANAGER_PORTAL_PREFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TASK_MANAGER_PORTAL_PREFIX: &CStr = c"IDS_TASK_MANAGER_PORTAL_PREFIX";
-
-/// `"IDS_TASK_MANAGER_PORTAL_INCOGNITO_PREFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TASK_MANAGER_PORTAL_INCOGNITO_PREFIX: &CStr =
-    c"IDS_TASK_MANAGER_PORTAL_INCOGNITO_PREFIX";
-
-/// `"IDS_TASK_MANAGER_ARC_PREFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TASK_MANAGER_ARC_PREFIX: &CStr = c"IDS_TASK_MANAGER_ARC_PREFIX";
-
 /// `"IDS_TASK_MANAGER_TOOL_PREFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TASK_MANAGER_TOOL_PREFIX: &CStr = c"IDS_TASK_MANAGER_TOOL_PREFIX";
 
-/// `"IDS_TASK_MANAGER_ARC_PREFIX_BACKGROUND_SERVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TASK_MANAGER_ARC_PREFIX_BACKGROUND_SERVICE: &CStr =
-    c"IDS_TASK_MANAGER_ARC_PREFIX_BACKGROUND_SERVICE";
-
-/// `"IDS_TASK_MANAGER_ARC_PREFIX_RECEIVER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TASK_MANAGER_ARC_PREFIX_RECEIVER: &CStr = c"IDS_TASK_MANAGER_ARC_PREFIX_RECEIVER";
-
-/// `"IDS_TASK_MANAGER_ARC_SYSTEM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TASK_MANAGER_ARC_SYSTEM: &CStr = c"IDS_TASK_MANAGER_ARC_SYSTEM";
-
-/// `"IDS_TASK_MANAGER_LINUX_VM_PREFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TASK_MANAGER_LINUX_VM_PREFIX: &CStr = c"IDS_TASK_MANAGER_LINUX_VM_PREFIX";
-
 /// `"IDS_TASK_MANAGER_OMNIBOX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TASK_MANAGER_OMNIBOX: &CStr = c"IDS_TASK_MANAGER_OMNIBOX";
+
+/// `"IDS_TASK_MANAGER_WEBUI_TOOLBAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TASK_MANAGER_WEBUI_TOOLBAR: &CStr = c"IDS_TASK_MANAGER_WEBUI_TOOLBAR";
 
 /// `"IDS_UTILITY_PROCESS_FILE_UTILITY_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_UTILITY_PROCESS_FILE_UTILITY_NAME: &CStr = c"IDS_UTILITY_PROCESS_FILE_UTILITY_NAME";
@@ -40094,15 +39355,8 @@ pub const IDS_UTILITY_PROCESS_FILE_UTILITY_NAME: &CStr = c"IDS_UTILITY_PROCESS_F
 pub const IDS_UTILITY_PROCESS_PROFILE_IMPORTER_NAME: &CStr =
     c"IDS_UTILITY_PROCESS_PROFILE_IMPORTER_NAME";
 
-/// `"IDS_UTILITY_PROCESS_QRCODE_GENERATOR_SERVICE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_UTILITY_PROCESS_QRCODE_GENERATOR_SERVICE_NAME: &CStr =
-    c"IDS_UTILITY_PROCESS_QRCODE_GENERATOR_SERVICE_NAME";
-
 /// `"IDS_UTILITY_PROCESS_IMAGE_WRITER_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_UTILITY_PROCESS_IMAGE_WRITER_NAME: &CStr = c"IDS_UTILITY_PROCESS_IMAGE_WRITER_NAME";
-
-/// `"IDS_UTILITY_PROCESS_NOOP_SERVICE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_UTILITY_PROCESS_NOOP_SERVICE_NAME: &CStr = c"IDS_UTILITY_PROCESS_NOOP_SERVICE_NAME";
 
 /// `"IDS_SERVICE_PROCESS_DOCUMENT_ANALYSIS_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SERVICE_PROCESS_DOCUMENT_ANALYSIS_NAME: &CStr =
@@ -40145,13 +39399,6 @@ pub const IDS_EXTENSION_RELOAD_PAGE_BUBBLE_ALLOW_MULTIPLE_EXTENSIONS_TITLE: &CSt
 
 /// `"IDS_APP_UNINSTALL_PROMPT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APP_UNINSTALL_PROMPT_TITLE: &CStr = c"IDS_APP_UNINSTALL_PROMPT_TITLE";
-
-/// `"IDS_ARC_APP_UNINSTALL_PROMPT_DATA_REMOVAL_WARNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ARC_APP_UNINSTALL_PROMPT_DATA_REMOVAL_WARNING: &CStr =
-    c"IDS_ARC_APP_UNINSTALL_PROMPT_DATA_REMOVAL_WARNING";
-
-/// `"IDS_EXTENSION_UNINSTALL_PROMPT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSION_UNINSTALL_PROMPT_TITLE: &CStr = c"IDS_EXTENSION_UNINSTALL_PROMPT_TITLE";
 
 /// `"IDS_EXTENSION_CONFIRM_PERMISSIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_CONFIRM_PERMISSIONS: &CStr = c"IDS_EXTENSION_CONFIRM_PERMISSIONS";
@@ -40207,10 +39454,6 @@ pub const IDS_EXTENSION_PROMPT_APP_CONNECT_FROM_INCOGNITO: &CStr =
 /// `"IDS_EXTENSION_PROMPT_EXTENSION_CONNECT_FROM_INCOGNITO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_PROMPT_EXTENSION_CONNECT_FROM_INCOGNITO: &CStr =
     c"IDS_EXTENSION_PROMPT_EXTENSION_CONNECT_FROM_INCOGNITO";
-
-/// `"IDS_EXTENSION_PROMPT_GRANT_PERMISSIONS_CHECKBOX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSION_PROMPT_GRANT_PERMISSIONS_CHECKBOX: &CStr =
-    c"IDS_EXTENSION_PROMPT_GRANT_PERMISSIONS_CHECKBOX";
 
 /// `"IDS_EXTENSION_PERMISSION_LINE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_PERMISSION_LINE: &CStr = c"IDS_EXTENSION_PERMISSION_LINE";
@@ -40551,10 +39794,6 @@ pub const IDS_EXTENSION_PROMPT_WARNING_SYNCFILESYSTEM: &CStr =
 pub const IDS_EXTENSION_PROMPT_WARNING_NATIVE_MESSAGING: &CStr =
     c"IDS_EXTENSION_PROMPT_WARNING_NATIVE_MESSAGING";
 
-/// `"IDS_EXTENSION_PROMPT_WARNING_SCREENLOCK_PRIVATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSION_PROMPT_WARNING_SCREENLOCK_PRIVATE: &CStr =
-    c"IDS_EXTENSION_PROMPT_WARNING_SCREENLOCK_PRIVATE";
-
 /// `"IDS_EXTENSION_PROMPT_WARNING_ACTIVITY_LOG_PRIVATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_PROMPT_WARNING_ACTIVITY_LOG_PRIVATE: &CStr =
     c"IDS_EXTENSION_PROMPT_WARNING_ACTIVITY_LOG_PRIVATE";
@@ -40602,6 +39841,10 @@ pub const IDS_EXTENSION_PROMPT_WARNING_USERS_PRIVATE: &CStr =
 /// `"IDS_EXTENSION_PROMPT_WARNING_NEW_TAB_PAGE_OVERRIDE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_PROMPT_WARNING_NEW_TAB_PAGE_OVERRIDE: &CStr =
     c"IDS_EXTENSION_PROMPT_WARNING_NEW_TAB_PAGE_OVERRIDE";
+
+/// `"IDS_EXTENSION_PROMPT_WARNING_MIME_TYPES_HANDLER_PDF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSION_PROMPT_WARNING_MIME_TYPES_HANDLER_PDF: &CStr =
+    c"IDS_EXTENSION_PROMPT_WARNING_MIME_TYPES_HANDLER_PDF";
 
 /// `"IDS_EXTENSION_PROMPT_WARNING_TRANSIENT_BACKGROUND"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_PROMPT_WARNING_TRANSIENT_BACKGROUND: &CStr =
@@ -40740,18 +39983,6 @@ pub const IDS_EXTENSIONS_DIRECTORY_CONFIRMATION_DIALOG_MESSAGE_READ_ONLY: &CStr 
 pub const IDS_EXTENSIONS_DIRECTORY_CONFIRMATION_DIALOG_MESSAGE_WRITABLE: &CStr =
     c"IDS_EXTENSIONS_DIRECTORY_CONFIRMATION_DIALOG_MESSAGE_WRITABLE";
 
-/// `"IDS_DIRECT_SOCKETS_CONNECTION_BUBBLE_TITLE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DIRECT_SOCKETS_CONNECTION_BUBBLE_TITLE_LABEL: &CStr =
-    c"IDS_DIRECT_SOCKETS_CONNECTION_BUBBLE_TITLE_LABEL";
-
-/// `"IDS_DIRECT_SOCKETS_CONNECTION_BUBBLE_ADDRESS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DIRECT_SOCKETS_CONNECTION_BUBBLE_ADDRESS_LABEL: &CStr =
-    c"IDS_DIRECT_SOCKETS_CONNECTION_BUBBLE_ADDRESS_LABEL";
-
-/// `"IDS_DIRECT_SOCKETS_CONNECTION_BUBBLE_PORT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DIRECT_SOCKETS_CONNECTION_BUBBLE_PORT_LABEL: &CStr =
-    c"IDS_DIRECT_SOCKETS_CONNECTION_BUBBLE_PORT_LABEL";
-
 /// `"IDS_EXTENSIONS_WANTS_ACCESS_TO_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_WANTS_ACCESS_TO_SITE: &CStr = c"IDS_EXTENSIONS_WANTS_ACCESS_TO_SITE";
 
@@ -40887,9 +40118,6 @@ pub const IDS_VIEW_WEB_PERMISSIONS: &CStr = c"IDS_VIEW_WEB_PERMISSIONS";
 
 /// `"IDS_EXTENSION_ACTION_INSPECT_POPUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_ACTION_INSPECT_POPUP: &CStr = c"IDS_EXTENSION_ACTION_INSPECT_POPUP";
-
-/// `"IDS_EXTENSIONS_DISABLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_DISABLE: &CStr = c"IDS_EXTENSIONS_DISABLE";
 
 /// `"IDS_EXTENSIONS_PIN_TO_TOOLBAR_ACCESSIBLE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_PIN_TO_TOOLBAR_ACCESSIBLE_NAME: &CStr =
@@ -41048,11 +40276,11 @@ pub const IDS_EXTENSION_PROMPT_UNINSTALL_TRIGGERED_BY_EXTENSION: &CStr =
 /// `"IDS_EXTENSION_WEB_STORE_TITLE_SHORT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_WEB_STORE_TITLE_SHORT: &CStr = c"IDS_EXTENSION_WEB_STORE_TITLE_SHORT";
 
-/// `"IDS_EXTENSIONS_SHOW_DETAILS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_SHOW_DETAILS: &CStr = c"IDS_EXTENSIONS_SHOW_DETAILS";
+/// `"IDS_EXTENSIONS_SHOW_ALL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSIONS_SHOW_ALL: &CStr = c"IDS_EXTENSIONS_SHOW_ALL";
 
-/// `"IDS_EXTENSIONS_HIDE_DETAILS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_HIDE_DETAILS: &CStr = c"IDS_EXTENSIONS_HIDE_DETAILS";
+/// `"IDS_EXTENSIONS_SHOW_LESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_EXTENSIONS_SHOW_LESS: &CStr = c"IDS_EXTENSIONS_SHOW_LESS";
 
 /// `"IDS_EXTENSION_WARNINGS_WRENCH_MENU_ITEM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSION_WARNINGS_WRENCH_MENU_ITEM: &CStr =
@@ -41220,13 +40448,6 @@ pub const IDS_EXTENSIONS_MENU_ZERO_STATE_HEADER: &CStr = c"IDS_EXTENSIONS_MENU_Z
 /// `"IDS_EXTENSIONS_MENU_CONTEXT_MENU_TOOLTIP_ACCESSIBLE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_MENU_CONTEXT_MENU_TOOLTIP_ACCESSIBLE_NAME: &CStr =
     c"IDS_EXTENSIONS_MENU_CONTEXT_MENU_TOOLTIP_ACCESSIBLE_NAME";
-
-/// `"IDS_EXTENSIONS_MENU_PIN_BUTTON_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_MENU_PIN_BUTTON_TOOLTIP: &CStr = c"IDS_EXTENSIONS_MENU_PIN_BUTTON_TOOLTIP";
-
-/// `"IDS_EXTENSIONS_MENU_UNPIN_BUTTON_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_MENU_UNPIN_BUTTON_TOOLTIP: &CStr =
-    c"IDS_EXTENSIONS_MENU_UNPIN_BUTTON_TOOLTIP";
 
 /// `"IDS_EXTENSIONS_MENU_ACCESSING_SITE_DATA_SHORT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_MENU_ACCESSING_SITE_DATA_SHORT: &CStr =
@@ -41452,66 +40673,6 @@ pub const IDS_EXTENSIONS_CONTROLLED_HOME_DIALOG_LEARN_MORE_LINK: &CStr =
 pub const IDS_EXTENSIONS_SETTINGS_API_SECOND_LINE_SEARCH_ENGINE: &CStr =
     c"IDS_EXTENSIONS_SETTINGS_API_SECOND_LINE_SEARCH_ENGINE";
 
-/// `"IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_BUBBLE_TITLE: &CStr =
-    c"IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_BUBBLE_TITLE";
-
-/// `"IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_BUBBLE_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_BUBBLE_HEADING: &CStr =
-    c"IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_BUBBLE_HEADING";
-
-/// `"IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_ALLOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_ALLOW: &CStr =
-    c"IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_ALLOW";
-
-/// `"IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_DENY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_DENY: &CStr =
-    c"IDS_EXTENSIONS_PRINTING_API_PRINT_REQUEST_DENY";
-
-/// `"IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_BUBBLE_TITLE: &CStr =
-    c"IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_BUBBLE_TITLE";
-
-/// `"IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_BUBBLE_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_BUBBLE_HEADING: &CStr =
-    c"IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_BUBBLE_HEADING";
-
-/// `"IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_ALLOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_ALLOW: &CStr =
-    c"IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_ALLOW";
-
-/// `"IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_DENY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_DENY: &CStr =
-    c"IDS_EXTENSIONS_DOCUMENT_SCAN_API_DISCOVERY_REQUEST_DENY";
-
-/// `"IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_BUBBLE_TITLE: &CStr =
-    c"IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_BUBBLE_TITLE";
-
-/// `"IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_BUBBLE_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_BUBBLE_HEADING: &CStr =
-    c"IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_BUBBLE_HEADING";
-
-/// `"IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_ALLOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_ALLOW: &CStr =
-    c"IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_ALLOW";
-
-/// `"IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_DENY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_DENY: &CStr =
-    c"IDS_EXTENSIONS_DOCUMENT_SCAN_API_START_SCAN_REQUEST_DENY";
-
-/// `"IDS_EXTENSIONS_NTP_CONTROLLED_FIRST_LINE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_NTP_CONTROLLED_FIRST_LINE: &CStr =
-    c"IDS_EXTENSIONS_NTP_CONTROLLED_FIRST_LINE";
-
-/// `"IDS_EXTENSIONS_PROXY_CONTROLLED_FIRST_LINE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_PROXY_CONTROLLED_FIRST_LINE: &CStr =
-    c"IDS_EXTENSIONS_PROXY_CONTROLLED_FIRST_LINE";
-
-/// `"IDS_EXTENSIONS_PROXY_CONTROLLED_FIRST_LINE_EXTENSION_SPECIFIC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_PROXY_CONTROLLED_FIRST_LINE_EXTENSION_SPECIFIC: &CStr =
-    c"IDS_EXTENSIONS_PROXY_CONTROLLED_FIRST_LINE_EXTENSION_SPECIFIC";
-
 /// `"IDS_EXTENSIONS_SETTINGS_API_THIRD_LINE_CONFIRMATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_EXTENSIONS_SETTINGS_API_THIRD_LINE_CONFIRMATION: &CStr =
     c"IDS_EXTENSIONS_SETTINGS_API_THIRD_LINE_CONFIRMATION";
@@ -41686,17 +40847,6 @@ pub const IDS_COMPONENTS_UNKNOWN: &CStr = c"IDS_COMPONENTS_UNKNOWN";
 pub const IDS_PASSWORD_MANAGER_ACCOUNT_CHOOSER_TITLE: &CStr =
     c"IDS_PASSWORD_MANAGER_ACCOUNT_CHOOSER_TITLE";
 
-/// `"IDS_REMOTE_ACTOR_SHARING_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_REMOTE_ACTOR_SHARING_DIALOG_TITLE: &CStr = c"IDS_REMOTE_ACTOR_SHARING_DIALOG_TITLE";
-
-/// `"IDS_REMOTE_ACTOR_SHARING_DIALOG_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_REMOTE_ACTOR_SHARING_DIALOG_SUBTITLE: &CStr =
-    c"IDS_REMOTE_ACTOR_SHARING_DIALOG_SUBTITLE";
-
-/// `"IDS_REMOTE_ACTOR_SHARING_DIALOG_ALLOW_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_REMOTE_ACTOR_SHARING_DIALOG_ALLOW_BUTTON: &CStr =
-    c"IDS_REMOTE_ACTOR_SHARING_DIALOG_ALLOW_BUTTON";
-
 /// `"IDS_PASSWORD_GENERATION_SUGGESTION_GPM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORD_GENERATION_SUGGESTION_GPM: &CStr = c"IDS_PASSWORD_GENERATION_SUGGESTION_GPM";
 
@@ -41851,34 +41001,6 @@ pub const IDS_SHARED_PASSWORDS_NOTIFICATION_TEXT_MULTIPLE_PASSWORD: &CStr =
 pub const IDS_SHARED_PASSWORDS_NOTIFICATION_TITLE: &CStr =
     c"IDS_SHARED_PASSWORDS_NOTIFICATION_TITLE";
 
-/// `"IDS_PASSWORD_MANAGER_ONBOARDING_TITLE_A"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORD_MANAGER_ONBOARDING_TITLE_A: &CStr =
-    c"IDS_PASSWORD_MANAGER_ONBOARDING_TITLE_A";
-
-/// `"IDS_PASSWORD_MANAGER_ONBOARDING_TITLE_B"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORD_MANAGER_ONBOARDING_TITLE_B: &CStr =
-    c"IDS_PASSWORD_MANAGER_ONBOARDING_TITLE_B";
-
-/// `"IDS_PASSWORD_MANAGER_ONBOARDING_TITLE_C"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORD_MANAGER_ONBOARDING_TITLE_C: &CStr =
-    c"IDS_PASSWORD_MANAGER_ONBOARDING_TITLE_C";
-
-/// `"IDS_PASSWORD_MANAGER_ONBOARDING_DETAILS_A"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORD_MANAGER_ONBOARDING_DETAILS_A: &CStr =
-    c"IDS_PASSWORD_MANAGER_ONBOARDING_DETAILS_A";
-
-/// `"IDS_PASSWORD_MANAGER_ONBOARDING_DETAILS_B"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORD_MANAGER_ONBOARDING_DETAILS_B: &CStr =
-    c"IDS_PASSWORD_MANAGER_ONBOARDING_DETAILS_B";
-
-/// `"IDS_PASSWORD_MANAGER_DICE_PROMO_SIGNIN_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORD_MANAGER_DICE_PROMO_SIGNIN_MESSAGE: &CStr =
-    c"IDS_PASSWORD_MANAGER_DICE_PROMO_SIGNIN_MESSAGE";
-
-/// `"IDS_PASSWORD_MANAGER_DICE_PROMO_SYNC_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORD_MANAGER_DICE_PROMO_SYNC_MESSAGE: &CStr =
-    c"IDS_PASSWORD_MANAGER_DICE_PROMO_SYNC_MESSAGE";
-
 /// `"IDS_WEBRTC_LOGS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_WEBRTC_LOGS_TITLE: &CStr = c"IDS_WEBRTC_LOGS_TITLE";
 
@@ -41984,10 +41106,6 @@ pub const IDS_BAD_FEATURES_WARNING_MESSAGE: &CStr = c"IDS_BAD_FEATURES_WARNING_M
 pub const IDS_BAD_FLAGS_FROM_FILE_WARNING_MESSAGE: &CStr =
     c"IDS_BAD_FLAGS_FROM_FILE_WARNING_MESSAGE";
 
-/// `"IDS_BAD_ENVIRONMENT_VARIABLES_WARNING_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BAD_ENVIRONMENT_VARIABLES_WARNING_MESSAGE: &CStr =
-    c"IDS_BAD_ENVIRONMENT_VARIABLES_WARNING_MESSAGE";
-
 /// `"IDS_BLOCKED_DISPLAYING_INSECURE_CONTENT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_BLOCKED_DISPLAYING_INSECURE_CONTENT_TITLE: &CStr =
     c"IDS_BLOCKED_DISPLAYING_INSECURE_CONTENT_TITLE";
@@ -41998,12 +41116,6 @@ pub const IDS_BLOCKED_DISPLAYING_INSECURE_CONTENT: &CStr =
 
 /// `"IDS_ALLOW_INSECURE_CONTENT_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ALLOW_INSECURE_CONTENT_BUTTON: &CStr = c"IDS_ALLOW_INSECURE_CONTENT_BUTTON";
-
-/// `"IDS_ADD_TO_SHELF_INFOBAR_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ADD_TO_SHELF_INFOBAR_TITLE: &CStr = c"IDS_ADD_TO_SHELF_INFOBAR_TITLE";
-
-/// `"IDS_ADD_TO_SHELF_INFOBAR_ADD_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ADD_TO_SHELF_INFOBAR_ADD_BUTTON: &CStr = c"IDS_ADD_TO_SHELF_INFOBAR_ADD_BUTTON";
 
 /// `"IDS_ABOUT_SYS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ABOUT_SYS_TITLE: &CStr = c"IDS_ABOUT_SYS_TITLE";
@@ -42219,14 +41331,8 @@ pub const IDS_PASTE_AND_SEARCH: &CStr = c"IDS_PASTE_AND_SEARCH";
 /// `"IDS_PASTE_AND_GO_EMPTY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASTE_AND_GO_EMPTY: &CStr = c"IDS_PASTE_AND_GO_EMPTY";
 
-/// `"IDS_OMNIBOX_KEYWORD_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_KEYWORD_TEXT: &CStr = c"IDS_OMNIBOX_KEYWORD_TEXT";
-
 /// `"IDS_OMNIBOX_CLEAR_ALL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_CLEAR_ALL: &CStr = c"IDS_OMNIBOX_CLEAR_ALL";
-
-/// `"IDS_OMNIBOX_WHY_THIS_SUGGESTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_WHY_THIS_SUGGESTION: &CStr = c"IDS_OMNIBOX_WHY_THIS_SUGGESTION";
 
 /// `"IDS_OMNIBOX_CLOSE_IPH_SUGGESTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_CLOSE_IPH_SUGGESTION: &CStr = c"IDS_OMNIBOX_CLOSE_IPH_SUGGESTION";
@@ -42265,9 +41371,9 @@ pub const IDS_WEBUI_OMNIBOX_COMPOSE_ASK_ABOUT_THIS_PAGE: &CStr =
 pub const IDS_WEBUI_OMNIBOX_COMPOSE_ASK_ABOUT_THIS_PAGE_ARIA_LABEL: &CStr =
     c"IDS_WEBUI_OMNIBOX_COMPOSE_ASK_ABOUT_THIS_PAGE_ARIA_LABEL";
 
-/// `"IDS_WEBUI_OMNIBOX_COMPOSE_ASK_ABOUT_YOUR_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_WEBUI_OMNIBOX_COMPOSE_ASK_ABOUT_YOUR_TABS: &CStr =
-    c"IDS_WEBUI_OMNIBOX_COMPOSE_ASK_ABOUT_YOUR_TABS";
+/// `"IDS_OMNIBOX_ASKG_LENS_ICON_IPH_ACCESSIBLE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OMNIBOX_ASKG_LENS_ICON_IPH_ACCESSIBLE_TEXT: &CStr =
+    c"IDS_OMNIBOX_ASKG_LENS_ICON_IPH_ACCESSIBLE_TEXT";
 
 /// `"IDS_OMNIBOX_EVERYWHERE_STATUS_ICON_MENU_CUSTOMIZE_KEYBOARD_SHORTCUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_EVERYWHERE_STATUS_ICON_MENU_CUSTOMIZE_KEYBOARD_SHORTCUT: &CStr =
@@ -42296,62 +41402,31 @@ pub const IDS_OMNIBOX_EVERYWHERE_CONTEXT_MENU_CLOSE: &CStr =
 pub const IDS_OMNIBOX_EVERYWHERE_CONTEXT_MENU_MINIMIZE: &CStr =
     c"IDS_OMNIBOX_EVERYWHERE_CONTEXT_MENU_MINIMIZE";
 
-/// `"IDS_CONTEXTUAL_SEARCH_SEARCH_WITH_GOOGLE_LENS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXTUAL_SEARCH_SEARCH_WITH_GOOGLE_LENS: &CStr =
-    c"IDS_CONTEXTUAL_SEARCH_SEARCH_WITH_GOOGLE_LENS";
+/// `"IDS_OMNIBOX_EVERYWHERE_SWITCH_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OMNIBOX_EVERYWHERE_SWITCH_PROFILE: &CStr = c"IDS_OMNIBOX_EVERYWHERE_SWITCH_PROFILE";
 
-/// `"IDS_CONTEXTUAL_SEARCH_SEARCH_THIS_PAGE_WITH_GOOGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXTUAL_SEARCH_SEARCH_THIS_PAGE_WITH_GOOGLE: &CStr =
-    c"IDS_CONTEXTUAL_SEARCH_SEARCH_THIS_PAGE_WITH_GOOGLE";
+/// `"IDS_OMNIBOX_EVERYWHERE_PLACEHOLDER_LENS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OMNIBOX_EVERYWHERE_PLACEHOLDER_LENS: &CStr =
+    c"IDS_OMNIBOX_EVERYWHERE_PLACEHOLDER_LENS";
+
+/// `"IDS_OMNIBOX_EVERYWHERE_PLACEHOLDER_FILE_OR_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OMNIBOX_EVERYWHERE_PLACEHOLDER_FILE_OR_IMAGE: &CStr =
+    c"IDS_OMNIBOX_EVERYWHERE_PLACEHOLDER_FILE_OR_IMAGE";
+
+/// `"IDS_OMNIBOX_EVERYWHERE_PLACEHOLDER_DRAG_AND_DROP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OMNIBOX_EVERYWHERE_PLACEHOLDER_DRAG_AND_DROP: &CStr =
+    c"IDS_OMNIBOX_EVERYWHERE_PLACEHOLDER_DRAG_AND_DROP";
 
 /// `"IDS_CONTEXTUAL_SEARCH_SEARCH_WITH_GOOGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTEXTUAL_SEARCH_SEARCH_WITH_GOOGLE: &CStr =
     c"IDS_CONTEXTUAL_SEARCH_SEARCH_WITH_GOOGLE";
 
-/// `"IDS_CONTEXTUAL_SEARCH_SEARCH_THIS_IMAGE_WITH_GOOGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXTUAL_SEARCH_SEARCH_THIS_IMAGE_WITH_GOOGLE: &CStr =
-    c"IDS_CONTEXTUAL_SEARCH_SEARCH_THIS_IMAGE_WITH_GOOGLE";
-
-/// `"IDS_CONTEXTUAL_SEARCH_SEARCH_GOOGLE_FOR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXTUAL_SEARCH_SEARCH_GOOGLE_FOR: &CStr =
-    c"IDS_CONTEXTUAL_SEARCH_SEARCH_GOOGLE_FOR";
-
-/// `"IDS_CONTEXTUAL_SEARCH_SEARCH_FOR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXTUAL_SEARCH_SEARCH_FOR: &CStr = c"IDS_CONTEXTUAL_SEARCH_SEARCH_FOR";
-
 /// `"IDS_CONTEXTUAL_SEARCH_ASK_GOOGLE_ABOUT_THIS_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CONTEXTUAL_SEARCH_ASK_GOOGLE_ABOUT_THIS_PAGE: &CStr =
     c"IDS_CONTEXTUAL_SEARCH_ASK_GOOGLE_ABOUT_THIS_PAGE";
 
-/// `"IDS_CONTEXTUAL_SEARCH_ASK_ABOUT_THIS_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXTUAL_SEARCH_ASK_ABOUT_THIS_PAGE: &CStr =
-    c"IDS_CONTEXTUAL_SEARCH_ASK_ABOUT_THIS_PAGE";
-
-/// `"IDS_CONTEXTUAL_SEARCH_ASK_GOOGLE_ABOUT_THIS_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXTUAL_SEARCH_ASK_GOOGLE_ABOUT_THIS_IMAGE: &CStr =
-    c"IDS_CONTEXTUAL_SEARCH_ASK_GOOGLE_ABOUT_THIS_IMAGE";
-
-/// `"IDS_CONTEXTUAL_SEARCH_ASK_ABOUT_THIS_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXTUAL_SEARCH_ASK_ABOUT_THIS_IMAGE: &CStr =
-    c"IDS_CONTEXTUAL_SEARCH_ASK_ABOUT_THIS_IMAGE";
-
-/// `"IDS_CONTEXTUAL_SEARCH_ASK_GOOGLE_ABOUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXTUAL_SEARCH_ASK_GOOGLE_ABOUT: &CStr = c"IDS_CONTEXTUAL_SEARCH_ASK_GOOGLE_ABOUT";
-
-/// `"IDS_CONTEXTUAL_SEARCH_ASK_ABOUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXTUAL_SEARCH_ASK_ABOUT: &CStr = c"IDS_CONTEXTUAL_SEARCH_ASK_ABOUT";
-
-/// `"IDS_NTP_DRIVE_CONNECT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_DRIVE_CONNECT_TITLE: &CStr = c"IDS_NTP_DRIVE_CONNECT_TITLE";
-
-/// `"IDS_NTP_DRIVE_DISCLAIMER_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_DRIVE_DISCLAIMER_BODY: &CStr = c"IDS_NTP_DRIVE_DISCLAIMER_BODY";
-
-/// `"IDS_NTP_DRIVE_DISCLAIMER_CANCEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_DRIVE_DISCLAIMER_CANCEL: &CStr = c"IDS_NTP_DRIVE_DISCLAIMER_CANCEL";
-
-/// `"IDS_NTP_DRIVE_DISCLAIMER_CONNECT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_DRIVE_DISCLAIMER_CONNECT: &CStr = c"IDS_NTP_DRIVE_DISCLAIMER_CONNECT";
+/// `"IDS_ASK_GOOGLE_ABOUT_THIS_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ASK_GOOGLE_ABOUT_THIS_PAGE: &CStr = c"IDS_ASK_GOOGLE_ABOUT_THIS_PAGE";
 
 /// `"IDS_NTP_DRIVE_DISCLAIMER_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_DRIVE_DISCLAIMER_ERROR: &CStr = c"IDS_NTP_DRIVE_DISCLAIMER_ERROR";
@@ -42361,9 +41436,6 @@ pub const IDS_NTP_DRIVE_DISCLAIMER_TRY_AGAIN: &CStr = c"IDS_NTP_DRIVE_DISCLAIMER
 
 /// `"IDS_GOOGLE_SEARCH_BOX_EMPTY_HINT_MD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GOOGLE_SEARCH_BOX_EMPTY_HINT_MD: &CStr = c"IDS_GOOGLE_SEARCH_BOX_EMPTY_HINT_MD";
-
-/// `"IDS_GOOGLE_SEARCH_BOX_EMPTY_HINT_SHORT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GOOGLE_SEARCH_BOX_EMPTY_HINT_SHORT: &CStr = c"IDS_GOOGLE_SEARCH_BOX_EMPTY_HINT_SHORT";
 
 /// `"IDS_GOOGLE_SEARCH_BOX_EMPTY_HINT_MULTIMODAL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GOOGLE_SEARCH_BOX_EMPTY_HINT_MULTIMODAL: &CStr =
@@ -42436,38 +41508,6 @@ pub const IDS_NTP_SEARCH_BOX_PLACEHOLDER_ASK_OR_TYPE: &CStr =
 pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_ASK_GOOGLE: &CStr =
     c"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_ASK_GOOGLE";
 
-/// `"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_PLAN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_PLAN: &CStr =
-    c"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_PLAN";
-
-/// `"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_COMPARE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_COMPARE: &CStr =
-    c"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_COMPARE";
-
-/// `"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_RESEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_RESEARCH: &CStr =
-    c"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_RESEARCH";
-
-/// `"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_TEACH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_TEACH: &CStr =
-    c"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_TEACH";
-
-/// `"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_WRITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_WRITE: &CStr =
-    c"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_WRITE";
-
-/// `"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_TAB: &CStr =
-    c"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_TAB";
-
-/// `"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_IMAGE: &CStr =
-    c"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_IMAGE";
-
-/// `"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_CANVAS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_CANVAS: &CStr =
-    c"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_CANVAS";
-
 /// `"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_RESEARCH_TOPIC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_RESEARCH_TOPIC: &CStr =
     c"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_RESEARCH_TOPIC";
@@ -42480,17 +41520,9 @@ pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_LEARN_SKILL: &CStr =
 pub const IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_GET_ADVICE: &CStr =
     c"IDS_NTP_SEARCH_BOX_DYNAMIC_PLACEHOLDER_GET_ADVICE";
 
-/// `"IDS_NTP_CUSTOM_LINKS_ADD_SHORTCUT_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOM_LINKS_ADD_SHORTCUT_TOOLTIP: &CStr =
-    c"IDS_NTP_CUSTOM_LINKS_ADD_SHORTCUT_TOOLTIP";
-
 /// `"IDS_NTP_CUSTOM_LINKS_ADD_SHORTCUT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOM_LINKS_ADD_SHORTCUT_TITLE: &CStr =
     c"IDS_NTP_CUSTOM_LINKS_ADD_SHORTCUT_TITLE";
-
-/// `"IDS_NTP_CUSTOM_LINKS_EDIT_SHORTCUT_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOM_LINKS_EDIT_SHORTCUT_TOOLTIP: &CStr =
-    c"IDS_NTP_CUSTOM_LINKS_EDIT_SHORTCUT_TOOLTIP";
 
 /// `"IDS_NTP_CUSTOM_LINKS_EDIT_SHORTCUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOM_LINKS_EDIT_SHORTCUT: &CStr = c"IDS_NTP_CUSTOM_LINKS_EDIT_SHORTCUT";
@@ -42517,6 +41549,18 @@ pub const IDS_NTP_CUSTOM_LINKS_URL: &CStr = c"IDS_NTP_CUSTOM_LINKS_URL";
 /// `"IDS_NTP_CUSTOM_LINKS_REMOVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOM_LINKS_REMOVE: &CStr = c"IDS_NTP_CUSTOM_LINKS_REMOVE";
 
+/// `"IDS_NTP_CUSTOM_LINKS_REARRANGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_CUSTOM_LINKS_REARRANGE: &CStr = c"IDS_NTP_CUSTOM_LINKS_REARRANGE";
+
+/// `"IDS_NTP_CUSTOM_LINKS_REARRANGE_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_CUSTOM_LINKS_REARRANGE_TOOLTIP: &CStr = c"IDS_NTP_CUSTOM_LINKS_REARRANGE_TOOLTIP";
+
+/// `"IDS_NTP_SHORTCUT_REORDER_A11Y"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_SHORTCUT_REORDER_A11Y: &CStr = c"IDS_NTP_SHORTCUT_REORDER_A11Y";
+
+/// `"IDS_NTP_SHORTCUT_MOVED_A11Y"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_SHORTCUT_MOVED_A11Y: &CStr = c"IDS_NTP_SHORTCUT_MOVED_A11Y";
+
 /// `"IDS_NTP_MOST_VISITED_SITES_REMOVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MOST_VISITED_SITES_REMOVE: &CStr = c"IDS_NTP_MOST_VISITED_SITES_REMOVE";
 
@@ -42537,9 +41581,6 @@ pub const IDS_NTP_CUSTOM_LINKS_CANT_CREATE: &CStr = c"IDS_NTP_CUSTOM_LINKS_CANT_
 
 /// `"IDS_NTP_CUSTOM_LINKS_CANT_EDIT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOM_LINKS_CANT_EDIT: &CStr = c"IDS_NTP_CUSTOM_LINKS_CANT_EDIT";
-
-/// `"IDS_NTP_CUSTOM_LINKS_CANT_REMOVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOM_LINKS_CANT_REMOVE: &CStr = c"IDS_NTP_CUSTOM_LINKS_CANT_REMOVE";
 
 /// `"IDS_NTP_CUSTOM_LINKS_HELP_PIN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOM_LINKS_HELP_PIN: &CStr = c"IDS_NTP_CUSTOM_LINKS_HELP_PIN";
@@ -42566,36 +41607,8 @@ pub const IDS_NTP_CONFIRM_MSG_RESTORE_ENTERPRISE_DEFAULTS: &CStr =
 /// `"IDS_NTP_CUSTOM_BG_UPLOAD_AN_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOM_BG_UPLOAD_AN_IMAGE: &CStr = c"IDS_NTP_CUSTOM_BG_UPLOAD_AN_IMAGE";
 
-/// `"IDS_NTP_CUSTOM_BG_SELECT_A_COLLECTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOM_BG_SELECT_A_COLLECTION: &CStr = c"IDS_NTP_CUSTOM_BG_SELECT_A_COLLECTION";
-
 /// `"IDS_NTP_CUSTOM_BG_DAILY_REFRESH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOM_BG_DAILY_REFRESH: &CStr = c"IDS_NTP_CUSTOM_BG_DAILY_REFRESH";
-
-/// `"IDS_NTP_CUSTOM_BG_RESTORE_DEFAULT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOM_BG_RESTORE_DEFAULT: &CStr = c"IDS_NTP_CUSTOM_BG_RESTORE_DEFAULT";
-
-/// `"IDS_NTP_CUSTOM_BG_CANCEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOM_BG_CANCEL: &CStr = c"IDS_NTP_CUSTOM_BG_CANCEL";
-
-/// `"IDS_NTP_CONNECTION_ERROR_NO_PERIOD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CONNECTION_ERROR_NO_PERIOD: &CStr = c"IDS_NTP_CONNECTION_ERROR_NO_PERIOD";
-
-/// `"IDS_NTP_CONNECTION_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CONNECTION_ERROR: &CStr = c"IDS_NTP_CONNECTION_ERROR";
-
-/// `"IDS_NTP_ERROR_MORE_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_ERROR_MORE_INFO: &CStr = c"IDS_NTP_ERROR_MORE_INFO";
-
-/// `"IDS_NTP_CUSTOM_BG_BACKGROUNDS_UNAVAILABLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOM_BG_BACKGROUNDS_UNAVAILABLE: &CStr =
-    c"IDS_NTP_CUSTOM_BG_BACKGROUNDS_UNAVAILABLE";
-
-/// `"IDS_NTP_CUSTOM_BG_BACK_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOM_BG_BACK_LABEL: &CStr = c"IDS_NTP_CUSTOM_BG_BACK_LABEL";
-
-/// `"IDS_NTP_CUSTOM_BG_IMAGE_SELECTED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOM_BG_IMAGE_SELECTED: &CStr = c"IDS_NTP_CUSTOM_BG_IMAGE_SELECTED";
 
 /// `"IDS_NTP_CUSTOM_BG_CUSTOMIZE_NTP_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOM_BG_CUSTOMIZE_NTP_LABEL: &CStr = c"IDS_NTP_CUSTOM_BG_CUSTOMIZE_NTP_LABEL";
@@ -42610,15 +41623,8 @@ pub const IDS_NTP_CLOSE: &CStr = c"IDS_NTP_CLOSE";
 /// `"IDS_NTP_DISMISS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_DISMISS: &CStr = c"IDS_NTP_DISMISS";
 
-/// `"IDS_NTP_DISMISS_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_DISMISS_PROMO: &CStr = c"IDS_NTP_DISMISS_PROMO";
-
 /// `"IDS_NTP_DOODLE_SHARE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_DOODLE_SHARE_LABEL: &CStr = c"IDS_NTP_DOODLE_SHARE_LABEL";
-
-/// `"IDS_NTP_DOODLE_SHARE_DIALOG_CLOSE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_DOODLE_SHARE_DIALOG_CLOSE_LABEL: &CStr =
-    c"IDS_NTP_DOODLE_SHARE_DIALOG_CLOSE_LABEL";
 
 /// `"IDS_NTP_DOODLE_SHARE_DIALOG_FACEBOOK_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_DOODLE_SHARE_DIALOG_FACEBOOK_LABEL: &CStr =
@@ -42666,9 +41672,6 @@ pub const IDS_NTP_CUSTOMIZE_CHROME_CHANGE_THEME_LABEL: &CStr =
 /// `"IDS_NTP_CUSTOMIZE_FOOTER_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOMIZE_FOOTER_HEADER: &CStr = c"IDS_NTP_CUSTOMIZE_FOOTER_HEADER";
 
-/// `"IDS_NTP_CUSTOMIZE_TOOLS_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOMIZE_TOOLS_HEADER: &CStr = c"IDS_NTP_CUSTOMIZE_TOOLS_HEADER";
-
 /// `"IDS_NTP_MANAGED_BY_SEARCH_ENGINE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MANAGED_BY_SEARCH_ENGINE: &CStr = c"IDS_NTP_MANAGED_BY_SEARCH_ENGINE";
 
@@ -42711,13 +41714,6 @@ pub const IDS_NTP_CUSTOMIZE_SHOW_CARDS_LABEL: &CStr = c"IDS_NTP_CUSTOMIZE_SHOW_C
 
 /// `"IDS_NTP_CUSTOMIZE_SHOW_FOOTER_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOMIZE_SHOW_FOOTER_LABEL: &CStr = c"IDS_NTP_CUSTOMIZE_SHOW_FOOTER_LABEL";
-
-/// `"IDS_NTP_CUSTOMIZE_SHOW_CHIPS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOMIZE_SHOW_CHIPS_LABEL: &CStr = c"IDS_NTP_CUSTOMIZE_SHOW_CHIPS_LABEL";
-
-/// `"IDS_NTP_CUSTOMIZE_SHOW_SUGGESTIONS_CHIPS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOMIZE_SHOW_SUGGESTIONS_CHIPS_LABEL: &CStr =
-    c"IDS_NTP_CUSTOMIZE_SHOW_SUGGESTIONS_CHIPS_LABEL";
 
 /// `"IDS_NTP_CUSTOMIZE_SHOW_SHORTCUTS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOMIZE_SHOW_SHORTCUTS_LABEL: &CStr = c"IDS_NTP_CUSTOMIZE_SHOW_SHORTCUTS_LABEL";
@@ -42914,8 +41910,23 @@ pub const IDS_NTP_SHOW_MORE_BUTTON_LABEL: &CStr = c"IDS_NTP_SHOW_MORE_BUTTON_LAB
 /// `"IDS_NTP_SHOW_LESS_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_SHOW_LESS_BUTTON_LABEL: &CStr = c"IDS_NTP_SHOW_LESS_BUTTON_LABEL";
 
+/// `"IDS_NTP_THREADS_GOOGLE_SEARCH_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_THREADS_GOOGLE_SEARCH_LABEL: &CStr = c"IDS_NTP_THREADS_GOOGLE_SEARCH_LABEL";
+
 /// `"IDS_NTP_THREADS_HISTORY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_THREADS_HISTORY_LABEL: &CStr = c"IDS_NTP_THREADS_HISTORY_LABEL";
+
+/// `"IDS_NTP_THREADS_CLOSE_SIDEBAR_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_THREADS_CLOSE_SIDEBAR_LABEL: &CStr = c"IDS_NTP_THREADS_CLOSE_SIDEBAR_LABEL";
+
+/// `"IDS_NTP_THREADS_OFFLINE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_THREADS_OFFLINE_TITLE: &CStr = c"IDS_NTP_THREADS_OFFLINE_TITLE";
+
+/// `"IDS_NTP_THREADS_OFFLINE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_THREADS_OFFLINE_DESCRIPTION: &CStr = c"IDS_NTP_THREADS_OFFLINE_DESCRIPTION";
+
+/// `"IDS_NTP_THREADS_RETRY_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_THREADS_RETRY_LABEL: &CStr = c"IDS_NTP_THREADS_RETRY_LABEL";
 
 /// `"IDS_NTP_THREADS_NEW_SEARCH_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_THREADS_NEW_SEARCH_LABEL: &CStr = c"IDS_NTP_THREADS_NEW_SEARCH_LABEL";
@@ -43526,10 +42537,6 @@ pub const IDS_NTP_CUSTOMIZE_TOOLBAR_RESET_TO_DEFAULT_ANNOUNCEMENT: &CStr =
 pub const IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_NAVIGATION: &CStr =
     c"IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_NAVIGATION";
 
-/// `"IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_SIDE_PANELS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_SIDE_PANELS: &CStr =
-    c"IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_SIDE_PANELS";
-
 /// `"IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_TOOLS_AND_ACTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_TOOLS_AND_ACTIONS: &CStr =
     c"IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_TOOLS_AND_ACTIONS";
@@ -43543,6 +42550,12 @@ pub const IDS_NTP_COMPOSE_ENTRYPOINT: &CStr = c"IDS_NTP_COMPOSE_ENTRYPOINT";
 
 /// `"IDS_NTP_COMPOSE_ENTRYPOINT_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_COMPOSE_ENTRYPOINT_A11Y_LABEL: &CStr = c"IDS_NTP_COMPOSE_ENTRYPOINT_A11Y_LABEL";
+
+/// `"IDS_NTP_COMPOSE_EXIT_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_COMPOSE_EXIT_A11Y_LABEL: &CStr = c"IDS_NTP_COMPOSE_EXIT_A11Y_LABEL";
+
+/// `"IDS_NTP_COMPOSE_SEND_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_COMPOSE_SEND_A11Y_LABEL: &CStr = c"IDS_NTP_COMPOSE_SEND_A11Y_LABEL";
 
 /// `"IDS_NTP_COMPOSE_PLACEHOLDER_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_COMPOSE_PLACEHOLDER_TEXT: &CStr = c"IDS_NTP_COMPOSE_PLACEHOLDER_TEXT";
@@ -43622,18 +42635,9 @@ pub const IDS_NTP_COMPOSE_FILE_UPLOAD_FAILED: &CStr = c"IDS_NTP_COMPOSE_FILE_UPL
 /// `"IDS_NTP_COMPOSE_FILE_UPLOAD_EXPIRED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_COMPOSE_FILE_UPLOAD_EXPIRED: &CStr = c"IDS_NTP_COMPOSE_FILE_UPLOAD_EXPIRED";
 
-/// `"IDS_NTP_COMPOSE_MOST_RECENT_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_COMPOSE_MOST_RECENT_TABS: &CStr = c"IDS_NTP_COMPOSE_MOST_RECENT_TABS";
-
 /// `"IDS_NTP_COMPOSEBOX_TAB_PICKER_ADD_TABS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_COMPOSEBOX_TAB_PICKER_ADD_TABS_TITLE: &CStr =
     c"IDS_NTP_COMPOSEBOX_TAB_PICKER_ADD_TABS_TITLE";
-
-/// `"IDS_NTP_COMPOSEBOX_SHARE_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_COMPOSEBOX_SHARE_TABS: &CStr = c"IDS_NTP_COMPOSEBOX_SHARE_TABS";
-
-/// `"IDS_NTP_COMPOSEBOX_RECENT_TAB_SUFFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_COMPOSEBOX_RECENT_TAB_SUFFIX: &CStr = c"IDS_NTP_COMPOSEBOX_RECENT_TAB_SUFFIX";
 
 /// `"IDS_NTP_COMPOSE_ADD_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_COMPOSE_ADD_IMAGE: &CStr = c"IDS_NTP_COMPOSE_ADD_IMAGE";
@@ -43643,9 +42647,6 @@ pub const IDS_NTP_COMPOSE_ADD_FILE: &CStr = c"IDS_NTP_COMPOSE_ADD_FILE";
 
 /// `"IDS_NTP_COMPOSE_ADD_DRIVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_COMPOSE_ADD_DRIVE: &CStr = c"IDS_NTP_COMPOSE_ADD_DRIVE";
-
-/// `"IDS_NTP_COMPOSE_ADD_CONTEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_COMPOSE_ADD_CONTEXT: &CStr = c"IDS_NTP_COMPOSE_ADD_CONTEXT";
 
 /// `"IDS_NTP_COMPOSE_ADD_CONTEXTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_COMPOSE_ADD_CONTEXTS: &CStr = c"IDS_NTP_COMPOSE_ADD_CONTEXTS";
@@ -43672,9 +42673,6 @@ pub const IDS_NTP_COMPOSE_CREATE_IMAGES: &CStr = c"IDS_NTP_COMPOSE_CREATE_IMAGES
 /// `"IDS_NTP_COMPOSE_CANVAS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_COMPOSE_CANVAS: &CStr = c"IDS_NTP_COMPOSE_CANVAS";
 
-/// `"IDS_NTP_COMPOSE_MODELS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_COMPOSE_MODELS_LABEL: &CStr = c"IDS_NTP_COMPOSE_MODELS_LABEL";
-
 /// `"IDS_NTP_COMPOSE_AUTO_MODEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_COMPOSE_AUTO_MODEL: &CStr = c"IDS_NTP_COMPOSE_AUTO_MODEL";
 
@@ -43683,12 +42681,6 @@ pub const IDS_NTP_COMPOSE_THINKING_3_PRO: &CStr = c"IDS_NTP_COMPOSE_THINKING_3_P
 
 /// `"IDS_COMPOSE_DEEP_SEARCH_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_COMPOSE_DEEP_SEARCH_PLACEHOLDER: &CStr = c"IDS_COMPOSE_DEEP_SEARCH_PLACEHOLDER";
-
-/// `"IDS_COMPOSE_CREATE_IMAGE_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COMPOSE_CREATE_IMAGE_IPH: &CStr = c"IDS_COMPOSE_CREATE_IMAGE_IPH";
-
-/// `"IDS_COMPOSE_DEEP_SEARCH_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COMPOSE_DEEP_SEARCH_IPH: &CStr = c"IDS_COMPOSE_DEEP_SEARCH_IPH";
 
 /// `"IDS_COMPOSE_CREATE_IMAGE_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_COMPOSE_CREATE_IMAGE_PLACEHOLDER: &CStr = c"IDS_COMPOSE_CREATE_IMAGE_PLACEHOLDER";
@@ -43721,39 +42713,12 @@ pub const IDS_COMPOSE_ADD_OPEN_TABS_TO_ASK_ANYTHING: &CStr =
 /// `"IDS_COMPOSE_ADD_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_COMPOSE_ADD_TABS: &CStr = c"IDS_COMPOSE_ADD_TABS";
 
-/// `"IDS_COMPOSE_CURRENT_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COMPOSE_CURRENT_TAB: &CStr = c"IDS_COMPOSE_CURRENT_TAB";
-
-/// `"IDS_COMPOSE_MAX_FILE_UPLOAD_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COMPOSE_MAX_FILE_UPLOAD_ERROR: &CStr = c"IDS_COMPOSE_MAX_FILE_UPLOAD_ERROR";
-
 /// `"IDS_NTP_ACTION_CHIP_TAB_HEADING_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_ACTION_CHIP_TAB_HEADING_1: &CStr = c"IDS_NTP_ACTION_CHIP_TAB_HEADING_1";
-
-/// `"IDS_NTP_ACTION_CHIP_TAB_HEADING_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_ACTION_CHIP_TAB_HEADING_2: &CStr = c"IDS_NTP_ACTION_CHIP_TAB_HEADING_2";
-
-/// `"IDS_NTP_ACTION_CHIP_TAB_BODY_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_ACTION_CHIP_TAB_BODY_1: &CStr = c"IDS_NTP_ACTION_CHIP_TAB_BODY_1";
-
-/// `"IDS_NTP_ACTION_CHIP_TAB_BODY_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_ACTION_CHIP_TAB_BODY_2: &CStr = c"IDS_NTP_ACTION_CHIP_TAB_BODY_2";
-
-/// `"IDS_NTP_ACTION_CHIP_CREATE_IMAGE_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_ACTION_CHIP_CREATE_IMAGE_HEADING: &CStr =
-    c"IDS_NTP_ACTION_CHIP_CREATE_IMAGE_HEADING";
 
 /// `"IDS_NTP_ACTION_CHIP_CREATE_IMAGE_BODY_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_ACTION_CHIP_CREATE_IMAGE_BODY_1: &CStr =
     c"IDS_NTP_ACTION_CHIP_CREATE_IMAGE_BODY_1";
-
-/// `"IDS_NTP_ACTION_CHIP_CREATE_IMAGE_BODY_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_ACTION_CHIP_CREATE_IMAGE_BODY_2: &CStr =
-    c"IDS_NTP_ACTION_CHIP_CREATE_IMAGE_BODY_2";
-
-/// `"IDS_NTP_ACTION_CHIP_DEEP_SEARCH_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_ACTION_CHIP_DEEP_SEARCH_HEADING: &CStr =
-    c"IDS_NTP_ACTION_CHIP_DEEP_SEARCH_HEADING";
 
 /// `"IDS_NTP_ACTION_CHIP_DEEP_SEARCH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_ACTION_CHIP_DEEP_SEARCH_BODY: &CStr = c"IDS_NTP_ACTION_CHIP_DEEP_SEARCH_BODY";
@@ -43770,30 +42735,9 @@ pub const IDS_NTP_ACTION_CHIP_STARTER_HEADING: &CStr = c"IDS_NTP_ACTION_CHIP_STA
 /// `"IDS_NTP_ACTION_CHIP_STARTER_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_ACTION_CHIP_STARTER_BODY: &CStr = c"IDS_NTP_ACTION_CHIP_STARTER_BODY";
 
-/// `"IDS_NTP_ACTION_CHIP_DISABLE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_ACTION_CHIP_DISABLE_TEXT: &CStr = c"IDS_NTP_ACTION_CHIP_DISABLE_TEXT";
-
-/// `"IDS_NTP_ACTION_CHIPS_UNDO_DISABLEMENT_TOAST_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_ACTION_CHIPS_UNDO_DISABLEMENT_TOAST_MESSAGE: &CStr =
-    c"IDS_NTP_ACTION_CHIPS_UNDO_DISABLEMENT_TOAST_MESSAGE";
-
 /// `"IDS_COMPOSE_REMOVE_TOOL_CHIP_A11Y_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_COMPOSE_REMOVE_TOOL_CHIP_A11Y_LABEL: &CStr =
     c"IDS_COMPOSE_REMOVE_TOOL_CHIP_A11Y_LABEL";
-
-/// `"IDS_COMPOSE_ASK_ABOUT_THIS_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COMPOSE_ASK_ABOUT_THIS_TAB: &CStr = c"IDS_COMPOSE_ASK_ABOUT_THIS_TAB";
-
-/// `"IDS_COMPOSE_ASK_ABOUT_THIS_TAB_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COMPOSE_ASK_ABOUT_THIS_TAB_ARIA_LABEL: &CStr =
-    c"IDS_COMPOSE_ASK_ABOUT_THIS_TAB_ARIA_LABEL";
-
-/// `"IDS_COMPOSE_ASK_ABOUT_THIS_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COMPOSE_ASK_ABOUT_THIS_PAGE: &CStr = c"IDS_COMPOSE_ASK_ABOUT_THIS_PAGE";
-
-/// `"IDS_COMPOSE_ASK_ABOUT_THIS_PAGE_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COMPOSE_ASK_ABOUT_THIS_PAGE_ARIA_LABEL: &CStr =
-    c"IDS_COMPOSE_ASK_ABOUT_THIS_PAGE_ARIA_LABEL";
 
 /// `"IDS_NTP_ACTION_CHIP_BRAINSTORM_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_ACTION_CHIP_BRAINSTORM_HEADING: &CStr = c"IDS_NTP_ACTION_CHIP_BRAINSTORM_HEADING";
@@ -43857,33 +42801,6 @@ pub const IDS_NTP_MODULE_HEADER_MORE_ACTIONS_MENU: &CStr =
 
 /// `"IDS_NTP_MODULES_CUSTOMIZE_BUTTON_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MODULES_CUSTOMIZE_BUTTON_TEXT: &CStr = c"IDS_NTP_MODULES_CUSTOMIZE_BUTTON_TEXT";
-
-/// `"IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_TODAY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_TODAY: &CStr =
-    c"IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_TODAY";
-
-/// `"IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_YESTERDAY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_YESTERDAY: &CStr =
-    c"IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_YESTERDAY";
-
-/// `"IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_PAST_WEEK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_PAST_WEEK: &CStr =
-    c"IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_PAST_WEEK";
-
-/// `"IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_PAST_MONTH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_PAST_MONTH: &CStr =
-    c"IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_PAST_MONTH";
-
-/// `"IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_PREVIOUSLY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_PREVIOUSLY: &CStr =
-    c"IDS_NTP_MODULES_STATEFUL_TASKS_VIEWED_PREVIOUSLY";
-
-/// `"IDS_NTP_MODULES_SHOPPING_TASKS_SENTENCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MODULES_SHOPPING_TASKS_SENTENCE: &CStr =
-    c"IDS_NTP_MODULES_SHOPPING_TASKS_SENTENCE";
-
-/// `"IDS_NTP_MODULES_SHOPPING_TASKS_LOWER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MODULES_SHOPPING_TASKS_LOWER: &CStr = c"IDS_NTP_MODULES_SHOPPING_TASKS_LOWER";
 
 /// `"IDS_NTP_MODULES_DRIVE_DISABLE_BUTTON_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MODULES_DRIVE_DISABLE_BUTTON_TEXT: &CStr =
@@ -43992,9 +42909,6 @@ pub const IDS_NTP_MODULES_OUTLOOK_CALENDAR_DISMISS_TOAST_MESSAGE: &CStr =
 /// `"IDS_NTP_MODULES_OUTLOOK_CALENDAR_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MODULES_OUTLOOK_CALENDAR_INFO: &CStr = c"IDS_NTP_MODULES_OUTLOOK_CALENDAR_INFO";
 
-/// `"IDS_NTP_MODULES_CALENDAR_DOUBLE_BOOKED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MODULES_CALENDAR_DOUBLE_BOOKED: &CStr = c"IDS_NTP_MODULES_CALENDAR_DOUBLE_BOOKED";
-
 /// `"IDS_NTP_MODULES_CALENDAR_JOIN_MEETING_BUTTON_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MODULES_CALENDAR_JOIN_MEETING_BUTTON_TEXT: &CStr =
     c"IDS_NTP_MODULES_CALENDAR_JOIN_MEETING_BUTTON_TEXT";
@@ -44033,9 +42947,6 @@ pub const IDS_NTP_MODULES_TASKS_INFO: &CStr = c"IDS_NTP_MODULES_TASKS_INFO";
 pub const IDS_NTP_MODULES_SHOPPING_TASKS_INFO_CLOSE: &CStr =
     c"IDS_NTP_MODULES_SHOPPING_TASKS_INFO_CLOSE";
 
-/// `"IDS_NTP_MODULES_SHOPPING_TASKS_RELATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MODULES_SHOPPING_TASKS_RELATED: &CStr = c"IDS_NTP_MODULES_SHOPPING_TASKS_RELATED";
-
 /// `"IDS_NTP_MODULES_CART_DISCOUNT_CHIP_AMOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MODULES_CART_DISCOUNT_CHIP_AMOUNT: &CStr =
     c"IDS_NTP_MODULES_CART_DISCOUNT_CHIP_AMOUNT";
@@ -44043,9 +42954,6 @@ pub const IDS_NTP_MODULES_CART_DISCOUNT_CHIP_AMOUNT: &CStr =
 /// `"IDS_NTP_MODULES_CART_DISCOUNT_CHIP_UP_TO_AMOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MODULES_CART_DISCOUNT_CHIP_UP_TO_AMOUNT: &CStr =
     c"IDS_NTP_MODULES_CART_DISCOUNT_CHIP_UP_TO_AMOUNT";
-
-/// `"IDS_NTP_MODULES_CUSTOMIZE_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MODULES_CUSTOMIZE_IPH: &CStr = c"IDS_NTP_MODULES_CUSTOMIZE_IPH";
 
 /// `"IDS_NTP_MODULES_HISTORY_CLUSTERS_RESUME_BROWSING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MODULES_HISTORY_CLUSTERS_RESUME_BROWSING: &CStr =
@@ -44117,10 +43025,6 @@ pub const IDS_NTP_MODULES_TAB_RESUMPTION_MULTI_DISMISS: &CStr =
 /// `"IDS_NTP_MODULES_TAB_RESUMPTION_SINGLE_DISMISS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MODULES_TAB_RESUMPTION_SINGLE_DISMISS: &CStr =
     c"IDS_NTP_MODULES_TAB_RESUMPTION_SINGLE_DISMISS";
-
-/// `"IDS_NTP_MODULES_TAB_RESUMPTION_RECENTLY_OPENED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MODULES_TAB_RESUMPTION_RECENTLY_OPENED: &CStr =
-    c"IDS_NTP_MODULES_TAB_RESUMPTION_RECENTLY_OPENED";
 
 /// `"IDS_NTP_MODULES_TAB_RESUMPTION_DEVICE_PREFIX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MODULES_TAB_RESUMPTION_DEVICE_PREFIX: &CStr =
@@ -44199,6 +43103,54 @@ pub const IDS_NTP_MICROSOFT_AUTHENTICATION_SIGN_IN_BUTTON_TEXT: &CStr =
 pub const IDS_NTP_MICROSOFT_AUTHENTICATION_SIDE_PANEL_DESCRIPTION: &CStr =
     c"IDS_NTP_MICROSOFT_AUTHENTICATION_SIDE_PANEL_DESCRIPTION";
 
+/// `"IDS_NTP_MODULES_LAUNCHPAD_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_MODULES_LAUNCHPAD_TITLE: &CStr = c"IDS_NTP_MODULES_LAUNCHPAD_TITLE";
+
+/// `"IDS_NTP_MODULES_LAUNCHPAD_ZERO_STATE_GREETING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_MODULES_LAUNCHPAD_ZERO_STATE_GREETING: &CStr =
+    c"IDS_NTP_MODULES_LAUNCHPAD_ZERO_STATE_GREETING";
+
+/// `"IDS_NTP_PRESET_CHIP_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_PRESET_CHIP_ARIA_LABEL: &CStr = c"IDS_NTP_PRESET_CHIP_ARIA_LABEL";
+
+/// `"IDS_NTP_PRESET_MENU_EDITED_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_PRESET_MENU_EDITED_LABEL: &CStr = c"IDS_NTP_PRESET_MENU_EDITED_LABEL";
+
+/// `"IDS_NTP_PRESET_MENU_MANAGE_ACTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_PRESET_MENU_MANAGE_ACTION: &CStr = c"IDS_NTP_PRESET_MENU_MANAGE_ACTION";
+
+/// `"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_EYEBROW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_WIDGET_PLATFORM_ONBOARDING_EYEBROW: &CStr =
+    c"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_EYEBROW";
+
+/// `"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_WIDGET_PLATFORM_ONBOARDING_TITLE: &CStr =
+    c"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_TITLE";
+
+/// `"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_WIDGET_PLATFORM_ONBOARDING_DESCRIPTION: &CStr =
+    c"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_DESCRIPTION";
+
+/// `"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_TRY_PRESET_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_WIDGET_PLATFORM_ONBOARDING_TRY_PRESET_BUTTON: &CStr =
+    c"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_TRY_PRESET_BUTTON";
+
+/// `"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_DISMISS_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_WIDGET_PLATFORM_ONBOARDING_DISMISS_BUTTON: &CStr =
+    c"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_DISMISS_BUTTON";
+
+/// `"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_KEEP_PRESET_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_WIDGET_PLATFORM_ONBOARDING_KEEP_PRESET_BUTTON: &CStr =
+    c"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_KEEP_PRESET_BUTTON";
+
+/// `"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_SWITCH_BACK_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_WIDGET_PLATFORM_ONBOARDING_SWITCH_BACK_BUTTON: &CStr =
+    c"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_SWITCH_BACK_BUTTON";
+
+/// `"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_CURRENT_PRESET"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_WIDGET_PLATFORM_ONBOARDING_CURRENT_PRESET: &CStr =
+    c"IDS_NTP_WIDGET_PLATFORM_ONBOARDING_CURRENT_PRESET";
+
 /// `"IDS_NTP_MOBILE_PROMO_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MOBILE_PROMO_HEADER: &CStr = c"IDS_NTP_MOBILE_PROMO_HEADER";
 
@@ -44211,15 +43163,6 @@ pub const IDS_NTP_MOBILE_PROMO_QR_CODE_LABEL: &CStr = c"IDS_NTP_MOBILE_PROMO_QR_
 /// `"IDS_NTP_MOST_VISITED_SHORTCUTS_INACTIVITY_REMOVAL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_MOST_VISITED_SHORTCUTS_INACTIVITY_REMOVAL: &CStr =
     c"IDS_NTP_MOST_VISITED_SHORTCUTS_INACTIVITY_REMOVAL";
-
-/// `"IDS_EXTENSIONS_PROMO_PERFORMANCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_PROMO_PERFORMANCE: &CStr = c"IDS_EXTENSIONS_PROMO_PERFORMANCE";
-
-/// `"IDS_EXTENSIONS_PROMO_PRIVACY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_PROMO_PRIVACY: &CStr = c"IDS_EXTENSIONS_PROMO_PRIVACY";
-
-/// `"IDS_EXTENSIONS_PROMO_NEUTRAL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXTENSIONS_PROMO_NEUTRAL: &CStr = c"IDS_EXTENSIONS_PROMO_NEUTRAL";
 
 /// `"IDS_NEW_TAB_FOOTER_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_TAB_FOOTER_NAME: &CStr = c"IDS_NEW_TAB_FOOTER_NAME";
@@ -44237,18 +43180,6 @@ pub const IDS_NEW_TAB_FOOTER_BACKGROUND_ATTRIBUTION_ARIA_DESC: &CStr =
 /// `"IDS_NEW_TAB_FOOTER_BACKGROUND_ATTRIBUTION_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_TAB_FOOTER_BACKGROUND_ATTRIBUTION_TEXT: &CStr =
     c"IDS_NEW_TAB_FOOTER_BACKGROUND_ATTRIBUTION_TEXT";
-
-/// `"IDS_STAR_VIEW_MENU_ADD_BOOKMARK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_STAR_VIEW_MENU_ADD_BOOKMARK: &CStr = c"IDS_STAR_VIEW_MENU_ADD_BOOKMARK";
-
-/// `"IDS_STAR_VIEW_MENU_EDIT_BOOKMARK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_STAR_VIEW_MENU_EDIT_BOOKMARK: &CStr = c"IDS_STAR_VIEW_MENU_EDIT_BOOKMARK";
-
-/// `"IDS_STAR_VIEW_MENU_MOVE_TO_READ_LATER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_STAR_VIEW_MENU_MOVE_TO_READ_LATER: &CStr = c"IDS_STAR_VIEW_MENU_MOVE_TO_READ_LATER";
-
-/// `"IDS_STAR_VIEW_MENU_MARK_AS_READ"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_STAR_VIEW_MENU_MARK_AS_READ: &CStr = c"IDS_STAR_VIEW_MENU_MARK_AS_READ";
 
 /// `"IDS_READ_LATER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READ_LATER_TITLE: &CStr = c"IDS_READ_LATER_TITLE";
@@ -44289,14 +43220,8 @@ pub const IDS_READ_LATER_MENU_EMPTY_STATE_SUBHEADER: &CStr =
 /// `"IDS_READ_LATER_ADD_CURRENT_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READ_LATER_ADD_CURRENT_TAB: &CStr = c"IDS_READ_LATER_ADD_CURRENT_TAB";
 
-/// `"IDS_READ_LATER_CANT_ADD_CURRENT_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_READ_LATER_CANT_ADD_CURRENT_TAB: &CStr = c"IDS_READ_LATER_CANT_ADD_CURRENT_TAB";
-
 /// `"IDS_READ_LATER_MARK_CURRENT_TAB_READ"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READ_LATER_MARK_CURRENT_TAB_READ: &CStr = c"IDS_READ_LATER_MARK_CURRENT_TAB_READ";
-
-/// `"IDS_READ_LATER_REMOVE_CURRENT_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_READ_LATER_REMOVE_CURRENT_TAB: &CStr = c"IDS_READ_LATER_REMOVE_CURRENT_TAB";
 
 /// `"IDS_READ_LATER_CONTEXT_MENU_MARK_AS_UNREAD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READ_LATER_CONTEXT_MENU_MARK_AS_UNREAD: &CStr =
@@ -44335,31 +43260,8 @@ pub const IDS_SIDE_PANEL_RESIZE_LEFT_SIDE_ACCESSIBLE_ALERT: &CStr =
 pub const IDS_SIDE_PANEL_RESIZE_RIGHT_SIDE_ACCESSIBLE_ALERT: &CStr =
     c"IDS_SIDE_PANEL_RESIZE_RIGHT_SIDE_ACCESSIBLE_ALERT";
 
-/// `"IDS_ACCNAME_SIDE_PANEL_SELECTOR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ACCNAME_SIDE_PANEL_SELECTOR: &CStr = c"IDS_ACCNAME_SIDE_PANEL_SELECTOR";
-
-/// `"IDS_ACCNAME_SIDE_PANEL_COMPANION_SHOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ACCNAME_SIDE_PANEL_COMPANION_SHOW: &CStr = c"IDS_ACCNAME_SIDE_PANEL_COMPANION_SHOW";
-
-/// `"IDS_ACCNAME_SIDE_PANEL_COMPANION_HIDE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ACCNAME_SIDE_PANEL_COMPANION_HIDE: &CStr = c"IDS_ACCNAME_SIDE_PANEL_COMPANION_HIDE";
-
 /// `"IDS_SIDE_PANEL_COMPANION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SIDE_PANEL_COMPANION_TITLE: &CStr = c"IDS_SIDE_PANEL_COMPANION_TITLE";
-
-/// `"IDS_SIDE_PANEL_COMPANION_TOOLBAR_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIDE_PANEL_COMPANION_TOOLBAR_TOOLTIP: &CStr =
-    c"IDS_SIDE_PANEL_COMPANION_TOOLBAR_TOOLTIP";
-
-/// `"IDS_SIDE_PANEL_COMPANION_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIDE_PANEL_COMPANION_PROMO: &CStr = c"IDS_SIDE_PANEL_COMPANION_PROMO";
-
-/// `"IDS_SIDE_PANEL_COMPANION_PROMO_PINNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIDE_PANEL_COMPANION_PROMO_PINNING: &CStr = c"IDS_SIDE_PANEL_COMPANION_PROMO_PINNING";
-
-/// `"IDS_SIDE_PANEL_COMPANION_PROMO_SCREEN_READER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIDE_PANEL_COMPANION_PROMO_SCREEN_READER: &CStr =
-    c"IDS_SIDE_PANEL_COMPANION_PROMO_SCREEN_READER";
 
 /// `"IDS_SIDE_PANEL_COMPANION_ERROR_PAGE_FIRST_LINE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SIDE_PANEL_COMPANION_ERROR_PAGE_FIRST_LINE: &CStr =
@@ -44650,6 +43552,10 @@ pub const IDS_READING_MODE_NOT_SELECTABLE_HEADER: &CStr = c"IDS_READING_MODE_NOT
 /// `"IDS_READING_MODE_EMPTY_STATE_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_EMPTY_STATE_HEADER: &CStr = c"IDS_READING_MODE_EMPTY_STATE_HEADER";
 
+/// `"IDS_READING_MODE_EMPTY_STATE_TRANSLATION_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_EMPTY_STATE_TRANSLATION_HEADER: &CStr =
+    c"IDS_READING_MODE_EMPTY_STATE_TRANSLATION_HEADER";
+
 /// `"IDS_READING_MODE_EMPTY_STATE_SUBHEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_EMPTY_STATE_SUBHEADER: &CStr = c"IDS_READING_MODE_EMPTY_STATE_SUBHEADER";
 
@@ -44808,6 +43714,9 @@ pub const IDS_READING_MODE_SENTENCE_HIGHLIGHT_LABEL: &CStr =
 /// `"IDS_READING_MODE_OFF_HIGHLIGHT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_OFF_HIGHLIGHT_LABEL: &CStr = c"IDS_READING_MODE_OFF_HIGHLIGHT_LABEL";
 
+/// `"IDS_READING_MODE_FEEDBACK_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_FEEDBACK_PLACEHOLDER: &CStr = c"IDS_READING_MODE_FEEDBACK_PLACEHOLDER";
+
 /// `"IDS_READING_MODE_LINE_FOCUS_WINDOW_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_LINE_FOCUS_WINDOW_HEADING: &CStr =
     c"IDS_READING_MODE_LINE_FOCUS_WINDOW_HEADING";
@@ -44919,6 +43828,53 @@ pub const IDS_READING_MODE_AI_PLAYBACK_TURN_ON: &CStr = c"IDS_READING_MODE_AI_PL
 /// `"IDS_READING_MODE_AI_PLAYBACK_TURN_OFF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_AI_PLAYBACK_TURN_OFF: &CStr = c"IDS_READING_MODE_AI_PLAYBACK_TURN_OFF";
 
+/// `"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_DIALOG_TITLE: &CStr =
+    c"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_DIALOG_TITLE";
+
+/// `"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_DIALOG_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_DIALOG_SUBTITLE: &CStr =
+    c"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_DIALOG_SUBTITLE";
+
+/// `"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_SUBMIT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_SUBMIT: &CStr =
+    c"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_SUBMIT";
+
+/// `"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_NOT_FACTUALLY_CORRECT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_NOT_FACTUALLY_CORRECT: &CStr =
+    c"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_NOT_FACTUALLY_CORRECT";
+
+/// `"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_BAD_VOICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_BAD_VOICE: &CStr =
+    c"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_BAD_VOICE";
+
+/// `"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_NOT_ENGAGING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_NOT_ENGAGING: &CStr =
+    c"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_NOT_ENGAGING";
+
+/// `"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_OFFENSIVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_OFFENSIVE: &CStr =
+    c"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_OFFENSIVE";
+
+/// `"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_TECHNICAL_ISSUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_TECHNICAL_ISSUE: &CStr =
+    c"IDS_READING_MODE_AI_PLAYBACK_FEEDBACK_REASON_TECHNICAL_ISSUE";
+
+/// `"IDS_READING_MODE_AI_PLAYBACK_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_IPH_BODY: &CStr = c"IDS_READING_MODE_AI_PLAYBACK_IPH_BODY";
+
+/// `"IDS_READING_MODE_AI_PLAYBACK_IPH_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_IPH_SCREENREADER: &CStr =
+    c"IDS_READING_MODE_AI_PLAYBACK_IPH_SCREENREADER";
+
+/// `"IDS_READING_MODE_AI_PLAYBACK_SETTINGS_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_SETTINGS_IPH_BODY: &CStr =
+    c"IDS_READING_MODE_AI_PLAYBACK_SETTINGS_IPH_BODY";
+
+/// `"IDS_READING_MODE_AI_PLAYBACK_SETTINGS_IPH_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_AI_PLAYBACK_SETTINGS_IPH_SCREENREADER: &CStr =
+    c"IDS_READING_MODE_AI_PLAYBACK_SETTINGS_IPH_SCREENREADER";
+
 /// `"IDS_READING_MODE_PLAY_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_PLAY_DESCRIPTION: &CStr = c"IDS_READING_MODE_PLAY_DESCRIPTION";
 
@@ -44930,6 +43886,9 @@ pub const IDS_READING_MODE_PLAY_TOOLTIP: &CStr = c"IDS_READING_MODE_PLAY_TOOLTIP
 
 /// `"IDS_READING_MODE_PREVIEW_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_PREVIEW_TOOLTIP: &CStr = c"IDS_READING_MODE_PREVIEW_TOOLTIP";
+
+/// `"IDS_READING_MODE_PREVIEW_VOICE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_PREVIEW_VOICE_LABEL: &CStr = c"IDS_READING_MODE_PREVIEW_VOICE_LABEL";
 
 /// `"IDS_READING_MODE_PAUSE_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_PAUSE_TOOLTIP: &CStr = c"IDS_READING_MODE_PAUSE_TOOLTIP";
@@ -44945,14 +43904,14 @@ pub const IDS_READING_MODE_NAVIGATE_PREVIOUS_SENTENCE: &CStr =
 pub const IDS_READING_MODE_NAVIGATE_NEXT_SENTENCE: &CStr =
     c"IDS_READING_MODE_NAVIGATE_NEXT_SENTENCE";
 
-/// `"IDS_READING_MODE_MORE_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_READING_MODE_MORE_OPTIONS: &CStr = c"IDS_READING_MODE_MORE_OPTIONS";
-
 /// `"IDS_READING_MODE_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_SETTINGS: &CStr = c"IDS_READING_MODE_SETTINGS";
 
 /// `"IDS_READING_MODE_TRANSLATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_TRANSLATE: &CStr = c"IDS_READING_MODE_TRANSLATE";
+
+/// `"IDS_READING_MODE_SEND_FEEDBACK_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_SEND_FEEDBACK_LABEL: &CStr = c"IDS_READING_MODE_SEND_FEEDBACK_LABEL";
 
 /// `"IDS_READING_MODE_VOICE_SPEED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_VOICE_SPEED: &CStr = c"IDS_READING_MODE_VOICE_SPEED";
@@ -45060,12 +44019,9 @@ pub const IDS_READING_MODE_VOICE_DOWNLOADED_MESSAGE: &CStr =
 /// `"IDS_READING_MODE_ACCENT_MENU_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_ACCENT_MENU_LABEL: &CStr = c"IDS_READING_MODE_ACCENT_MENU_LABEL";
 
-/// `"IDS_READING_MODE_SIDE_PANEL_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_READING_MODE_SIDE_PANEL_PROMO: &CStr = c"IDS_READING_MODE_SIDE_PANEL_PROMO";
-
-/// `"IDS_READING_MODE_SIDE_PANEL_PROMO_PINNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_READING_MODE_SIDE_PANEL_PROMO_PINNING: &CStr =
-    c"IDS_READING_MODE_SIDE_PANEL_PROMO_PINNING";
+/// `"IDS_READING_MODE_MENU_ITEM_OPENS_DIALOG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_READING_MODE_MENU_ITEM_OPENS_DIALOG: &CStr =
+    c"IDS_READING_MODE_MENU_ITEM_OPENS_DIALOG";
 
 /// `"IDS_READING_MODE_OMNIBOX_ENTRY_POINT_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_MODE_OMNIBOX_ENTRY_POINT_PROMO: &CStr =
@@ -45121,9 +44077,6 @@ pub const IDS_READING_MODE_LINE_FOCUS_IPH_BODY: &CStr = c"IDS_READING_MODE_LINE_
 pub const IDS_READING_MODE_LINE_FOCUS_IPH_SCREENREADER: &CStr =
     c"IDS_READING_MODE_LINE_FOCUS_IPH_SCREENREADER";
 
-/// `"IDS_GOOGLE_LENS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GOOGLE_LENS_TITLE: &CStr = c"IDS_GOOGLE_LENS_TITLE";
-
 /// `"IDS_LENS_DEFAULT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_LENS_DEFAULT_TITLE: &CStr = c"IDS_LENS_DEFAULT_TITLE";
 
@@ -45131,18 +44084,15 @@ pub const IDS_LENS_DEFAULT_TITLE: &CStr = c"IDS_LENS_DEFAULT_TITLE";
 pub const IDS_LENS_COBROWSE_CURRENT_TAB_IPH_DESCRIPTION: &CStr =
     c"IDS_LENS_COBROWSE_CURRENT_TAB_IPH_DESCRIPTION";
 
+/// `"IDS_LENS_SELECTION_SUGGESTION_DEFAULT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_LENS_SELECTION_SUGGESTION_DEFAULT_LABEL: &CStr =
+    c"IDS_LENS_SELECTION_SUGGESTION_DEFAULT_LABEL";
+
 /// `"IDS_TOOLTIP_BACK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TOOLTIP_BACK: &CStr = c"IDS_TOOLTIP_BACK";
 
 /// `"IDS_ACCDESCRIPTION_BACK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCDESCRIPTION_BACK: &CStr = c"IDS_ACCDESCRIPTION_BACK";
-
-/// `"IDS_TOOLTIP_CHROMELABS_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLTIP_CHROMELABS_BUTTON: &CStr = c"IDS_TOOLTIP_CHROMELABS_BUTTON";
-
-/// `"IDS_TOOLTIP_LEFT_ALIGNED_SIDE_PANEL_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLTIP_LEFT_ALIGNED_SIDE_PANEL_BUTTON: &CStr =
-    c"IDS_TOOLTIP_LEFT_ALIGNED_SIDE_PANEL_BUTTON";
 
 /// `"IDS_TOOLTIP_CHROMELABS_COMBOBOX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TOOLTIP_CHROMELABS_COMBOBOX: &CStr = c"IDS_TOOLTIP_CHROMELABS_COMBOBOX";
@@ -45199,30 +44149,14 @@ pub const IDS_ACC_NAME_EXTENSIONS_BUTTON_ALL_EXTENSIONS_BLOCKED: &CStr =
 pub const IDS_ACC_NAME_EXTENSIONS_BUTTON_ANY_EXTENSION_HAS_ACCESS: &CStr =
     c"IDS_ACC_NAME_EXTENSIONS_BUTTON_ANY_EXTENSION_HAS_ACCESS";
 
-/// `"IDS_TOOLTIP_EXTENSIONS_SITE_ACCESS_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLTIP_EXTENSIONS_SITE_ACCESS_BUTTON: &CStr =
-    c"IDS_TOOLTIP_EXTENSIONS_SITE_ACCESS_BUTTON";
-
 /// `"IDS_TOOLTIP_SIDE_PANEL_SHOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TOOLTIP_SIDE_PANEL_SHOW: &CStr = c"IDS_TOOLTIP_SIDE_PANEL_SHOW";
-
-/// `"IDS_TOOLTIP_SIDE_PANEL_HIDE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLTIP_SIDE_PANEL_HIDE: &CStr = c"IDS_TOOLTIP_SIDE_PANEL_HIDE";
-
-/// `"IDS_TOOLTIP_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLTIP_SIDE_PANEL: &CStr = c"IDS_TOOLTIP_SIDE_PANEL";
 
 /// `"IDS_TOOLTIP_LOCATION_ICON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TOOLTIP_LOCATION_ICON: &CStr = c"IDS_TOOLTIP_LOCATION_ICON";
 
 /// `"IDS_TOOLTIP_NEW_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TOOLTIP_NEW_TAB: &CStr = c"IDS_TOOLTIP_NEW_TAB";
-
-/// `"IDS_TOOLTIP_TAB_SCROLL_LEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLTIP_TAB_SCROLL_LEADING: &CStr = c"IDS_TOOLTIP_TAB_SCROLL_LEADING";
-
-/// `"IDS_TOOLTIP_TAB_SCROLL_TRAILING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLTIP_TAB_SCROLL_TRAILING: &CStr = c"IDS_TOOLTIP_TAB_SCROLL_TRAILING";
 
 /// `"IDS_TOOLTIP_MIC_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TOOLTIP_MIC_SEARCH: &CStr = c"IDS_TOOLTIP_MIC_SEARCH";
@@ -45353,10 +44287,6 @@ pub const IDS_SPLIT_VIEW_NTP_TITLE: &CStr = c"IDS_SPLIT_VIEW_NTP_TITLE";
 /// `"IDS_SPLIT_VIEW_NTP_TAB_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SPLIT_VIEW_NTP_TAB_TITLE: &CStr = c"IDS_SPLIT_VIEW_NTP_TAB_TITLE";
 
-/// `"IDS_ACCNAME_SPLIT_VIEW_MINI_TOOLBAR_MENU_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ACCNAME_SPLIT_VIEW_MINI_TOOLBAR_MENU_BUTTON: &CStr =
-    c"IDS_ACCNAME_SPLIT_VIEW_MINI_TOOLBAR_MENU_BUTTON";
-
 /// `"IDS_SPLIT_VIEW_NTP_CLOSE_BUTTON_ARIA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SPLIT_VIEW_NTP_CLOSE_BUTTON_ARIA_LABEL: &CStr =
     c"IDS_SPLIT_VIEW_NTP_CLOSE_BUTTON_ARIA_LABEL";
@@ -45478,9 +44408,13 @@ pub const IDS_VERTICAL_TABS_IPH_BODY: &CStr = c"IDS_VERTICAL_TABS_IPH_BODY";
 pub const IDS_VERTICAL_TABS_EXPAND_ON_HOVER_DEFAULT_ENABLED_IPH_BODY: &CStr =
     c"IDS_VERTICAL_TABS_EXPAND_ON_HOVER_DEFAULT_ENABLED_IPH_BODY";
 
-/// `"IDS_VERTICAL_TABS_EXPAND_ON_HOVER_DEFAULT_DISABLED_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_VERTICAL_TABS_EXPAND_ON_HOVER_DEFAULT_DISABLED_IPH_BODY: &CStr =
-    c"IDS_VERTICAL_TABS_EXPAND_ON_HOVER_DEFAULT_DISABLED_IPH_BODY";
+/// `"IDS_VERTICAL_TABS_TAB_GROUPS_IN_ORGANIZER_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_VERTICAL_TABS_TAB_GROUPS_IN_ORGANIZER_IPH_BODY: &CStr =
+    c"IDS_VERTICAL_TABS_TAB_GROUPS_IN_ORGANIZER_IPH_BODY";
+
+/// `"IDS_VERTICAL_TABS_TAB_GROUPS_IN_ORGANIZER_IPH_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_VERTICAL_TABS_TAB_GROUPS_IN_ORGANIZER_IPH_SCREENREADER: &CStr =
+    c"IDS_VERTICAL_TABS_TAB_GROUPS_IN_ORGANIZER_IPH_SCREENREADER";
 
 /// `"IDS_VERTICAL_RESIZE_AREA"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_VERTICAL_RESIZE_AREA: &CStr = c"IDS_VERTICAL_RESIZE_AREA";
@@ -45518,23 +44452,89 @@ pub const IDS_TAB_SCROLL_IPH_BODY: &CStr = c"IDS_TAB_SCROLL_IPH_BODY";
 /// `"IDS_TAB_SCROLL_IPH_HIDE_BUTTONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_SCROLL_IPH_HIDE_BUTTONS: &CStr = c"IDS_TAB_SCROLL_IPH_HIDE_BUTTONS";
 
-/// `"IDS_VIEW_ORGANIZER_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_VIEW_ORGANIZER_PANEL: &CStr = c"IDS_VIEW_ORGANIZER_PANEL";
-
-/// `"IDS_HIDE_ORGANIZER_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_HIDE_ORGANIZER_PANEL: &CStr = c"IDS_HIDE_ORGANIZER_PANEL";
-
 /// `"IDS_TAB_GROUP_MORE_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_GROUP_MORE_OPTIONS: &CStr = c"IDS_TAB_GROUP_MORE_OPTIONS";
+
+/// `"IDS_ORGANIZER_PANEL_CLOSE_TAB_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_CLOSE_TAB_SEARCH: &CStr = c"IDS_ORGANIZER_PANEL_CLOSE_TAB_SEARCH";
 
 /// `"IDS_ORGANIZER_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ORGANIZER_PANEL: &CStr = c"IDS_ORGANIZER_PANEL";
 
+/// `"IDS_ORGANIZER_PANEL_ESC_HINT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_ESC_HINT: &CStr = c"IDS_ORGANIZER_PANEL_ESC_HINT";
+
 /// `"IDS_ORGANIZER_PANEL_NO_RESULTS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ORGANIZER_PANEL_NO_RESULTS: &CStr = c"IDS_ORGANIZER_PANEL_NO_RESULTS";
 
+/// `"IDS_ORGANIZER_PANEL_NO_RECENTLY_CLOSED_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_NO_RECENTLY_CLOSED_TABS: &CStr =
+    c"IDS_ORGANIZER_PANEL_NO_RECENTLY_CLOSED_TABS";
+
+/// `"IDS_ORGANIZER_PANEL_COLLAPSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_COLLAPSE: &CStr = c"IDS_ORGANIZER_PANEL_COLLAPSE";
+
+/// `"IDS_ORGANIZER_PANEL_EXPAND"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_EXPAND: &CStr = c"IDS_ORGANIZER_PANEL_EXPAND";
+
+/// `"IDS_ORGANIZER_PANEL_SHOW_ALL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_SHOW_ALL: &CStr = c"IDS_ORGANIZER_PANEL_SHOW_ALL";
+
+/// `"IDS_ORGANIZER_PANEL_SHOW_SOME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_SHOW_SOME: &CStr = c"IDS_ORGANIZER_PANEL_SHOW_SOME";
+
+/// `"IDS_ORGANIZER_PANEL_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_OPTIONS: &CStr = c"IDS_ORGANIZER_PANEL_OPTIONS";
+
+/// `"IDS_ORGANIZER_PANEL_SPLIT_VIEW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_SPLIT_VIEW: &CStr = c"IDS_ORGANIZER_PANEL_SPLIT_VIEW";
+
 /// `"IDS_ORGANIZER_PANEL_TAB_GROUPS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ORGANIZER_PANEL_TAB_GROUPS: &CStr = c"IDS_ORGANIZER_PANEL_TAB_GROUPS";
+
+/// `"IDS_ORGANIZER_PANEL_CREATE_TAB_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_CREATE_TAB_GROUP: &CStr = c"IDS_ORGANIZER_PANEL_CREATE_TAB_GROUP";
+
+/// `"IDS_ORGANIZER_PANEL_CROSS_DEVICE_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_CROSS_DEVICE_TABS: &CStr = c"IDS_ORGANIZER_PANEL_CROSS_DEVICE_TABS";
+
+/// `"IDS_ORGANIZER_PANEL_RECENTLY_CLOSED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_RECENTLY_CLOSED: &CStr = c"IDS_ORGANIZER_PANEL_RECENTLY_CLOSED";
+
+/// `"IDS_ORGANIZER_PANEL_RECENTLY_VISITED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_RECENTLY_VISITED: &CStr = c"IDS_ORGANIZER_PANEL_RECENTLY_VISITED";
+
+/// `"IDS_ORGANIZER_PANEL_CURRENTLY_PLAYING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_CURRENTLY_PLAYING: &CStr = c"IDS_ORGANIZER_PANEL_CURRENTLY_PLAYING";
+
+/// `"IDS_ORGANIZER_PANEL_AUDIO_MUTED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_AUDIO_MUTED: &CStr = c"IDS_ORGANIZER_PANEL_AUDIO_MUTED";
+
+/// `"IDS_ORGANIZER_PANEL_CLOSE_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_CLOSE_TAB: &CStr = c"IDS_ORGANIZER_PANEL_CLOSE_TAB";
+
+/// `"IDS_ORGANIZER_PANEL_CLOSE_SPLIT_VIEW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_CLOSE_SPLIT_VIEW: &CStr = c"IDS_ORGANIZER_PANEL_CLOSE_SPLIT_VIEW";
+
+/// `"IDS_ORGANIZER_PANEL_SECTION_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_SECTION_OPTIONS: &CStr = c"IDS_ORGANIZER_PANEL_SECTION_OPTIONS";
+
+/// `"IDS_ORGANIZER_PANEL_OPEN_TAB_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_OPEN_TAB_GROUP: &CStr = c"IDS_ORGANIZER_PANEL_OPEN_TAB_GROUP";
+
+/// `"IDS_ORGANIZER_PANEL_SAVED_TAB_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_SAVED_TAB_GROUP: &CStr = c"IDS_ORGANIZER_PANEL_SAVED_TAB_GROUP";
+
+/// `"IDS_ORGANIZER_PANEL_TAB_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_TAB_GROUP: &CStr = c"IDS_ORGANIZER_PANEL_TAB_GROUP";
+
+/// `"IDS_ORGANIZER_PANEL_TAB_GROUP_MORE_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_TAB_GROUP_MORE_OPTIONS: &CStr =
+    c"IDS_ORGANIZER_PANEL_TAB_GROUP_MORE_OPTIONS";
+
+/// `"IDS_ORGANIZER_PANEL_SECTION_NAVIGATION_HINT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ORGANIZER_PANEL_SECTION_NAVIGATION_HINT: &CStr =
+    c"IDS_ORGANIZER_PANEL_SECTION_NAVIGATION_HINT";
 
 /// `"IDS_TAB_STRIP_UNPIN_TAB_SEARCH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_STRIP_UNPIN_TAB_SEARCH: &CStr = c"IDS_TAB_STRIP_UNPIN_TAB_SEARCH";
@@ -45622,12 +44622,6 @@ pub const IDS_IOS_DEVICE_TYPE_IPHONE: &CStr = c"IDS_IOS_DEVICE_TYPE_IPHONE";
 /// `"IDS_IOS_DEVICE_TYPE_IPAD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IOS_DEVICE_TYPE_IPAD: &CStr = c"IDS_IOS_DEVICE_TYPE_IPAD";
 
-/// `"IDS_NTP_MOBILE_PROMO_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MOBILE_PROMO_BODY: &CStr = c"IDS_NTP_MOBILE_PROMO_BODY";
-
-/// `"IDS_NTP_MOBILE_PROMO_PASSWORDS_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NTP_MOBILE_PROMO_PASSWORDS_BODY: &CStr = c"IDS_NTP_MOBILE_PROMO_PASSWORDS_BODY";
-
 /// `"IDS_IOS_DESKTOP_PASSWORD_PROMO_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IOS_DESKTOP_PASSWORD_PROMO_BUBBLE_TITLE: &CStr =
     c"IDS_IOS_DESKTOP_PASSWORD_PROMO_BUBBLE_TITLE";
@@ -45664,10 +44658,6 @@ pub const IDS_IOS_DESKTOP_ADDRESS_PROMO_BUBBLE_SUBTITLE: &CStr =
 pub const IDS_IOS_DESKTOP_ADDRESS_PROMO_BUBBLE_FOOTER_DESCRIPTION_QR: &CStr =
     c"IDS_IOS_DESKTOP_ADDRESS_PROMO_BUBBLE_FOOTER_DESCRIPTION_QR";
 
-/// `"IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_TITLE: &CStr =
-    c"IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_TITLE";
-
 /// `"IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_FOOTER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_FOOTER_TITLE: &CStr =
     c"IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_FOOTER_TITLE";
@@ -45675,10 +44665,6 @@ pub const IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_FOOTER_TITLE: &CStr =
 /// `"IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_BUTTON_DECLINE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_BUTTON_DECLINE: &CStr =
     c"IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_BUTTON_DECLINE";
-
-/// `"IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_SUBTITLE: &CStr =
-    c"IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_SUBTITLE";
 
 /// `"IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_FOOTER_DESCRIPTION_QR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IOS_DESKTOP_PAYMENT_PROMO_BUBBLE_FOOTER_DESCRIPTION_QR: &CStr =
@@ -45719,18 +44705,6 @@ pub const IDS_IOS_DESKTOP_TAB_GROUPS_PROMO_BUBBLE_TITLE_QR: &CStr =
 /// `"IDS_IOS_DESKTOP_TAB_GROUPS_PROMO_BUBBLE_TITLE_REMINDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IOS_DESKTOP_TAB_GROUPS_PROMO_BUBBLE_TITLE_REMINDER: &CStr =
     c"IDS_IOS_DESKTOP_TAB_GROUPS_PROMO_BUBBLE_TITLE_REMINDER";
-
-/// `"IDS_IOS_DESKTOP_AI_PROMO_NOTIFICATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_AI_PROMO_NOTIFICATION_TITLE: &CStr =
-    c"IDS_IOS_DESKTOP_AI_PROMO_NOTIFICATION_TITLE";
-
-/// `"IDS_IOS_DESKTOP_SHOPPING_PROMO_NOTIFICATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_SHOPPING_PROMO_NOTIFICATION_TITLE: &CStr =
-    c"IDS_IOS_DESKTOP_SHOPPING_PROMO_NOTIFICATION_TITLE";
-
-/// `"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_NOTIFICATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_NOTIFICATION_TITLE: &CStr =
-    c"IDS_IOS_DESKTOP_YOUR_CHROME_PROMO_NOTIFICATION_TITLE";
 
 /// `"IDS_ACCESSIBLE_INCOGNITO_WINDOW_TITLE_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCESSIBLE_INCOGNITO_WINDOW_TITLE_FORMAT: &CStr =
@@ -45836,13 +44810,6 @@ pub const IDS_ACCNAME_BOOKMARK_FOLDER_BUTTON_ROLE_DESCRIPTION: &CStr =
 pub const IDS_ACCNAME_SAVED_TAB_GROUP_BUTTON_ROLE_DESCRIPTION: &CStr =
     c"IDS_ACCNAME_SAVED_TAB_GROUP_BUTTON_ROLE_DESCRIPTION";
 
-/// `"IDS_ACCNAME_CHROMELABS_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ACCNAME_CHROMELABS_BUTTON: &CStr = c"IDS_ACCNAME_CHROMELABS_BUTTON";
-
-/// `"IDS_ACCNAME_LEFT_ALIGNED_SIDE_PANEL_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ACCNAME_LEFT_ALIGNED_SIDE_PANEL_BUTTON: &CStr =
-    c"IDS_ACCNAME_LEFT_ALIGNED_SIDE_PANEL_BUTTON";
-
 /// `"IDS_ACCESSIBLE_TEXT_CHROMELABS_BUTTON_ADDED_BY_ENTERPRISE_POLICY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCESSIBLE_TEXT_CHROMELABS_BUTTON_ADDED_BY_ENTERPRISE_POLICY: &CStr =
     c"IDS_ACCESSIBLE_TEXT_CHROMELABS_BUTTON_ADDED_BY_ENTERPRISE_POLICY";
@@ -45859,9 +44826,6 @@ pub const IDS_ACCNAME_CHROMELABS_COMBOBOX_MAC: &CStr = c"IDS_ACCNAME_CHROMELABS_
 
 /// `"IDS_ACCNAME_SEPARATOR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCNAME_SEPARATOR: &CStr = c"IDS_ACCNAME_SEPARATOR";
-
-/// `"IDS_ACCNAME_EXTENSIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ACCNAME_EXTENSIONS: &CStr = c"IDS_ACCNAME_EXTENSIONS";
 
 /// `"IDS_ACCNAME_NEWTAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCNAME_NEWTAB: &CStr = c"IDS_ACCNAME_NEWTAB";
@@ -45938,15 +44902,6 @@ pub const IDS_BACK_NAVIGATION_MENU_PROMO: &CStr = c"IDS_BACK_NAVIGATION_MENU_PRO
 pub const IDS_BACK_NAVIGATION_MENU_PROMO_ACCESSIBLE_TEXT: &CStr =
     c"IDS_BACK_NAVIGATION_MENU_PROMO_ACCESSIBLE_TEXT";
 
-/// `"IDS_BOOKMARK_PROMO_0"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BOOKMARK_PROMO_0: &CStr = c"IDS_BOOKMARK_PROMO_0";
-
-/// `"IDS_BOOKMARK_PROMO_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BOOKMARK_PROMO_1: &CStr = c"IDS_BOOKMARK_PROMO_1";
-
-/// `"IDS_BOOKMARK_PROMO_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BOOKMARK_PROMO_2: &CStr = c"IDS_BOOKMARK_PROMO_2";
-
 /// `"IDS_CHROME_TIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CHROME_TIP: &CStr = c"IDS_CHROME_TIP";
 
@@ -45986,39 +44941,9 @@ pub const IDS_EXTENSIONS_ZERO_STATE_PROMO_CUSTOM_ACTION_IPH_DESCRIPTION: &CStr =
 pub const IDS_EXTENSIONS_ZERO_STATE_PROMO_CUSTOM_ACTION_IPH_ACCEPT: &CStr =
     c"IDS_EXTENSIONS_ZERO_STATE_PROMO_CUSTOM_ACTION_IPH_ACCEPT";
 
-/// `"IDS_GLOBAL_MEDIA_CONTROLS_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GLOBAL_MEDIA_CONTROLS_PROMO: &CStr = c"IDS_GLOBAL_MEDIA_CONTROLS_PROMO";
-
-/// `"IDS_INCOGNITOWINDOW_PROMO_0"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_INCOGNITOWINDOW_PROMO_0: &CStr = c"IDS_INCOGNITOWINDOW_PROMO_0";
-
-/// `"IDS_INCOGNITOWINDOW_PROMO_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_INCOGNITOWINDOW_PROMO_1: &CStr = c"IDS_INCOGNITOWINDOW_PROMO_1";
-
-/// `"IDS_INCOGNITOWINDOW_PROMO_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_INCOGNITOWINDOW_PROMO_2: &CStr = c"IDS_INCOGNITOWINDOW_PROMO_2";
-
-/// `"IDS_INCOGNITOWINDOW_PROMO_3"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_INCOGNITOWINDOW_PROMO_3: &CStr = c"IDS_INCOGNITOWINDOW_PROMO_3";
-
-/// `"IDS_NEWTAB_PROMO_0"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEWTAB_PROMO_0: &CStr = c"IDS_NEWTAB_PROMO_0";
-
-/// `"IDS_NEWTAB_PROMO_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEWTAB_PROMO_1: &CStr = c"IDS_NEWTAB_PROMO_1";
-
-/// `"IDS_NEWTAB_PROMO_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEWTAB_PROMO_2: &CStr = c"IDS_NEWTAB_PROMO_2";
-
-/// `"IDS_POWER_BOOKMARKS_SIDE_PANEL_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_POWER_BOOKMARKS_SIDE_PANEL_PROMO: &CStr = c"IDS_POWER_BOOKMARKS_SIDE_PANEL_PROMO";
-
 /// `"IDS_POWER_BOOKMARKS_SIDE_PANEL_PROMO_PINNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_POWER_BOOKMARKS_SIDE_PANEL_PROMO_PINNING: &CStr =
     c"IDS_POWER_BOOKMARKS_SIDE_PANEL_PROMO_PINNING";
-
-/// `"IDS_READING_LIST_DISCOVERY_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_READING_LIST_DISCOVERY_PROMO: &CStr = c"IDS_READING_LIST_DISCOVERY_PROMO";
 
 /// `"IDS_READING_LIST_DISCOVERY_PROMO_PINNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_LIST_DISCOVERY_PROMO_PINNING: &CStr =
@@ -46026,6 +44951,9 @@ pub const IDS_READING_LIST_DISCOVERY_PROMO_PINNING: &CStr =
 
 /// `"IDS_READING_LIST_ENTRY_POINT_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_LIST_ENTRY_POINT_PROMO: &CStr = c"IDS_READING_LIST_ENTRY_POINT_PROMO";
+
+/// `"IDS_DELIGHT_DINO_BOOKMARK_IPH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DELIGHT_DINO_BOOKMARK_IPH_TITLE: &CStr = c"IDS_DELIGHT_DINO_BOOKMARK_IPH_TITLE";
 
 /// `"IDS_DESKTOP_PWA_INSTALL_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DESKTOP_PWA_INSTALL_PROMO: &CStr = c"IDS_DESKTOP_PWA_INSTALL_PROMO";
@@ -46037,22 +44965,9 @@ pub const IDS_DESKTOP_PWA_LINK_CAPTURING_TEXT: &CStr = c"IDS_DESKTOP_PWA_LINK_CA
 pub const IDS_DESKTOP_PWA_LINK_CAPTURING_SETTINGS: &CStr =
     c"IDS_DESKTOP_PWA_LINK_CAPTURING_SETTINGS";
 
-/// `"IDS_UPDATED_CONNECTION_SECURITY_INDICATORS_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_UPDATED_CONNECTION_SECURITY_INDICATORS_PROMO: &CStr =
-    c"IDS_UPDATED_CONNECTION_SECURITY_INDICATORS_PROMO";
-
-/// `"IDS_READING_LIST_IN_SIDE_PANEL_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_READING_LIST_IN_SIDE_PANEL_PROMO: &CStr = c"IDS_READING_LIST_IN_SIDE_PANEL_PROMO";
-
 /// `"IDS_READING_LIST_IN_SIDE_PANEL_PROMO_PINNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_READING_LIST_IN_SIDE_PANEL_PROMO_PINNING: &CStr =
     c"IDS_READING_LIST_IN_SIDE_PANEL_PROMO_PINNING";
-
-/// `"IDS_TAB_GROUPS_UNNAMED_GROUP_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_GROUPS_UNNAMED_GROUP_TOOLTIP: &CStr = c"IDS_TAB_GROUPS_UNNAMED_GROUP_TOOLTIP";
-
-/// `"IDS_TAB_GROUPS_NAMED_GROUP_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_GROUPS_NAMED_GROUP_TOOLTIP: &CStr = c"IDS_TAB_GROUPS_NAMED_GROUP_TOOLTIP";
 
 /// `"IDS_SHARED_HIGHLIGHTING_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SHARED_HIGHLIGHTING_PROMO: &CStr = c"IDS_SHARED_HIGHLIGHTING_PROMO";
@@ -46109,6 +45024,28 @@ pub const IDS_DISCARD_RING_PROMO_ACTION_TEXT: &CStr = c"IDS_DISCARD_RING_PROMO_A
 /// `"IDS_DISCARD_RING_SETTINGS_TOAST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DISCARD_RING_SETTINGS_TOAST: &CStr = c"IDS_DISCARD_RING_SETTINGS_TOAST";
 
+/// `"IDS_GLASS_FRAME_OPT_IN_IPH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLASS_FRAME_OPT_IN_IPH_TITLE: &CStr = c"IDS_GLASS_FRAME_OPT_IN_IPH_TITLE";
+
+/// `"IDS_GLASS_FRAME_OPT_IN_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLASS_FRAME_OPT_IN_IPH_BODY: &CStr = c"IDS_GLASS_FRAME_OPT_IN_IPH_BODY";
+
+/// `"IDS_GLASS_FRAME_IPH_SETTINGS_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLASS_FRAME_IPH_SETTINGS_BUTTON: &CStr = c"IDS_GLASS_FRAME_IPH_SETTINGS_BUTTON";
+
+/// `"IDS_GLASS_FRAME_IPH_SETTINGS_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLASS_FRAME_IPH_SETTINGS_PAGE: &CStr = c"IDS_GLASS_FRAME_IPH_SETTINGS_PAGE";
+
+/// `"IDS_GLASS_FRAME_OPT_OUT_IPH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLASS_FRAME_OPT_OUT_IPH_TITLE: &CStr = c"IDS_GLASS_FRAME_OPT_OUT_IPH_TITLE";
+
+/// `"IDS_GLASS_FRAME_OPT_OUT_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLASS_FRAME_OPT_OUT_IPH_BODY: &CStr = c"IDS_GLASS_FRAME_OPT_OUT_IPH_BODY";
+
+/// `"IDS_GLASS_FRAME_OPT_OUT_IPH_SETTINGS_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLASS_FRAME_OPT_OUT_IPH_SETTINGS_PAGE: &CStr =
+    c"IDS_GLASS_FRAME_OPT_OUT_IPH_SETTINGS_PAGE";
+
 /// `"IDS_TUTORIAL_GENERIC_SUCCESS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TUTORIAL_GENERIC_SUCCESS_TITLE: &CStr = c"IDS_TUTORIAL_GENERIC_SUCCESS_TITLE";
 
@@ -46132,6 +45069,27 @@ pub const IDS_TUTORIAL_TAB_GROUP_COLLAPSE: &CStr = c"IDS_TUTORIAL_TAB_GROUP_COLL
 /// `"IDS_TUTORIAL_TAB_GROUP_SUCCESS_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TUTORIAL_TAB_GROUP_SUCCESS_DESCRIPTION: &CStr =
     c"IDS_TUTORIAL_TAB_GROUP_SUCCESS_DESCRIPTION";
+
+/// `"IDS_TAB_GROUPS_FOCUSING_IPH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUPS_FOCUSING_IPH_TITLE: &CStr = c"IDS_TAB_GROUPS_FOCUSING_IPH_TITLE";
+
+/// `"IDS_TAB_GROUPS_FOCUSING_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUPS_FOCUSING_IPH_BODY: &CStr = c"IDS_TAB_GROUPS_FOCUSING_IPH_BODY";
+
+/// `"IDS_TAB_GROUPS_UNFOCUSING_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUPS_UNFOCUSING_IPH_BODY: &CStr = c"IDS_TAB_GROUPS_UNFOCUSING_IPH_BODY";
+
+/// `"IDS_TAB_GROUPS_UNFOCUSING_IPH_BODY_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUPS_UNFOCUSING_IPH_BODY_SCREENREADER: &CStr =
+    c"IDS_TAB_GROUPS_UNFOCUSING_IPH_BODY_SCREENREADER";
+
+/// `"IDS_TAB_GROUPS_NON_GROUP_FOCUSING_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUPS_NON_GROUP_FOCUSING_IPH_BODY: &CStr =
+    c"IDS_TAB_GROUPS_NON_GROUP_FOCUSING_IPH_BODY";
+
+/// `"IDS_TAB_GROUPS_NON_GROUP_FOCUSING_IPH_BODY_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUPS_NON_GROUP_FOCUSING_IPH_BODY_SCREENREADER: &CStr =
+    c"IDS_TAB_GROUPS_NON_GROUP_FOCUSING_IPH_BODY_SCREENREADER";
 
 /// `"IDS_TUTORIAL_CUSTOMIZE_CHROME_START_TUTORIAL_IPH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TUTORIAL_CUSTOMIZE_CHROME_START_TUTORIAL_IPH: &CStr =
@@ -46207,19 +45165,6 @@ pub const IDS_BROWSER_HANGMONITOR_RENDERER_WAIT: &CStr = c"IDS_BROWSER_HANGMONIT
 
 /// `"IDS_BROWSER_HANGMONITOR_RENDERER_END"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_BROWSER_HANGMONITOR_RENDERER_END: &CStr = c"IDS_BROWSER_HANGMONITOR_RENDERER_END";
-
-/// `"IDS_BROWSER_HANGMONITOR_PLUGIN_INFOBAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BROWSER_HANGMONITOR_PLUGIN_INFOBAR: &CStr = c"IDS_BROWSER_HANGMONITOR_PLUGIN_INFOBAR";
-
-/// `"IDS_BROWSER_HANGMONITOR_PLUGIN_INFOBAR_KILLBUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_BROWSER_HANGMONITOR_PLUGIN_INFOBAR_KILLBUTTON: &CStr =
-    c"IDS_BROWSER_HANGMONITOR_PLUGIN_INFOBAR_KILLBUTTON";
-
-/// `"IDS_PASSWORDS_AUTO_SIGNIN_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORDS_AUTO_SIGNIN_TITLE: &CStr = c"IDS_PASSWORDS_AUTO_SIGNIN_TITLE";
-
-/// `"IDS_PASSWORDS_AUTO_SIGNIN_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORDS_AUTO_SIGNIN_DESCRIPTION: &CStr = c"IDS_PASSWORDS_AUTO_SIGNIN_DESCRIPTION";
 
 /// `"IDS_PASSWORDS_VIA_FEDERATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORDS_VIA_FEDERATION: &CStr = c"IDS_PASSWORDS_VIA_FEDERATION";
@@ -46354,10 +45299,6 @@ pub const IDS_PASSWORD_MANAGER_IPH_SHARE_PASSWORD_BUTTON: &CStr =
 pub const IDS_PASSWORD_MANAGER_IPH_SHARE_PASSWORD_BUTTON_SCREENREADER: &CStr =
     c"IDS_PASSWORD_MANAGER_IPH_SHARE_PASSWORD_BUTTON_SCREENREADER";
 
-/// `"IDS_PASSWORD_MANAGER_IPH_ACCOUNT_STORAGE_TOGGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PASSWORD_MANAGER_IPH_ACCOUNT_STORAGE_TOGGLE: &CStr =
-    c"IDS_PASSWORD_MANAGER_IPH_ACCOUNT_STORAGE_TOGGLE";
-
 /// `"IDS_PASSWORD_MANAGER_IPH_CREATE_SHORTCUT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORD_MANAGER_IPH_CREATE_SHORTCUT_TITLE: &CStr =
     c"IDS_PASSWORD_MANAGER_IPH_CREATE_SHORTCUT_TITLE";
@@ -46484,10 +45425,6 @@ pub const IDS_FEEDBACK_ATTACH_FILE_TO_BIG: &CStr = c"IDS_FEEDBACK_ATTACH_FILE_TO
 pub const IDS_FEEDBACK_INCLUDE_AUTOFILL_METADATA_CHECKBOX: &CStr =
     c"IDS_FEEDBACK_INCLUDE_AUTOFILL_METADATA_CHECKBOX";
 
-/// `"IDS_FEEDBACK_IWLWIFI_DEBUG_DUMP_EXPLAINER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FEEDBACK_IWLWIFI_DEBUG_DUMP_EXPLAINER: &CStr =
-    c"IDS_FEEDBACK_IWLWIFI_DEBUG_DUMP_EXPLAINER";
-
 /// `"IDS_FEEDBACK_LOG_ID_CHECKBOX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FEEDBACK_LOG_ID_CHECKBOX_LABEL: &CStr = c"IDS_FEEDBACK_LOG_ID_CHECKBOX_LABEL";
 
@@ -46542,15 +45479,6 @@ pub const IDS_CLEAR_BROWSING_DATA_PASSWORDS_NOTICE_TITLE: &CStr =
 pub const IDS_CLEAR_BROWSING_DATA_PASSWORDS_NOTICE_OK: &CStr =
     c"IDS_CLEAR_BROWSING_DATA_PASSWORDS_NOTICE_OK";
 
-/// `"IDS_MEDIA_SELECTED_MIC_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_SELECTED_MIC_LABEL: &CStr = c"IDS_MEDIA_SELECTED_MIC_LABEL";
-
-/// `"IDS_MEDIA_SELECTED_CAMERA_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_SELECTED_CAMERA_LABEL: &CStr = c"IDS_MEDIA_SELECTED_CAMERA_LABEL";
-
-/// `"IDS_MEDIA_MENU_NO_DEVICE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_MENU_NO_DEVICE_TITLE: &CStr = c"IDS_MEDIA_MENU_NO_DEVICE_TITLE";
-
 /// `"IDS_MEDIA_CONTROLS_TITLE_PLACEHOLDER_INCOGNITO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MEDIA_CONTROLS_TITLE_PLACEHOLDER_INCOGNITO: &CStr =
     c"IDS_MEDIA_CONTROLS_TITLE_PLACEHOLDER_INCOGNITO";
@@ -46564,9 +45492,6 @@ pub const IDS_STORAGE_ACCESS_MANAGE_TEXT: &CStr = c"IDS_STORAGE_ACCESS_MANAGE_TE
 
 /// `"IDS_STORAGE_ACCESS_MANAGE_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_STORAGE_ACCESS_MANAGE_TOOLTIP: &CStr = c"IDS_STORAGE_ACCESS_MANAGE_TOOLTIP";
-
-/// `"IDS_REPORT_AN_ISSUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_REPORT_AN_ISSUE: &CStr = c"IDS_REPORT_AN_ISSUE";
 
 /// `"IDS_REENABLE_UPDATES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_REENABLE_UPDATES: &CStr = c"IDS_REENABLE_UPDATES";
@@ -46657,14 +45582,6 @@ pub const IDS_PICTURE_IN_PICTURE_NEXT_TRACK_CONTROL_ACCESSIBLE_TEXT: &CStr =
 pub const IDS_PICTURE_IN_PICTURE_PREVIOUS_TRACK_CONTROL_ACCESSIBLE_TEXT: &CStr =
     c"IDS_PICTURE_IN_PICTURE_PREVIOUS_TRACK_CONTROL_ACCESSIBLE_TEXT";
 
-/// `"IDS_PICTURE_IN_PICTURE_PREVIOUS_SLIDE_CONTROL_ACCESSIBLE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PICTURE_IN_PICTURE_PREVIOUS_SLIDE_CONTROL_ACCESSIBLE_TEXT: &CStr =
-    c"IDS_PICTURE_IN_PICTURE_PREVIOUS_SLIDE_CONTROL_ACCESSIBLE_TEXT";
-
-/// `"IDS_PICTURE_IN_PICTURE_NEXT_SLIDE_CONTROL_ACCESSIBLE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PICTURE_IN_PICTURE_NEXT_SLIDE_CONTROL_ACCESSIBLE_TEXT: &CStr =
-    c"IDS_PICTURE_IN_PICTURE_NEXT_SLIDE_CONTROL_ACCESSIBLE_TEXT";
-
 /// `"IDS_AUTO_PICTURE_IN_PICTURE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_AUTO_PICTURE_IN_PICTURE_DESCRIPTION: &CStr =
     c"IDS_AUTO_PICTURE_IN_PICTURE_DESCRIPTION";
@@ -46748,9 +45665,6 @@ pub const IDS_TAB_CXMENU_CLOSETABSBELOW: &CStr = c"IDS_TAB_CXMENU_CLOSETABSBELOW
 /// `"IDS_TAB_CXMENU_CLOSEALLTABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_CXMENU_CLOSEALLTABS: &CStr = c"IDS_TAB_CXMENU_CLOSEALLTABS";
 
-/// `"IDS_TAB_CXMENU_FOCUS_THIS_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_CXMENU_FOCUS_THIS_TAB: &CStr = c"IDS_TAB_CXMENU_FOCUS_THIS_TAB";
-
 /// `"IDS_TAB_CXMENU_PIN_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_CXMENU_PIN_TAB: &CStr = c"IDS_TAB_CXMENU_PIN_TAB";
 
@@ -46762,6 +45676,9 @@ pub const IDS_TAB_CXMENU_SOUND_MUTE_SITE: &CStr = c"IDS_TAB_CXMENU_SOUND_MUTE_SI
 
 /// `"IDS_TAB_CXMENU_SOUND_UNMUTE_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_CXMENU_SOUND_UNMUTE_SITE: &CStr = c"IDS_TAB_CXMENU_SOUND_UNMUTE_SITE";
+
+/// `"IDS_TAB_CXMENU_COPY_LINKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_CXMENU_COPY_LINKS: &CStr = c"IDS_TAB_CXMENU_COPY_LINKS";
 
 /// `"IDS_TAB_CXMENU_READ_LATER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_CXMENU_READ_LATER: &CStr = c"IDS_TAB_CXMENU_READ_LATER";
@@ -46799,6 +45716,9 @@ pub const IDS_TAB_CXMENU_UNFOCUS_TAB_GROUP: &CStr = c"IDS_TAB_CXMENU_UNFOCUS_TAB
 /// `"IDS_TAB_CXMENU_FOCUS_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_CXMENU_FOCUS_TABS: &CStr = c"IDS_TAB_CXMENU_FOCUS_TABS";
 
+/// `"IDS_TAB_CXMENU_UNFOCUS_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_CXMENU_UNFOCUS_TABS: &CStr = c"IDS_TAB_CXMENU_UNFOCUS_TABS";
+
 /// `"IDS_TAB_CXMENU_PLACEHOLDER_GROUP_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_CXMENU_PLACEHOLDER_GROUP_TITLE: &CStr = c"IDS_TAB_CXMENU_PLACEHOLDER_GROUP_TITLE";
 
@@ -46811,12 +45731,15 @@ pub const IDS_TAB_CXMENU_MOVETOANOTHERWINDOW: &CStr = c"IDS_TAB_CXMENU_MOVETOANO
 /// `"IDS_TAB_CXMENU_MOVETOANOTHERNEWWINDOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_CXMENU_MOVETOANOTHERNEWWINDOW: &CStr = c"IDS_TAB_CXMENU_MOVETOANOTHERNEWWINDOW";
 
-/// `"IDS_TAB_CXMENU_COMMERCE_PRODUCT_SPEC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_CXMENU_COMMERCE_PRODUCT_SPEC: &CStr = c"IDS_TAB_CXMENU_COMMERCE_PRODUCT_SPEC";
+/// `"IDS_TAB_CXMENU_AI_MODE_SHARE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_CXMENU_AI_MODE_SHARE: &CStr = c"IDS_TAB_CXMENU_AI_MODE_SHARE";
 
-/// `"IDS_TAB_CXMENU_ADD_TAB_TO_NEW_COMPARISON_TABLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_CXMENU_ADD_TAB_TO_NEW_COMPARISON_TABLE: &CStr =
-    c"IDS_TAB_CXMENU_ADD_TAB_TO_NEW_COMPARISON_TABLE";
+/// `"IDS_TAB_CXMENU_AI_MODE_START_NEW_THREAD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_CXMENU_AI_MODE_START_NEW_THREAD: &CStr =
+    c"IDS_TAB_CXMENU_AI_MODE_START_NEW_THREAD";
+
+/// `"IDS_TAB_CXMENU_AI_MODE_UNSHARE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_CXMENU_AI_MODE_UNSHARE: &CStr = c"IDS_TAB_CXMENU_AI_MODE_UNSHARE";
 
 /// `"IDS_ACCNAME_SPLIT_TABS_RESIZE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCNAME_SPLIT_TABS_RESIZE: &CStr = c"IDS_ACCNAME_SPLIT_TABS_RESIZE";
@@ -46842,6 +45765,30 @@ pub const IDS_SPLIT_TAB_CLOSE_TOP_VIEW: &CStr = c"IDS_SPLIT_TAB_CLOSE_TOP_VIEW";
 /// `"IDS_SPLIT_TAB_CLOSE_BOTTOM_VIEW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SPLIT_TAB_CLOSE_BOTTOM_VIEW: &CStr = c"IDS_SPLIT_TAB_CLOSE_BOTTOM_VIEW";
 
+/// `"IDS_SPLIT_TAB_MUTE_LEFT_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SPLIT_TAB_MUTE_LEFT_SITE: &CStr = c"IDS_SPLIT_TAB_MUTE_LEFT_SITE";
+
+/// `"IDS_SPLIT_TAB_MUTE_RIGHT_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SPLIT_TAB_MUTE_RIGHT_SITE: &CStr = c"IDS_SPLIT_TAB_MUTE_RIGHT_SITE";
+
+/// `"IDS_SPLIT_TAB_MUTE_TOP_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SPLIT_TAB_MUTE_TOP_SITE: &CStr = c"IDS_SPLIT_TAB_MUTE_TOP_SITE";
+
+/// `"IDS_SPLIT_TAB_MUTE_BOTTOM_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SPLIT_TAB_MUTE_BOTTOM_SITE: &CStr = c"IDS_SPLIT_TAB_MUTE_BOTTOM_SITE";
+
+/// `"IDS_SPLIT_TAB_UNMUTE_LEFT_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SPLIT_TAB_UNMUTE_LEFT_SITE: &CStr = c"IDS_SPLIT_TAB_UNMUTE_LEFT_SITE";
+
+/// `"IDS_SPLIT_TAB_UNMUTE_RIGHT_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SPLIT_TAB_UNMUTE_RIGHT_SITE: &CStr = c"IDS_SPLIT_TAB_UNMUTE_RIGHT_SITE";
+
+/// `"IDS_SPLIT_TAB_UNMUTE_TOP_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SPLIT_TAB_UNMUTE_TOP_SITE: &CStr = c"IDS_SPLIT_TAB_UNMUTE_TOP_SITE";
+
+/// `"IDS_SPLIT_TAB_UNMUTE_BOTTOM_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SPLIT_TAB_UNMUTE_BOTTOM_SITE: &CStr = c"IDS_SPLIT_TAB_UNMUTE_BOTTOM_SITE";
+
 /// `"IDS_SPLIT_TAB_SEPARATE_VIEWS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SPLIT_TAB_SEPARATE_VIEWS: &CStr = c"IDS_SPLIT_TAB_SEPARATE_VIEWS";
 
@@ -46857,12 +45804,6 @@ pub const IDS_SPLIT_TAB_SWAP_TOP_VIEW: &CStr = c"IDS_SPLIT_TAB_SWAP_TOP_VIEW";
 /// `"IDS_SPLIT_TAB_SWAP_BOTTOM_VIEW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SPLIT_TAB_SWAP_BOTTOM_VIEW: &CStr = c"IDS_SPLIT_TAB_SWAP_BOTTOM_VIEW";
 
-/// `"IDS_SPLIT_TAB_NEW_VERTICAL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SPLIT_TAB_NEW_VERTICAL: &CStr = c"IDS_SPLIT_TAB_NEW_VERTICAL";
-
-/// `"IDS_SPLIT_TAB_NEW_HORIZONTAL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SPLIT_TAB_NEW_HORIZONTAL: &CStr = c"IDS_SPLIT_TAB_NEW_HORIZONTAL";
-
 /// `"IDS_SPLIT_TAB_SHOW_STACKED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SPLIT_TAB_SHOW_STACKED: &CStr = c"IDS_SPLIT_TAB_SHOW_STACKED";
 
@@ -46872,17 +45813,6 @@ pub const IDS_SPLIT_TAB_SHOW_SIDE_BY_SIDE: &CStr = c"IDS_SPLIT_TAB_SHOW_SIDE_BY_
 /// `"IDS_SPLIT_TAB_SEND_FEEDBACK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SPLIT_TAB_SEND_FEEDBACK: &CStr = c"IDS_SPLIT_TAB_SEND_FEEDBACK";
 
-/// `"IDS_TAB_SEARCH_COMBO_BUTTON_PROMO_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_SEARCH_COMBO_BUTTON_PROMO_TITLE: &CStr =
-    c"IDS_TAB_SEARCH_COMBO_BUTTON_PROMO_TITLE";
-
-/// `"IDS_TAB_SEARCH_COMBO_BUTTON_PROMO_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_SEARCH_COMBO_BUTTON_PROMO_BODY: &CStr = c"IDS_TAB_SEARCH_COMBO_BUTTON_PROMO_BODY";
-
-/// `"IDS_TAB_SEARCH_COMBO_BUTTON_PROMO_SCREENREADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_SEARCH_COMBO_BUTTON_PROMO_SCREENREADER: &CStr =
-    c"IDS_TAB_SEARCH_COMBO_BUTTON_PROMO_SCREENREADER";
-
 /// `"IDS_TAB_SEARCH_SEARCH_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_SEARCH_SEARCH_TABS: &CStr = c"IDS_TAB_SEARCH_SEARCH_TABS";
 
@@ -46891,9 +45821,6 @@ pub const IDS_TAB_SEARCH_NO_RESULTS_FOUND: &CStr = c"IDS_TAB_SEARCH_NO_RESULTS_F
 
 /// `"IDS_TAB_SEARCH_CLOSE_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_SEARCH_CLOSE_TAB: &CStr = c"IDS_TAB_SEARCH_CLOSE_TAB";
-
-/// `"IDS_TAB_SEARCH_SUBMIT_FEEDBACK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_SEARCH_SUBMIT_FEEDBACK: &CStr = c"IDS_TAB_SEARCH_SUBMIT_FEEDBACK";
 
 /// `"IDS_TAB_SEARCH_A11Y_TAB_CLOSED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_SEARCH_A11Y_TAB_CLOSED: &CStr = c"IDS_TAB_SEARCH_A11Y_TAB_CLOSED";
@@ -46943,9 +45870,6 @@ pub const IDS_TAB_SEARCH_OPEN_TABS: &CStr = c"IDS_TAB_SEARCH_OPEN_TABS";
 /// `"IDS_TAB_SEARCH_RECENTLY_CLOSED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_SEARCH_RECENTLY_CLOSED: &CStr = c"IDS_TAB_SEARCH_RECENTLY_CLOSED";
 
-/// `"IDS_TAB_SEARCH_RECENTLY_CLOSED_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_SEARCH_RECENTLY_CLOSED_TABS: &CStr = c"IDS_TAB_SEARCH_RECENTLY_CLOSED_TABS";
-
 /// `"IDS_TAB_SEARCH_ONE_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_SEARCH_ONE_TAB: &CStr = c"IDS_TAB_SEARCH_ONE_TAB";
 
@@ -46987,9 +45911,6 @@ pub const IDS_SAVED_TAB_GROUPS_MENU: &CStr = c"IDS_SAVED_TAB_GROUPS_MENU";
 /// `"IDS_SAVED_TAB_GROUP_TABS_COUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SAVED_TAB_GROUP_TABS_COUNT: &CStr = c"IDS_SAVED_TAB_GROUP_TABS_COUNT";
 
-/// `"IDS_GROUP_UNGROUPED_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_GROUP_UNGROUPED_TABS: &CStr = c"IDS_GROUP_UNGROUPED_TABS";
-
 /// `"IDS_NEW_TAB_IN_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_TAB_IN_GROUP: &CStr = c"IDS_NEW_TAB_IN_GROUP";
 
@@ -46998,6 +45919,9 @@ pub const IDS_NEW_TAB_IN_GROUP_NO_GROUPS: &CStr = c"IDS_NEW_TAB_IN_GROUP_NO_GROU
 
 /// `"IDS_NEW_TAB_IN_GROUP_NO_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_TAB_IN_GROUP_NO_NAME: &CStr = c"IDS_NEW_TAB_IN_GROUP_NO_NAME";
+
+/// `"IDS_NEW_TAB_BUTTON_CXMENU_NEW_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NEW_TAB_BUTTON_CXMENU_NEW_TAB: &CStr = c"IDS_NEW_TAB_BUTTON_CXMENU_NEW_TAB";
 
 /// `"IDS_NEW_TAB_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_TAB_GROUP: &CStr = c"IDS_NEW_TAB_GROUP";
@@ -47021,49 +45945,6 @@ pub const IDS_SAVED_TAB_GROUPS_V2_INTRO_IPH_BOOKMARKS_BAR_SYNCED_BODY: &CStr =
 /// `"IDS_SAVED_TAB_GROUPS_V2_INTRO_IPH_BOOKMARKS_BAR_NOT_SYNCED_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SAVED_TAB_GROUPS_V2_INTRO_IPH_BOOKMARKS_BAR_NOT_SYNCED_BODY: &CStr =
     c"IDS_SAVED_TAB_GROUPS_V2_INTRO_IPH_BOOKMARKS_BAR_NOT_SYNCED_BODY";
-
-/// `"IDS_RESUMPTION_RAIL_IPH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_IPH_TITLE: &CStr = c"IDS_RESUMPTION_RAIL_IPH_TITLE";
-
-/// `"IDS_RESUMPTION_RAIL_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_IPH_BODY: &CStr = c"IDS_RESUMPTION_RAIL_IPH_BODY";
-
-/// `"IDS_RESUMPTION_RAIL_IPH_BODY_ONLY_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_IPH_BODY_ONLY_GEMINI: &CStr =
-    c"IDS_RESUMPTION_RAIL_IPH_BODY_ONLY_GEMINI";
-
-/// `"IDS_RESUMPTION_RAIL_IPH_BODY_ONLY_AI_MODE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_IPH_BODY_ONLY_AI_MODE: &CStr =
-    c"IDS_RESUMPTION_RAIL_IPH_BODY_ONLY_AI_MODE";
-
-/// `"IDS_RESUMPTION_RAIL_IPH_BODY_NO_THREADS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_IPH_BODY_NO_THREADS: &CStr =
-    c"IDS_RESUMPTION_RAIL_IPH_BODY_NO_THREADS";
-
-/// `"IDS_RESUMPTION_RAIL_THREADS_IPH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_THREADS_IPH_TITLE: &CStr = c"IDS_RESUMPTION_RAIL_THREADS_IPH_TITLE";
-
-/// `"IDS_RESUMPTION_RAIL_THREADS_IPH_TITLE_ONLY_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_THREADS_IPH_TITLE_ONLY_GEMINI: &CStr =
-    c"IDS_RESUMPTION_RAIL_THREADS_IPH_TITLE_ONLY_GEMINI";
-
-/// `"IDS_RESUMPTION_RAIL_THREADS_IPH_TITLE_ONLY_AI_MODE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_THREADS_IPH_TITLE_ONLY_AI_MODE: &CStr =
-    c"IDS_RESUMPTION_RAIL_THREADS_IPH_TITLE_ONLY_AI_MODE";
-
-/// `"IDS_RESUMPTION_RAIL_THREADS_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_THREADS_IPH_BODY: &CStr = c"IDS_RESUMPTION_RAIL_THREADS_IPH_BODY";
-
-/// `"IDS_RESUMPTION_RAIL_THREADS_IPH_BODY_ONLY_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_THREADS_IPH_BODY_ONLY_GEMINI: &CStr =
-    c"IDS_RESUMPTION_RAIL_THREADS_IPH_BODY_ONLY_GEMINI";
-
-/// `"IDS_RESUMPTION_RAIL_THREADS_IPH_BODY_ONLY_AI_MODE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_THREADS_IPH_BODY_ONLY_AI_MODE: &CStr =
-    c"IDS_RESUMPTION_RAIL_THREADS_IPH_BODY_ONLY_AI_MODE";
-
-/// `"IDS_RESUMPTION_RAIL_IPH_OK_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RESUMPTION_RAIL_IPH_OK_BUTTON: &CStr = c"IDS_RESUMPTION_RAIL_IPH_OK_BUTTON";
 
 /// `"IDS_SAVED_TAB_GROUPS_UNSUPPORTED_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SAVED_TAB_GROUPS_UNSUPPORTED_ERROR: &CStr = c"IDS_SAVED_TAB_GROUPS_UNSUPPORTED_ERROR";
@@ -47141,6 +46022,23 @@ pub const IDS_TAB_GROUP_HEADER_CXMENU_FOCUS_GROUP: &CStr =
 pub const IDS_TAB_GROUP_HEADER_CXMENU_UNFOCUS_GROUP: &CStr =
     c"IDS_TAB_GROUP_HEADER_CXMENU_UNFOCUS_GROUP";
 
+/// `"IDS_TAB_GROUP_HEADER_UNFOCUS_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUP_HEADER_UNFOCUS_BUTTON: &CStr = c"IDS_TAB_GROUP_HEADER_UNFOCUS_BUTTON";
+
+/// `"IDS_TAB_GROUP_HEADER_UNFOCUS_BUTTON_AX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUP_HEADER_UNFOCUS_BUTTON_AX_LABEL: &CStr =
+    c"IDS_TAB_GROUP_HEADER_UNFOCUS_BUTTON_AX_LABEL";
+
+/// `"IDS_TAB_GROUP_HEADER_UNFOCUS_BUTTON_EPHEMERAL_AX_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUP_HEADER_UNFOCUS_BUTTON_EPHEMERAL_AX_LABEL: &CStr =
+    c"IDS_TAB_GROUP_HEADER_UNFOCUS_BUTTON_EPHEMERAL_AX_LABEL";
+
+/// `"IDS_TAB_GROUP_FOCUS_EXITED_TOAST_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUP_FOCUS_EXITED_TOAST_BODY: &CStr = c"IDS_TAB_GROUP_FOCUS_EXITED_TOAST_BODY";
+
+/// `"IDS_NON_GROUP_FOCUS_EXITED_TOAST_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NON_GROUP_FOCUS_EXITED_TOAST_BODY: &CStr = c"IDS_NON_GROUP_FOCUS_EXITED_TOAST_BODY";
+
 /// `"IDS_TAB_GROUP_HEADER_CXMENU_CREATE_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_GROUP_HEADER_CXMENU_CREATE_GROUP: &CStr =
     c"IDS_TAB_GROUP_HEADER_CXMENU_CREATE_GROUP";
@@ -47169,9 +46067,6 @@ pub const IDS_TAB_GROUP_HEADER_CXMENU_MANAGE_GROUP: &CStr =
 pub const IDS_TAB_GROUP_HEADER_CXMENU_CLOSE_GROUP: &CStr =
     c"IDS_TAB_GROUP_HEADER_CXMENU_CLOSE_GROUP";
 
-/// `"IDS_TAB_GROUP_HEADER_CXMENU_HIDE_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_GROUP_HEADER_CXMENU_HIDE_GROUP: &CStr = c"IDS_TAB_GROUP_HEADER_CXMENU_HIDE_GROUP";
-
 /// `"IDS_TAB_GROUP_HEADER_CXMENU_DELETE_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_GROUP_HEADER_CXMENU_DELETE_GROUP: &CStr =
     c"IDS_TAB_GROUP_HEADER_CXMENU_DELETE_GROUP";
@@ -47190,14 +46085,6 @@ pub const IDS_TAB_GROUP_HEADER_CXMENU_PIN_GROUP: &CStr = c"IDS_TAB_GROUP_HEADER_
 /// `"IDS_TAB_GROUP_HEADER_CXMENU_UNPIN_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_GROUP_HEADER_CXMENU_UNPIN_GROUP: &CStr =
     c"IDS_TAB_GROUP_HEADER_CXMENU_UNPIN_GROUP";
-
-/// `"IDS_TAB_GROUP_HEADER_CXMENU_CONVERT_GROUP_TO_BOOKMARK_FOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_GROUP_HEADER_CXMENU_CONVERT_GROUP_TO_BOOKMARK_FOLDER: &CStr =
-    c"IDS_TAB_GROUP_HEADER_CXMENU_CONVERT_GROUP_TO_BOOKMARK_FOLDER";
-
-/// `"IDS_TAB_GROUP_HEADER_CXMENU_SEND_FEEDBACK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TAB_GROUP_HEADER_CXMENU_SEND_FEEDBACK: &CStr =
-    c"IDS_TAB_GROUP_HEADER_CXMENU_SEND_FEEDBACK";
 
 /// `"IDS_TAB_GROUP_HEADER_BUBBLE_TITLE_PLACEHOLDER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_GROUP_HEADER_BUBBLE_TITLE_PLACEHOLDER: &CStr =
@@ -47231,10 +46118,6 @@ pub const IDS_DATA_SHARING_OWNER_STOP_SHARING_DIALOG_TITLE: &CStr =
 pub const IDS_DATA_SHARING_OWNER_REMOVE_MEMBER_DIALOG_TITLE: &CStr =
     c"IDS_DATA_SHARING_OWNER_REMOVE_MEMBER_DIALOG_TITLE";
 
-/// `"IDS_DATA_SHARING_OWNER_REMOVE_MEMBER_DIALOG_CONFIRM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DATA_SHARING_OWNER_REMOVE_MEMBER_DIALOG_CONFIRM: &CStr =
-    c"IDS_DATA_SHARING_OWNER_REMOVE_MEMBER_DIALOG_CONFIRM";
-
 /// `"IDS_DATA_SHARING_OWNER_DELETE_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DATA_SHARING_OWNER_DELETE_DIALOG_TITLE: &CStr =
     c"IDS_DATA_SHARING_OWNER_DELETE_DIALOG_TITLE";
@@ -47242,9 +46125,6 @@ pub const IDS_DATA_SHARING_OWNER_DELETE_DIALOG_TITLE: &CStr =
 /// `"IDS_DATA_SHARING_OWNER_DELETE_DIALOG_CONFIRM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DATA_SHARING_OWNER_DELETE_DIALOG_CONFIRM: &CStr =
     c"IDS_DATA_SHARING_OWNER_DELETE_DIALOG_CONFIRM";
-
-/// `"IDS_DATA_SHARING_PREVIEW_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DATA_SHARING_PREVIEW_DIALOG_TITLE: &CStr = c"IDS_DATA_SHARING_PREVIEW_DIALOG_TITLE";
 
 /// `"IDS_DATA_SHARING_PREVIEW_DIALOG_TITLE_ZERO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DATA_SHARING_PREVIEW_DIALOG_TITLE_ZERO: &CStr =
@@ -47265,9 +46145,6 @@ pub const IDS_DATA_SHARING_PREVIEW_DIALOG_CONFIRM: &CStr =
 /// `"IDS_DATA_SHARING_PREVIEW_DIALOG_DETAILS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DATA_SHARING_PREVIEW_DIALOG_DETAILS_TITLE: &CStr =
     c"IDS_DATA_SHARING_PREVIEW_DIALOG_DETAILS_TITLE";
-
-/// `"IDS_DATA_SHARING_LINK_FAILED_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DATA_SHARING_LINK_FAILED_TITLE: &CStr = c"IDS_DATA_SHARING_LINK_FAILED_TITLE";
 
 /// `"IDS_DATA_SHARING_LEAVE_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DATA_SHARING_LEAVE_DIALOG_TITLE: &CStr = c"IDS_DATA_SHARING_LEAVE_DIALOG_TITLE";
@@ -47301,14 +46178,6 @@ pub const IDS_DATA_SHARING_GOT_IT: &CStr = c"IDS_DATA_SHARING_GOT_IT";
 
 /// `"IDS_DATA_SHARING_SOMETHING_WRONG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DATA_SHARING_SOMETHING_WRONG: &CStr = c"IDS_DATA_SHARING_SOMETHING_WRONG";
-
-/// `"IDS_DATA_SHARING_ORGANIZATION_DISALLOW_SIGN_IN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DATA_SHARING_ORGANIZATION_DISALLOW_SIGN_IN: &CStr =
-    c"IDS_DATA_SHARING_ORGANIZATION_DISALLOW_SIGN_IN";
-
-/// `"IDS_DATA_SHARING_ORGANIZATION_LIMIT_SAVE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DATA_SHARING_ORGANIZATION_LIMIT_SAVE: &CStr =
-    c"IDS_DATA_SHARING_ORGANIZATION_LIMIT_SAVE";
 
 /// `"IDS_DATA_SHARING_SIGNED_OUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DATA_SHARING_SIGNED_OUT: &CStr = c"IDS_DATA_SHARING_SIGNED_OUT";
@@ -47373,9 +46242,6 @@ pub const IDS_DATA_SHARING_PREVIEW_DIALOG_BODY: &CStr = c"IDS_DATA_SHARING_PREVI
 /// `"IDS_DATA_SHARING_PREVIEW_DIALOG_DETAILS_TABS_IN_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DATA_SHARING_PREVIEW_DIALOG_DETAILS_TABS_IN_GROUP: &CStr =
     c"IDS_DATA_SHARING_PREVIEW_DIALOG_DETAILS_TABS_IN_GROUP";
-
-/// `"IDS_DATA_SHARING_LINK_FAILED_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DATA_SHARING_LINK_FAILED_BODY: &CStr = c"IDS_DATA_SHARING_LINK_FAILED_BODY";
 
 /// `"IDS_DATA_SHARING_JOIN_GROUP_JOIN_AS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DATA_SHARING_JOIN_GROUP_JOIN_AS: &CStr = c"IDS_DATA_SHARING_JOIN_GROUP_JOIN_AS";
@@ -47458,14 +46324,6 @@ pub const IDS_DATA_SHARING_SHARE_ERROR_BODY: &CStr = c"IDS_DATA_SHARING_SHARE_ER
 
 /// `"IDS_DATA_SHARING_JOIN_WARNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DATA_SHARING_JOIN_WARNING: &CStr = c"IDS_DATA_SHARING_JOIN_WARNING";
-
-/// `"IDS_DATA_SHARING_ORGANIZATION_DISALLOW_SIGN_IN_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DATA_SHARING_ORGANIZATION_DISALLOW_SIGN_IN_BODY: &CStr =
-    c"IDS_DATA_SHARING_ORGANIZATION_DISALLOW_SIGN_IN_BODY";
-
-/// `"IDS_DATA_SHARING_ORGANIZATION_LIMIT_SAVE_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DATA_SHARING_ORGANIZATION_LIMIT_SAVE_BODY: &CStr =
-    c"IDS_DATA_SHARING_ORGANIZATION_LIMIT_SAVE_BODY";
 
 /// `"IDS_DATA_SHARING_SIGNED_OUT_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DATA_SHARING_SIGNED_OUT_BODY: &CStr = c"IDS_DATA_SHARING_SIGNED_OUT_BODY";
@@ -47685,13 +46543,6 @@ pub const IDS_MEDIA_SCREEN_CAPTURE_NOTIFICATION_SOURCE: &CStr =
 /// `"IDS_MEDIA_SCREEN_CAPTURE_NOTIFICATION_STOP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MEDIA_SCREEN_CAPTURE_NOTIFICATION_STOP: &CStr =
     c"IDS_MEDIA_SCREEN_CAPTURE_NOTIFICATION_STOP";
-
-/// `"IDS_PLATFORM_KEYS_SELECT_CERT_DIALOG_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PLATFORM_KEYS_SELECT_CERT_DIALOG_TEXT: &CStr =
-    c"IDS_PLATFORM_KEYS_SELECT_CERT_DIALOG_TEXT";
-
-/// `"IDS_UNSAFE_FRAME_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_UNSAFE_FRAME_MESSAGE: &CStr = c"IDS_UNSAFE_FRAME_MESSAGE";
 
 /// `"IDS_CLIENT_CERT_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CLIENT_CERT_DIALOG_TITLE: &CStr = c"IDS_CLIENT_CERT_DIALOG_TITLE";
@@ -47957,17 +46808,6 @@ pub const IDS_SHOW_WINDOW_DECORATIONS: &CStr = c"IDS_SHOW_WINDOW_DECORATIONS";
 /// `"IDS_SEND_TAB_TO_SELF_SEND_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SEND_TAB_TO_SELF_SEND_BUTTON_LABEL: &CStr = c"IDS_SEND_TAB_TO_SELF_SEND_BUTTON_LABEL";
 
-/// `"IDS_OMNIBOX_TOOLTIP_SEND_TAB_TO_SELF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OMNIBOX_TOOLTIP_SEND_TAB_TO_SELF: &CStr = c"IDS_OMNIBOX_TOOLTIP_SEND_TAB_TO_SELF";
-
-/// `"IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_FROM_DEVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_FROM_DEVICE: &CStr =
-    c"IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_FROM_DEVICE";
-
-/// `"IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_TITLE: &CStr =
-    c"IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_TITLE";
-
 /// `"IDS_SEND_TAB_TO_SELF_DEVICE_PICKER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SEND_TAB_TO_SELF_DEVICE_PICKER_TITLE: &CStr =
     c"IDS_SEND_TAB_TO_SELF_DEVICE_PICKER_TITLE";
@@ -47975,18 +46815,6 @@ pub const IDS_SEND_TAB_TO_SELF_DEVICE_PICKER_TITLE: &CStr =
 /// `"IDS_SEND_TAB_TO_SELF_DEVICE_PICKER_SUBTITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SEND_TAB_TO_SELF_DEVICE_PICKER_SUBTITLE: &CStr =
     c"IDS_SEND_TAB_TO_SELF_DEVICE_PICKER_SUBTITLE";
-
-/// `"IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_BUTTON_LABEL: &CStr =
-    c"IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_BUTTON_LABEL";
-
-/// `"IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_BUTTON_A11Y_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_BUTTON_A11Y_NAME: &CStr =
-    c"IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_BUTTON_A11Y_NAME";
-
-/// `"IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_BUTTON_HINT_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_BUTTON_HINT_TEXT: &CStr =
-    c"IDS_TOOLBAR_BUTTON_SEND_TAB_TO_SELF_BUTTON_HINT_TEXT";
 
 /// `"IDS_MENU_SEND_TAB_TO_SELF"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MENU_SEND_TAB_TO_SELF: &CStr = c"IDS_MENU_SEND_TAB_TO_SELF";
@@ -48004,20 +46832,19 @@ pub const IDS_SEND_TAB_TO_SELF_DEVICE_LABEL: &CStr = c"IDS_SEND_TAB_TO_SELF_DEVI
 /// `"IDS_SEND_TAB_TO_SELF_MANAGE_DEVICES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SEND_TAB_TO_SELF_MANAGE_DEVICES: &CStr = c"IDS_SEND_TAB_TO_SELF_MANAGE_DEVICES";
 
+/// `"IDS_SEND_TAB_TO_SELF_NO_OTHER_DEVICE_FOUND_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SEND_TAB_TO_SELF_NO_OTHER_DEVICE_FOUND_TITLE: &CStr =
+    c"IDS_SEND_TAB_TO_SELF_NO_OTHER_DEVICE_FOUND_TITLE";
+
+/// `"IDS_SEND_TAB_TO_SELF_SIGN_IN_ON_PHONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SEND_TAB_TO_SELF_SIGN_IN_ON_PHONE: &CStr = c"IDS_SEND_TAB_TO_SELF_SIGN_IN_ON_PHONE";
+
 /// `"IDS_SEND_TAB_TO_SELF_SENDING_ANNOUNCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SEND_TAB_TO_SELF_SENDING_ANNOUNCE: &CStr = c"IDS_SEND_TAB_TO_SELF_SENDING_ANNOUNCE";
 
-/// `"IDS_SEND_TAB_TO_SELF_MANAGE_DEVICES_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SEND_TAB_TO_SELF_MANAGE_DEVICES_LINK: &CStr =
-    c"IDS_SEND_TAB_TO_SELF_MANAGE_DEVICES_LINK";
-
-/// `"IDS_SEND_TAB_TO_SELF_SIGN_IN_PROMO_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SEND_TAB_TO_SELF_SIGN_IN_PROMO_LABEL: &CStr =
-    c"IDS_SEND_TAB_TO_SELF_SIGN_IN_PROMO_LABEL";
-
-/// `"IDS_SEND_TAB_TO_SELF_NO_TARGET_DEVICE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SEND_TAB_TO_SELF_NO_TARGET_DEVICE_LABEL: &CStr =
-    c"IDS_SEND_TAB_TO_SELF_NO_TARGET_DEVICE_LABEL";
+/// `"IDS_SEND_TAB_TO_SELF_NO_TARGET_DEVICE_BODY_QR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SEND_TAB_TO_SELF_NO_TARGET_DEVICE_BODY_QR: &CStr =
+    c"IDS_SEND_TAB_TO_SELF_NO_TARGET_DEVICE_BODY_QR";
 
 /// `"IDS_SEND_TAB_TO_SELF_SIGN_IN_PROMO_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SEND_TAB_TO_SELF_SIGN_IN_PROMO_BODY: &CStr =
@@ -48061,9 +46888,6 @@ pub const IDS_CONTEXT_MENU_GENERATE_QR_CODE_PAGE: &CStr = c"IDS_CONTEXT_MENU_GEN
 pub const IDS_CONTEXT_MENU_GENERATE_QR_CODE_IMAGE: &CStr =
     c"IDS_CONTEXT_MENU_GENERATE_QR_CODE_IMAGE";
 
-/// `"IDS_CONTEXT_MENU_GENERATE_QR_CODE_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXT_MENU_GENERATE_QR_CODE_LINK: &CStr = c"IDS_CONTEXT_MENU_GENERATE_QR_CODE_LINK";
-
 /// `"IDS_OMNIBOX_QRCODE_GENERATOR_ICON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_QRCODE_GENERATOR_ICON_LABEL: &CStr =
     c"IDS_OMNIBOX_QRCODE_GENERATOR_ICON_LABEL";
@@ -48103,9 +46927,6 @@ pub const IDS_BROWSER_SHARING_QR_CODE_DIALOG_ERROR_TOO_LONG: &CStr =
 pub const IDS_BROWSER_SHARING_QR_CODE_DIALOG_ERROR_UNKNOWN: &CStr =
     c"IDS_BROWSER_SHARING_QR_CODE_DIALOG_ERROR_UNKNOWN";
 
-/// `"IDS_SHARING_HUB_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SHARING_HUB_TITLE: &CStr = c"IDS_SHARING_HUB_TITLE";
-
 /// `"IDS_SHARING_HUB_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SHARING_HUB_TOOLTIP: &CStr = c"IDS_SHARING_HUB_TOOLTIP";
 
@@ -48121,9 +46942,6 @@ pub const IDS_SHARING_HUB_SAVE_PAGE_LABEL: &CStr = c"IDS_SHARING_HUB_SAVE_PAGE_L
 /// `"IDS_SHARING_HUB_MEDIA_ROUTER_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SHARING_HUB_MEDIA_ROUTER_LABEL: &CStr = c"IDS_SHARING_HUB_MEDIA_ROUTER_LABEL";
 
-/// `"IDS_SHARING_HUB_SHARE_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SHARING_HUB_SHARE_LABEL: &CStr = c"IDS_SHARING_HUB_SHARE_LABEL";
-
 /// `"IDS_BROWSER_SHARING_SCREENSHOT_POST_CAPTURE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_BROWSER_SHARING_SCREENSHOT_POST_CAPTURE_TITLE: &CStr =
     c"IDS_BROWSER_SHARING_SCREENSHOT_POST_CAPTURE_TITLE";
@@ -48131,9 +46949,6 @@ pub const IDS_BROWSER_SHARING_SCREENSHOT_POST_CAPTURE_TITLE: &CStr =
 /// `"IDS_BROWSER_SHARING_SCREENSHOT_DIALOG_DOWNLOAD_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_BROWSER_SHARING_SCREENSHOT_DIALOG_DOWNLOAD_BUTTON_LABEL: &CStr =
     c"IDS_BROWSER_SHARING_SCREENSHOT_DIALOG_DOWNLOAD_BUTTON_LABEL";
-
-/// `"IDS_CONTEXT_MENU_PASTE_FROM_CLIPBOARD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTEXT_MENU_PASTE_FROM_CLIPBOARD: &CStr = c"IDS_CONTEXT_MENU_PASTE_FROM_CLIPBOARD";
 
 /// `"IDS_SHARING_REMOTE_COPY_NOTIFICATION_TITLE_TEXT_CONTENT_UNKNOWN_DEVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SHARING_REMOTE_COPY_NOTIFICATION_TITLE_TEXT_CONTENT_UNKNOWN_DEVICE: &CStr =
@@ -48155,78 +46970,11 @@ pub const IDS_SHARING_REMOTE_COPY_NOTIFICATION_TITLE_IMAGE_CONTENT: &CStr =
 pub const IDS_SHARING_REMOTE_COPY_NOTIFICATION_DESCRIPTION: &CStr =
     c"IDS_SHARING_REMOTE_COPY_NOTIFICATION_DESCRIPTION";
 
-/// `"IDS_CONTENT_CONTEXT_SHARING_CLICK_TO_CALL_MULTIPLE_DEVICES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_SHARING_CLICK_TO_CALL_MULTIPLE_DEVICES: &CStr =
-    c"IDS_CONTENT_CONTEXT_SHARING_CLICK_TO_CALL_MULTIPLE_DEVICES";
-
-/// `"IDS_CONTENT_CONTEXT_SHARING_CLICK_TO_CALL_SINGLE_DEVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CONTENT_CONTEXT_SHARING_CLICK_TO_CALL_SINGLE_DEVICE: &CStr =
-    c"IDS_CONTENT_CONTEXT_SHARING_CLICK_TO_CALL_SINGLE_DEVICE";
-
-/// `"IDS_COLLECTED_COOKIES_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_DIALOG_TITLE: &CStr = c"IDS_COLLECTED_COOKIES_DIALOG_TITLE";
-
-/// `"IDS_COLLECTED_COOKIES_ALLOWED_COOKIES_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_ALLOWED_COOKIES_LABEL: &CStr =
-    c"IDS_COLLECTED_COOKIES_ALLOWED_COOKIES_LABEL";
-
-/// `"IDS_COLLECTED_COOKIES_BLOCKED_COOKIES_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_BLOCKED_COOKIES_LABEL: &CStr =
-    c"IDS_COLLECTED_COOKIES_BLOCKED_COOKIES_LABEL";
-
-/// `"IDS_COLLECTED_COOKIES_BLOCKED_THIRD_PARTY_BLOCKING_ENABLED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_BLOCKED_THIRD_PARTY_BLOCKING_ENABLED: &CStr =
-    c"IDS_COLLECTED_COOKIES_BLOCKED_THIRD_PARTY_BLOCKING_ENABLED";
-
-/// `"IDS_COLLECTED_COOKIES_ALLOW_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_ALLOW_BUTTON: &CStr = c"IDS_COLLECTED_COOKIES_ALLOW_BUTTON";
-
-/// `"IDS_COLLECTED_COOKIES_SESSION_ONLY_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_SESSION_ONLY_BUTTON: &CStr =
-    c"IDS_COLLECTED_COOKIES_SESSION_ONLY_BUTTON";
-
-/// `"IDS_COLLECTED_COOKIES_BLOCK_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_BLOCK_BUTTON: &CStr = c"IDS_COLLECTED_COOKIES_BLOCK_BUTTON";
-
-/// `"IDS_COLLECTED_COOKIES_ALLOW_RULE_CREATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_ALLOW_RULE_CREATED: &CStr =
-    c"IDS_COLLECTED_COOKIES_ALLOW_RULE_CREATED";
-
-/// `"IDS_COLLECTED_COOKIES_BLOCK_RULE_CREATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_BLOCK_RULE_CREATED: &CStr =
-    c"IDS_COLLECTED_COOKIES_BLOCK_RULE_CREATED";
-
-/// `"IDS_COLLECTED_COOKIES_SESSION_RULE_CREATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_SESSION_RULE_CREATED: &CStr =
-    c"IDS_COLLECTED_COOKIES_SESSION_RULE_CREATED";
-
-/// `"IDS_COLLECTED_COOKIES_ALLOWED_COOKIES_TAB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_ALLOWED_COOKIES_TAB_LABEL: &CStr =
-    c"IDS_COLLECTED_COOKIES_ALLOWED_COOKIES_TAB_LABEL";
-
-/// `"IDS_COLLECTED_COOKIES_BLOCKED_COOKIES_TAB_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_BLOCKED_COOKIES_TAB_LABEL: &CStr =
-    c"IDS_COLLECTED_COOKIES_BLOCKED_COOKIES_TAB_LABEL";
-
-/// `"IDS_COLLECTED_COOKIES_ALLOWED_AUX_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_ALLOWED_AUX_TEXT: &CStr = c"IDS_COLLECTED_COOKIES_ALLOWED_AUX_TEXT";
-
-/// `"IDS_COLLECTED_COOKIES_BLOCKED_AUX_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_BLOCKED_AUX_TEXT: &CStr = c"IDS_COLLECTED_COOKIES_BLOCKED_AUX_TEXT";
-
-/// `"IDS_COLLECTED_COOKIES_CLEAR_ON_EXIT_AUX_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_CLEAR_ON_EXIT_AUX_TEXT: &CStr =
-    c"IDS_COLLECTED_COOKIES_CLEAR_ON_EXIT_AUX_TEXT";
-
 /// `"IDS_COLLECTED_COOKIES_INFOBAR_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_COLLECTED_COOKIES_INFOBAR_MESSAGE: &CStr = c"IDS_COLLECTED_COOKIES_INFOBAR_MESSAGE";
 
 /// `"IDS_COLLECTED_COOKIES_INFOBAR_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_COLLECTED_COOKIES_INFOBAR_BUTTON: &CStr = c"IDS_COLLECTED_COOKIES_INFOBAR_BUTTON";
-
-/// `"IDS_COLLECTED_COOKIES_PARTITIONED_COOKIE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COLLECTED_COOKIES_PARTITIONED_COOKIE: &CStr =
-    c"IDS_COLLECTED_COOKIES_PARTITIONED_COOKIE";
 
 /// `"IDS_PAGE_SPECIFIC_SITE_DATA_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PAGE_SPECIFIC_SITE_DATA_DIALOG_TITLE: &CStr =
@@ -48322,25 +47070,14 @@ pub const IDS_ACCNAME_INFOBAR_CONTAINER: &CStr = c"IDS_ACCNAME_INFOBAR_CONTAINER
 /// `"IDS_ACCNAME_INFOBAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCNAME_INFOBAR: &CStr = c"IDS_ACCNAME_INFOBAR";
 
+/// `"IDS_INFOBAR_PENDING_COUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_INFOBAR_PENDING_COUNT: &CStr = c"IDS_INFOBAR_PENDING_COUNT";
+
+/// `"IDS_INFOBAR_PENDING_COUNT_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_INFOBAR_PENDING_COUNT_TOOLTIP: &CStr = c"IDS_INFOBAR_PENDING_COUNT_TOOLTIP";
+
 /// `"IDS_ONE_CLICK_BUBBLE_UNDO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ONE_CLICK_BUBBLE_UNDO: &CStr = c"IDS_ONE_CLICK_BUBBLE_UNDO";
-
-/// `"IDS_ENTERPRISE_SIGNIN_CANCEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ENTERPRISE_SIGNIN_CANCEL: &CStr = c"IDS_ENTERPRISE_SIGNIN_CANCEL";
-
-/// `"IDS_ENTERPRISE_SIGNIN_CREATE_NEW_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ENTERPRISE_SIGNIN_CREATE_NEW_PROFILE: &CStr =
-    c"IDS_ENTERPRISE_SIGNIN_CREATE_NEW_PROFILE";
-
-/// `"IDS_ENTERPRISE_SIGNIN_CREATE_NEW_WORK_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ENTERPRISE_SIGNIN_CREATE_NEW_WORK_PROFILE: &CStr =
-    c"IDS_ENTERPRISE_SIGNIN_CREATE_NEW_WORK_PROFILE";
-
-/// `"IDS_ENTERPRISE_SIGNIN_CONTINUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ENTERPRISE_SIGNIN_CONTINUE: &CStr = c"IDS_ENTERPRISE_SIGNIN_CONTINUE";
-
-/// `"IDS_ENTERPRISE_SIGNIN_ALERT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ENTERPRISE_SIGNIN_ALERT: &CStr = c"IDS_ENTERPRISE_SIGNIN_ALERT";
 
 /// `"IDS_PROFILE_WILL_BE_DELETED_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROFILE_WILL_BE_DELETED_DIALOG_TITLE: &CStr =
@@ -48382,69 +47119,6 @@ pub const IDS_BROWSER_MANAGED_AND_PROFILE_MANAGED_BY_TOOLTIP: &CStr =
 pub const IDS_BROWSER_AND_PROFILE_DIFFERENT_MANAGED_BY_TOOLTIP: &CStr =
     c"IDS_BROWSER_AND_PROFILE_DIFFERENT_MANAGED_BY_TOOLTIP";
 
-/// `"IDS_COOKIES_COOKIE_EXPIRES_SESSION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_COOKIE_EXPIRES_SESSION: &CStr = c"IDS_COOKIES_COOKIE_EXPIRES_SESSION";
-
-/// `"IDS_COOKIES_COOKIE_SENDFOR_ANY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_COOKIE_SENDFOR_ANY: &CStr = c"IDS_COOKIES_COOKIE_SENDFOR_ANY";
-
-/// `"IDS_COOKIES_COOKIE_SENDFOR_SECURE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_COOKIE_SENDFOR_SECURE: &CStr = c"IDS_COOKIES_COOKIE_SENDFOR_SECURE";
-
-/// `"IDS_COOKIES_COOKIE_SENDFOR_SAME_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_COOKIE_SENDFOR_SAME_SITE: &CStr = c"IDS_COOKIES_COOKIE_SENDFOR_SAME_SITE";
-
-/// `"IDS_COOKIES_COOKIE_SENDFOR_SECURE_SAME_SITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_COOKIE_SENDFOR_SECURE_SAME_SITE: &CStr =
-    c"IDS_COOKIES_COOKIE_SENDFOR_SECURE_SAME_SITE";
-
-/// `"IDS_COOKIES_COOKIE_ACCESSIBLE_TO_SCRIPT_YES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_COOKIE_ACCESSIBLE_TO_SCRIPT_YES: &CStr =
-    c"IDS_COOKIES_COOKIE_ACCESSIBLE_TO_SCRIPT_YES";
-
-/// `"IDS_COOKIES_COOKIE_ACCESSIBLE_TO_SCRIPT_NO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_COOKIE_ACCESSIBLE_TO_SCRIPT_NO: &CStr =
-    c"IDS_COOKIES_COOKIE_ACCESSIBLE_TO_SCRIPT_NO";
-
-/// `"IDS_COOKIES_COOKIES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_COOKIES: &CStr = c"IDS_COOKIES_COOKIES";
-
-/// `"IDS_COOKIES_WEB_DATABASES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_WEB_DATABASES: &CStr = c"IDS_COOKIES_WEB_DATABASES";
-
-/// `"IDS_COOKIES_LOCAL_STORAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_LOCAL_STORAGE: &CStr = c"IDS_COOKIES_LOCAL_STORAGE";
-
-/// `"IDS_COOKIES_SESSION_STORAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_SESSION_STORAGE: &CStr = c"IDS_COOKIES_SESSION_STORAGE";
-
-/// `"IDS_COOKIES_INDEXED_DBS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_INDEXED_DBS: &CStr = c"IDS_COOKIES_INDEXED_DBS";
-
-/// `"IDS_COOKIES_FILE_SYSTEMS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_FILE_SYSTEMS: &CStr = c"IDS_COOKIES_FILE_SYSTEMS";
-
-/// `"IDS_COOKIES_FILE_SYSTEM_USAGE_NONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_FILE_SYSTEM_USAGE_NONE: &CStr = c"IDS_COOKIES_FILE_SYSTEM_USAGE_NONE";
-
-/// `"IDS_COOKIES_SERVICE_WORKER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_SERVICE_WORKER: &CStr = c"IDS_COOKIES_SERVICE_WORKER";
-
-/// `"IDS_COOKIES_SERVICE_WORKERS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_SERVICE_WORKERS: &CStr = c"IDS_COOKIES_SERVICE_WORKERS";
-
-/// `"IDS_COOKIES_SHARED_WORKERS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_SHARED_WORKERS: &CStr = c"IDS_COOKIES_SHARED_WORKERS";
-
-/// `"IDS_COOKIES_CACHE_STORAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_COOKIES_CACHE_STORAGE: &CStr = c"IDS_COOKIES_CACHE_STORAGE";
-
-/// `"IDS_APP_DEFAULT_PAGE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_DEFAULT_PAGE_NAME: &CStr = c"IDS_APP_DEFAULT_PAGE_NAME";
-
-/// `"IDS_APP_LAUNCHER_TAB_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_LAUNCHER_TAB_TITLE: &CStr = c"IDS_APP_LAUNCHER_TAB_TITLE";
-
 /// `"IDS_NEW_TAB_GUEST_SESSION_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_TAB_GUEST_SESSION_HEADING: &CStr = c"IDS_NEW_TAB_GUEST_SESSION_HEADING";
 
@@ -48455,17 +47129,6 @@ pub const IDS_NEW_TAB_GUEST_SESSION_DESCRIPTION: &CStr = c"IDS_NEW_TAB_GUEST_SES
 pub const IDS_NEW_TAB_GUEST_SESSION_LEARN_MORE_ACCESSIBILITY_TEXT: &CStr =
     c"IDS_NEW_TAB_GUEST_SESSION_LEARN_MORE_ACCESSIBILITY_TEXT";
 
-/// `"IDS_NEW_TAB_ENTERPRISE_GUEST_SESSION_LEARN_MORE_ACCESSIBILITY_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_TAB_ENTERPRISE_GUEST_SESSION_LEARN_MORE_ACCESSIBILITY_TEXT: &CStr =
-    c"IDS_NEW_TAB_ENTERPRISE_GUEST_SESSION_LEARN_MORE_ACCESSIBILITY_TEXT";
-
-/// `"IDS_NEW_TAB_TILE_GRID_ACCESSIBLE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_TAB_TILE_GRID_ACCESSIBLE_DESCRIPTION: &CStr =
-    c"IDS_NEW_TAB_TILE_GRID_ACCESSIBLE_DESCRIPTION";
-
-/// `"IDS_NEW_TAB_APP_INSTALL_HINT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_TAB_APP_INSTALL_HINT_LABEL: &CStr = c"IDS_NEW_TAB_APP_INSTALL_HINT_LABEL";
-
 /// `"IDS_NEW_TAB_MOST_VISITED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_TAB_MOST_VISITED: &CStr = c"IDS_NEW_TAB_MOST_VISITED";
 
@@ -48475,19 +47138,6 @@ pub const IDS_NEW_TAB_RESTORE_THUMBNAILS_SHORT_LINK: &CStr =
 
 /// `"IDS_NEW_TAB_ATTRIBUTION_INTRO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_TAB_ATTRIBUTION_INTRO: &CStr = c"IDS_NEW_TAB_ATTRIBUTION_INTRO";
-
-/// `"IDS_NEW_TAB_THUMBNAIL_REMOVED_NOTIFICATION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_TAB_THUMBNAIL_REMOVED_NOTIFICATION: &CStr =
-    c"IDS_NEW_TAB_THUMBNAIL_REMOVED_NOTIFICATION";
-
-/// `"IDS_NEW_TAB_REMOVE_THUMBNAIL_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_TAB_REMOVE_THUMBNAIL_TOOLTIP: &CStr = c"IDS_NEW_TAB_REMOVE_THUMBNAIL_TOOLTIP";
-
-/// `"IDS_NEW_TAB_PAGE_SWITCHER_CHANGE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_TAB_PAGE_SWITCHER_CHANGE_TITLE: &CStr = c"IDS_NEW_TAB_PAGE_SWITCHER_CHANGE_TITLE";
-
-/// `"IDS_NEW_TAB_PAGE_SWITCHER_SAME_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_TAB_PAGE_SWITCHER_SAME_TITLE: &CStr = c"IDS_NEW_TAB_PAGE_SWITCHER_SAME_TITLE";
 
 /// `"IDS_NEW_TAB_VOICE_AUDIO_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_TAB_VOICE_AUDIO_ERROR: &CStr = c"IDS_NEW_TAB_VOICE_AUDIO_ERROR";
@@ -48532,50 +47182,20 @@ pub const IDS_NEW_TAB_VOICE_TRY_AGAIN: &CStr = c"IDS_NEW_TAB_VOICE_TRY_AGAIN";
 /// `"IDS_NEW_TAB_VOICE_WAITING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_TAB_VOICE_WAITING: &CStr = c"IDS_NEW_TAB_VOICE_WAITING";
 
-/// `"IDS_NEW_TAB_VOICE_SEARCH_CLOSED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_TAB_VOICE_SEARCH_CLOSED: &CStr = c"IDS_NEW_TAB_VOICE_SEARCH_CLOSED";
-
-/// `"IDS_FUSEBOX_VOICE_SEARCH_TRANSCRIBING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FUSEBOX_VOICE_SEARCH_TRANSCRIBING: &CStr = c"IDS_FUSEBOX_VOICE_SEARCH_TRANSCRIBING";
-
 /// `"IDS_FUSEBOX_VOICE_SEARCH_STOP_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FUSEBOX_VOICE_SEARCH_STOP_TITLE: &CStr = c"IDS_FUSEBOX_VOICE_SEARCH_STOP_TITLE";
-
-/// `"IDS_NEW_TAB_APP_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_TAB_APP_OPTIONS: &CStr = c"IDS_NEW_TAB_APP_OPTIONS";
 
 /// `"IDS_NEW_TAB_APP_DETAILS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NEW_TAB_APP_DETAILS: &CStr = c"IDS_NEW_TAB_APP_DETAILS";
 
-/// `"IDS_NEW_TAB_APP_CREATE_SHORTCUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_TAB_APP_CREATE_SHORTCUT: &CStr = c"IDS_NEW_TAB_APP_CREATE_SHORTCUT";
-
-/// `"IDS_NEW_TAB_APP_INSTALL_LOCALLY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NEW_TAB_APP_INSTALL_LOCALLY: &CStr = c"IDS_NEW_TAB_APP_INSTALL_LOCALLY";
-
 /// `"IDS_APP_CONTEXT_MENU_SHOW_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APP_CONTEXT_MENU_SHOW_INFO: &CStr = c"IDS_APP_CONTEXT_MENU_SHOW_INFO";
-
-/// `"IDS_APP_CONTEXT_MENU_OPEN_PINNED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_CONTEXT_MENU_OPEN_PINNED: &CStr = c"IDS_APP_CONTEXT_MENU_OPEN_PINNED";
-
-/// `"IDS_APP_CONTEXT_MENU_OPEN_REGULAR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_CONTEXT_MENU_OPEN_REGULAR: &CStr = c"IDS_APP_CONTEXT_MENU_OPEN_REGULAR";
 
 /// `"IDS_APP_CONTEXT_MENU_OPEN_WINDOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APP_CONTEXT_MENU_OPEN_WINDOW: &CStr = c"IDS_APP_CONTEXT_MENU_OPEN_WINDOW";
 
-/// `"IDS_APP_CONTEXT_MENU_OPEN_FULLSCREEN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_CONTEXT_MENU_OPEN_FULLSCREEN: &CStr = c"IDS_APP_CONTEXT_MENU_OPEN_FULLSCREEN";
-
-/// `"IDS_APP_CONTEXT_MENU_OPEN_MAXIMIZED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_CONTEXT_MENU_OPEN_MAXIMIZED: &CStr = c"IDS_APP_CONTEXT_MENU_OPEN_MAXIMIZED";
-
 /// `"IDS_APP_CONTEXT_MENU_OPEN_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APP_CONTEXT_MENU_OPEN_TAB: &CStr = c"IDS_APP_CONTEXT_MENU_OPEN_TAB";
-
-/// `"IDS_APP_CONTEXT_MENU_RUN_ON_OS_LOGIN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_CONTEXT_MENU_RUN_ON_OS_LOGIN: &CStr = c"IDS_APP_CONTEXT_MENU_RUN_ON_OS_LOGIN";
 
 /// `"IDS_APPS_PAGE_DEPRECATED_APP_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APPS_PAGE_DEPRECATED_APP_TITLE: &CStr = c"IDS_APPS_PAGE_DEPRECATED_APP_TITLE";
@@ -48600,97 +47220,12 @@ pub const IDS_DEVICE_SIGNALS_CONSENT_DIALOG_BODY_TEXT: &CStr =
 pub const IDS_DEVICE_SIGNALS_CONSENT_DIALOG_DEFAULT_BODY_TEXT: &CStr =
     c"IDS_DEVICE_SIGNALS_CONSENT_DIALOG_DEFAULT_BODY_TEXT";
 
-/// `"IDS_SYNC_CONFIRMATION_SETTINGS_INFO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_SETTINGS_INFO: &CStr = c"IDS_SYNC_CONFIRMATION_SETTINGS_INFO";
-
-/// `"IDS_SYNC_CONFIRMATION_CONFIRM_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_CONFIRM_BUTTON_LABEL: &CStr =
-    c"IDS_SYNC_CONFIRMATION_CONFIRM_BUTTON_LABEL";
-
-/// `"IDS_SYNC_CONFIRMATION_SETTINGS_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_SETTINGS_BUTTON_LABEL: &CStr =
-    c"IDS_SYNC_CONFIRMATION_SETTINGS_BUTTON_LABEL";
-
-/// `"IDS_SYNC_CONFIRMATION_REFRESHED_SETTINGS_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_REFRESHED_SETTINGS_BUTTON_LABEL: &CStr =
-    c"IDS_SYNC_CONFIRMATION_REFRESHED_SETTINGS_BUTTON_LABEL";
-
-/// `"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_TITLE: &CStr =
-    c"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_TITLE";
-
-/// `"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_INFO_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_INFO_TITLE: &CStr =
-    c"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_INFO_TITLE";
-
-/// `"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_INFO_TITLE_SIGNIN_INTERCEPT_V2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_INFO_TITLE_SIGNIN_INTERCEPT_V2: &CStr =
-    c"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_INFO_TITLE_SIGNIN_INTERCEPT_V2";
-
-/// `"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_BOOKMARKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_BOOKMARKS: &CStr =
-    c"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_BOOKMARKS";
-
-/// `"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_READING_LIST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_READING_LIST: &CStr =
-    c"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_READING_LIST";
-
-/// `"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_AUTOFILL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_AUTOFILL: &CStr =
-    c"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_AUTOFILL";
-
-/// `"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_EXTENSIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_EXTENSIONS: &CStr =
-    c"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_EXTENSIONS";
-
-/// `"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_HISTORY_AND_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_HISTORY_AND_MORE: &CStr =
-    c"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_HISTORY_AND_MORE";
-
-/// `"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_INFO_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_INFO_DESC: &CStr =
-    c"IDS_SYNC_CONFIRMATION_TANGIBLE_SYNC_INFO_DESC";
-
-/// `"IDS_SYNC_CONFIRMATION_WELCOME_TITLE_SIGNIN_INTERCEPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_WELCOME_TITLE_SIGNIN_INTERCEPT: &CStr =
-    c"IDS_SYNC_CONFIRMATION_WELCOME_TITLE_SIGNIN_INTERCEPT";
-
-/// `"IDS_SYNC_CONFIRMATION_TURN_ON_SYNC_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_CONFIRMATION_TURN_ON_SYNC_BUTTON_LABEL: &CStr =
-    c"IDS_SYNC_CONFIRMATION_TURN_ON_SYNC_BUTTON_LABEL";
-
-/// `"IDS_SYNC_DISABLED_CONFIRMATION_CHROME_SYNC_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_DISABLED_CONFIRMATION_CHROME_SYNC_TITLE: &CStr =
-    c"IDS_SYNC_DISABLED_CONFIRMATION_CHROME_SYNC_TITLE";
-
-/// `"IDS_SYNC_DISABLED_CONFIRMATION_DETAILS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_DISABLED_CONFIRMATION_DETAILS: &CStr = c"IDS_SYNC_DISABLED_CONFIRMATION_DETAILS";
-
-/// `"IDS_SYNC_DISABLED_CONFIRMATION_CONFIRM_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_DISABLED_CONFIRMATION_CONFIRM_BUTTON_LABEL: &CStr =
-    c"IDS_SYNC_DISABLED_CONFIRMATION_CONFIRM_BUTTON_LABEL";
-
-/// `"IDS_SYNC_DISABLED_CONFIRMATION_CONFIRM_BUTTON_MANAGED_ACCOUNT_SIGNOUT_DISALLOWED_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_DISABLED_CONFIRMATION_CONFIRM_BUTTON_MANAGED_ACCOUNT_SIGNOUT_DISALLOWED_LABEL:
-    &CStr =
-    c"IDS_SYNC_DISABLED_CONFIRMATION_CONFIRM_BUTTON_MANAGED_ACCOUNT_SIGNOUT_DISALLOWED_LABEL";
-
-/// `"IDS_SYNC_DISABLED_CONFIRMATION_UNDO_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_DISABLED_CONFIRMATION_UNDO_BUTTON_LABEL: &CStr =
-    c"IDS_SYNC_DISABLED_CONFIRMATION_UNDO_BUTTON_LABEL";
-
 /// `"IDS_SYNC_LOADING_CONFIRMATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_LOADING_CONFIRMATION_TITLE: &CStr = c"IDS_SYNC_LOADING_CONFIRMATION_TITLE";
 
 /// `"IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_NEW_PROFILE_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_NEW_PROFILE_BUTTON_LABEL: &CStr =
     c"IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_NEW_PROFILE_BUTTON_LABEL";
-
-/// `"IDS_SIGNIN_QRCODE_BANNER_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIGNIN_QRCODE_BANNER_TITLE: &CStr = c"IDS_SIGNIN_QRCODE_BANNER_TITLE";
-
-/// `"IDS_SIGNIN_QRCODE_BANNER_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIGNIN_QRCODE_BANNER_DESCRIPTION: &CStr = c"IDS_SIGNIN_QRCODE_BANNER_DESCRIPTION";
 
 /// `"IDS_SIGNIN_DICE_WEB_INTERCEPT_AVATAR_BUTTON_SEPARATE_BROWSING_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_AVATAR_BUTTON_SEPARATE_BROWSING_TEXT: &CStr =
@@ -48917,6 +47452,77 @@ pub const IDS_ACCOUNT_PREVIEW_RECENT_TABS_PROMO_SUBTITLE_READING_LIST: &CStr =
 pub const IDS_ACCOUNT_PREVIEW_RECENT_TABS_PROMO_SUBTITLE_EXTENSIONS: &CStr =
     c"IDS_ACCOUNT_PREVIEW_RECENT_TABS_PROMO_SUBTITLE_EXTENSIONS";
 
+/// `"IDS_ACCOUNT_SWITCHING_IN_PROFILE_BUBBLE_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_IN_PROFILE_BUBBLE_DESC: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_IN_PROFILE_BUBBLE_DESC";
+
+/// `"IDS_ACCOUNT_SWITCHING_NEW_PROFILE_BUBBLE_DESC"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_NEW_PROFILE_BUBBLE_DESC: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_NEW_PROFILE_BUBBLE_DESC";
+
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_EXISTING_ACCOUNT_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_EXISTING_ACCOUNT_HEADER: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_BUBBLE_EXISTING_ACCOUNT_HEADER";
+
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_RECOMMENDED_ACCOUNT_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_RECOMMENDED_ACCOUNT_HEADER: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_BUBBLE_RECOMMENDED_ACCOUNT_HEADER";
+
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_RECOMMENDED_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_RECOMMENDED_TOOLTIP: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_BUBBLE_RECOMMENDED_TOOLTIP";
+
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_ON_THIS_COMPUTER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_ON_THIS_COMPUTER: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_BUBBLE_ON_THIS_COMPUTER";
+
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_ON_DEVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_ON_DEVICE: &CStr = c"IDS_ACCOUNT_SWITCHING_BUBBLE_ON_DEVICE";
+
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_PASSWORDS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_PASSWORDS_LABEL: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_BUBBLE_PASSWORDS_LABEL";
+
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_BOOKMARKS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_BOOKMARKS_LABEL: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_BUBBLE_BOOKMARKS_LABEL";
+
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_AUTOFILL_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_AUTOFILL_LABEL: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_BUBBLE_AUTOFILL_LABEL";
+
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_ACCEPT_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_ACCEPT_BUTTON_LABEL: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_BUBBLE_ACCEPT_BUTTON_LABEL";
+
+/// `"IDS_ACCOUNT_SWITCHING_BUBBLE_CANCEL_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_BUBBLE_CANCEL_BUTTON_LABEL: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_BUBBLE_CANCEL_BUTTON_LABEL";
+
+/// `"IDS_ACCOUNT_SWITCHING_CONFIRMATION_BUBBLE_GOT_IT_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_CONFIRMATION_BUBBLE_GOT_IT_BUTTON: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_CONFIRMATION_BUBBLE_GOT_IT_BUTTON";
+
+/// `"IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_TITLE: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_TITLE";
+
+/// `"IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_RELOAD_NOTICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_RELOAD_NOTICE: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_IN_PROFILE_CONFIRMATION_BUBBLE_RELOAD_NOTICE";
+
+/// `"IDS_ACCOUNT_SWITCHING_NEW_PROFILE_CONFIRMATION_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_NEW_PROFILE_CONFIRMATION_BUBBLE_TITLE: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_NEW_PROFILE_CONFIRMATION_BUBBLE_TITLE";
+
+/// `"IDS_ACCOUNT_SWITCHING_NEW_PROFILE_CONFIRMATION_BUBBLE_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_NEW_PROFILE_CONFIRMATION_BUBBLE_BODY: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_NEW_PROFILE_CONFIRMATION_BUBBLE_BODY";
+
+/// `"IDS_ACCOUNT_SWITCHING_NEW_PROFILE_CONFIRMATION_BUBBLE_CLOSE_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SWITCHING_NEW_PROFILE_CONFIRMATION_BUBBLE_CLOSE_BUTTON: &CStr =
+    c"IDS_ACCOUNT_SWITCHING_NEW_PROFILE_CONFIRMATION_BUBBLE_CLOSE_BUTTON";
+
 /// `"IDS_SIGNIN_DICE_WEB_INTERCEPT_ENTERPRISE_BUBBLE_DESC_MANAGED_BY_TOKEN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_ENTERPRISE_BUBBLE_DESC_MANAGED_BY_TOKEN: &CStr =
     c"IDS_SIGNIN_DICE_WEB_INTERCEPT_ENTERPRISE_BUBBLE_DESC_MANAGED_BY_TOKEN";
@@ -48933,10 +47539,6 @@ pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_MANAGED_BY_DISCLAIMER: &CStr =
 pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_IPH_TITLE_SIGNIN_REMINDER: &CStr =
     c"IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_IPH_TITLE_SIGNIN_REMINDER";
 
-/// `"IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_IPH_OK_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_IPH_OK_BUTTON: &CStr =
-    c"IDS_SIGNIN_DICE_WEB_INTERCEPT_BUBBLE_CHROME_SIGNIN_IPH_OK_BUTTON";
-
 /// `"IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_TITLE: &CStr =
     c"IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_TITLE";
@@ -48944,14 +47546,6 @@ pub const IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_TITLE: &CStr =
 /// `"IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_DELETE_AND_SIGNOUT_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_DELETE_AND_SIGNOUT_BUTTON: &CStr =
     c"IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_DELETE_AND_SIGNOUT_BUTTON";
-
-/// `"IDS_CLOSE_WARNING_FOR_CLEAR_COOKIES_ON_EXIT_TEXT_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CLOSE_WARNING_FOR_CLEAR_COOKIES_ON_EXIT_TEXT_LINK: &CStr =
-    c"IDS_CLOSE_WARNING_FOR_CLEAR_COOKIES_ON_EXIT_TEXT_LINK";
-
-/// `"IDS_CLOSE_WARNING_FOR_CLEAR_COOKIES_ON_EXIT_CLOSE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CLOSE_WARNING_FOR_CLEAR_COOKIES_ON_EXIT_CLOSE: &CStr =
-    c"IDS_CLOSE_WARNING_FOR_CLEAR_COOKIES_ON_EXIT_CLOSE";
 
 /// `"IDS_SYNC_PASSPHRASE_DIALOG_FOOTER_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_PASSPHRASE_DIALOG_FOOTER_LINK: &CStr = c"IDS_SYNC_PASSPHRASE_DIALOG_FOOTER_LINK";
@@ -49080,14 +47674,8 @@ pub const IDS_REFUSE_TO_RUN_AS_ROOT_2: &CStr = c"IDS_REFUSE_TO_RUN_AS_ROOT_2";
 /// `"IDS_CANT_WRITE_USER_DIRECTORY_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CANT_WRITE_USER_DIRECTORY_TITLE: &CStr = c"IDS_CANT_WRITE_USER_DIRECTORY_TITLE";
 
-/// `"IDS_RECENT_TABS_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RECENT_TABS_MENU: &CStr = c"IDS_RECENT_TABS_MENU";
-
 /// `"IDS_RECENT_TABS_NO_DEVICE_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_RECENT_TABS_NO_DEVICE_TABS: &CStr = c"IDS_RECENT_TABS_NO_DEVICE_TABS";
-
-/// `"IDS_RECENT_TABS_LOGIN_FOR_DEVICE_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RECENT_TABS_LOGIN_FOR_DEVICE_TABS: &CStr = c"IDS_RECENT_TABS_LOGIN_FOR_DEVICE_TABS";
 
 /// `"IDS_RECENT_TABS_SEE_DEVICE_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_RECENT_TABS_SEE_DEVICE_TABS: &CStr = c"IDS_RECENT_TABS_SEE_DEVICE_TABS";
@@ -49106,6 +47694,15 @@ pub const IDS_RECENTLY_CLOSED_SPLIT: &CStr = c"IDS_RECENTLY_CLOSED_SPLIT";
 
 /// `"IDS_HISTORY_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_HISTORY_MENU: &CStr = c"IDS_HISTORY_MENU";
+
+/// `"IDS_OTHER_DEVICE_TABS_MENU"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OTHER_DEVICE_TABS_MENU: &CStr = c"IDS_OTHER_DEVICE_TABS_MENU";
+
+/// `"IDS_OTHER_DEVICE_TABS_SEE_MORE_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OTHER_DEVICE_TABS_SEE_MORE_TABS: &CStr = c"IDS_OTHER_DEVICE_TABS_SEE_MORE_TABS";
+
+/// `"IDS_OTHER_DEVICE_TABS_NO_OPEN_TABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OTHER_DEVICE_TABS_NO_OPEN_TABS: &CStr = c"IDS_OTHER_DEVICE_TABS_NO_OPEN_TABS";
 
 /// `"IDS_DEFAULT_DOWNLOAD_FILENAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEFAULT_DOWNLOAD_FILENAME: &CStr = c"IDS_DEFAULT_DOWNLOAD_FILENAME";
@@ -49132,31 +47729,12 @@ pub const IDS_SHOW_WINDOW_DECORATIONS_MENU: &CStr = c"IDS_SHOW_WINDOW_DECORATION
 /// `"IDS_USED_EXISTING_BROWSER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_USED_EXISTING_BROWSER: &CStr = c"IDS_USED_EXISTING_BROWSER";
 
-/// `"IDS_DECLINE_RECOVERY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DECLINE_RECOVERY: &CStr = c"IDS_DECLINE_RECOVERY";
-
 /// `"IDS_SYNC_ACCOUNT_SYNCING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_ACCOUNT_SYNCING: &CStr = c"IDS_SYNC_ACCOUNT_SYNCING";
 
 /// `"IDS_SYNC_ACCOUNT_SYNCING_CUSTOM_DATA_TYPES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_ACCOUNT_SYNCING_CUSTOM_DATA_TYPES: &CStr =
     c"IDS_SYNC_ACCOUNT_SYNCING_CUSTOM_DATA_TYPES";
-
-/// `"IDS_SIGNIN_ERROR_DISPLAY_SOURCE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIGNIN_ERROR_DISPLAY_SOURCE: &CStr = c"IDS_SIGNIN_ERROR_DISPLAY_SOURCE";
-
-/// `"IDS_SIGNIN_ERROR_BUBBLE_VIEW_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SIGNIN_ERROR_BUBBLE_VIEW_TITLE: &CStr = c"IDS_SIGNIN_ERROR_BUBBLE_VIEW_TITLE";
-
-/// `"IDS_SYNC_ERROR_BUBBLE_VIEW_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_ERROR_BUBBLE_VIEW_TITLE: &CStr = c"IDS_SYNC_ERROR_BUBBLE_VIEW_TITLE";
-
-/// `"IDS_SYNC_ERROR_BUBBLE_VIEW_TITLE_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_ERROR_BUBBLE_VIEW_TITLE_2: &CStr = c"IDS_SYNC_ERROR_BUBBLE_VIEW_TITLE_2";
-
-/// `"IDS_SYNC_ERROR_PASSWORDS_BUBBLE_VIEW_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_ERROR_PASSWORDS_BUBBLE_VIEW_TITLE: &CStr =
-    c"IDS_SYNC_ERROR_PASSWORDS_BUBBLE_VIEW_TITLE";
 
 /// `"IDS_SYNC_ERROR_USER_MENU_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_ERROR_USER_MENU_TITLE: &CStr = c"IDS_SYNC_ERROR_USER_MENU_TITLE";
@@ -49168,10 +47746,6 @@ pub const IDS_SYNC_ERROR_PASSWORDS_USER_MENU_ERROR_DESCRIPTION: &CStr =
 /// `"IDS_SYNC_ERROR_RECOVERABILITY_DEGRADED_FOR_PASSWORDS_USER_MENU_ERROR_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_ERROR_RECOVERABILITY_DEGRADED_FOR_PASSWORDS_USER_MENU_ERROR_DESCRIPTION: &CStr =
     c"IDS_SYNC_ERROR_RECOVERABILITY_DEGRADED_FOR_PASSWORDS_USER_MENU_ERROR_DESCRIPTION";
-
-/// `"IDS_SYNC_NEEDS_VERIFICATION_BUBBLE_VIEW_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_NEEDS_VERIFICATION_BUBBLE_VIEW_TITLE: &CStr =
-    c"IDS_SYNC_NEEDS_VERIFICATION_BUBBLE_VIEW_TITLE";
 
 /// `"IDS_SYNC_ERROR_USER_MENU_CONFIRM_SYNC_SETTINGS_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_ERROR_USER_MENU_CONFIRM_SYNC_SETTINGS_BUTTON: &CStr =
@@ -49192,12 +47766,6 @@ pub const IDS_SYNC_ERROR_USER_MENU_SIGNOUT_BUTTON_MAYBE_TITLE_CASE: &CStr =
 /// `"IDS_SYNC_EMPTY_STRING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_EMPTY_STRING: &CStr = c"IDS_SYNC_EMPTY_STRING";
 
-/// `"IDS_SYNC_OVERVIEW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_OVERVIEW: &CStr = c"IDS_SYNC_OVERVIEW";
-
-/// `"IDS_SYNC_START_SYNC_BUTTON_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_START_SYNC_BUTTON_LABEL: &CStr = c"IDS_SYNC_START_SYNC_BUTTON_LABEL";
-
 /// `"IDS_SIGNED_IN_WITH_SYNC_DISABLED_BY_POLICY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SIGNED_IN_WITH_SYNC_DISABLED_BY_POLICY: &CStr =
     c"IDS_SIGNED_IN_WITH_SYNC_DISABLED_BY_POLICY";
@@ -49214,9 +47782,6 @@ pub const IDS_SYNC_STATUS_UNRECOVERABLE_ERROR: &CStr = c"IDS_SYNC_STATUS_UNRECOV
 /// `"IDS_SYNC_STATUS_UNRECOVERABLE_ERROR_NEEDS_SIGNOUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_STATUS_UNRECOVERABLE_ERROR_NEEDS_SIGNOUT: &CStr =
     c"IDS_SYNC_STATUS_UNRECOVERABLE_ERROR_NEEDS_SIGNOUT";
-
-/// `"IDS_SYNC_STATUS_NEEDS_PASSWORD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_STATUS_NEEDS_PASSWORD: &CStr = c"IDS_SYNC_STATUS_NEEDS_PASSWORD";
 
 /// `"IDS_SYNC_STATUS_NEEDS_PASSWORD_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_STATUS_NEEDS_PASSWORD_BUTTON: &CStr = c"IDS_SYNC_STATUS_NEEDS_PASSWORD_BUTTON";
@@ -49241,16 +47806,6 @@ pub const IDS_SYNC_RELOGIN_BUTTON: &CStr = c"IDS_SYNC_RELOGIN_BUTTON";
 /// `"IDS_SYNC_RELOGIN_BUTTON_MAYBE_TITLE_CASE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_RELOGIN_BUTTON_MAYBE_TITLE_CASE: &CStr =
     c"IDS_SYNC_RELOGIN_BUTTON_MAYBE_TITLE_CASE";
-
-/// `"IDS_SYNC_ADVANCED_OPTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_ADVANCED_OPTIONS: &CStr = c"IDS_SYNC_ADVANCED_OPTIONS";
-
-/// `"IDS_SYNC_FULL_ENCRYPTION_BODY_CUSTOM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_FULL_ENCRYPTION_BODY_CUSTOM: &CStr = c"IDS_SYNC_FULL_ENCRYPTION_BODY_CUSTOM";
-
-/// `"IDS_SYNC_FULL_ENCRYPTION_BODY_CUSTOM_WITH_DATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SYNC_FULL_ENCRYPTION_BODY_CUSTOM_WITH_DATE: &CStr =
-    c"IDS_SYNC_FULL_ENCRYPTION_BODY_CUSTOM_WITH_DATE";
 
 /// `"IDS_SYNC_FULL_ACCOUNT_DATA_ENCRYPTION_BODY_CUSTOM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SYNC_FULL_ACCOUNT_DATA_ENCRYPTION_BODY_CUSTOM: &CStr =
@@ -49291,13 +47846,6 @@ pub const IDS_TRANSLATE_BUBBLE_TARGET_LANG_COMBOBOX_ACCNAME: &CStr =
 pub const IDS_TRANSLATE_BUBBLE_TRANSLATION_COMPLETE_ANNOUNCEMENT: &CStr =
     c"IDS_TRANSLATE_BUBBLE_TRANSLATION_COMPLETE_ANNOUNCEMENT";
 
-/// `"IDS_TRANSLATE_BUBBLE_ADVANCED_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TRANSLATE_BUBBLE_ADVANCED_BUTTON: &CStr = c"IDS_TRANSLATE_BUBBLE_ADVANCED_BUTTON";
-
-/// `"IDS_TRANSLATE_BUBBLE_ADVANCED_MENU_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TRANSLATE_BUBBLE_ADVANCED_MENU_BUTTON: &CStr =
-    c"IDS_TRANSLATE_BUBBLE_ADVANCED_MENU_BUTTON";
-
 /// `"IDS_TRANSLATE_BUBBLE_CHANGE_TARGET_LANGUAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TRANSLATE_BUBBLE_CHANGE_TARGET_LANGUAGE: &CStr =
     c"IDS_TRANSLATE_BUBBLE_CHANGE_TARGET_LANGUAGE";
@@ -49317,9 +47865,6 @@ pub const IDS_PARTIAL_TRANSLATE_BUBBLE_CHANGE_SOURCE_LANGUAGE: &CStr =
 /// `"IDS_TRANSLATE_BUBBLE_ACCEPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TRANSLATE_BUBBLE_ACCEPT: &CStr = c"IDS_TRANSLATE_BUBBLE_ACCEPT";
 
-/// `"IDS_TRANSLATE_BUBBLE_DENY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TRANSLATE_BUBBLE_DENY: &CStr = c"IDS_TRANSLATE_BUBBLE_DENY";
-
 /// `"IDS_TRANSLATE_BUBBLE_ALWAYS_TRANSLATE_LANG"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TRANSLATE_BUBBLE_ALWAYS_TRANSLATE_LANG: &CStr =
     c"IDS_TRANSLATE_BUBBLE_ALWAYS_TRANSLATE_LANG";
@@ -49335,9 +47880,6 @@ pub const IDS_TRANSLATE_BUBBLE_NEVER_TRANSLATE_SITE: &CStr =
 /// `"IDS_TRANSLATE_BUBBLE_TRANSLATING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TRANSLATE_BUBBLE_TRANSLATING: &CStr = c"IDS_TRANSLATE_BUBBLE_TRANSLATING";
 
-/// `"IDS_TRANSLATE_BUBBLE_REVERT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TRANSLATE_BUBBLE_REVERT: &CStr = c"IDS_TRANSLATE_BUBBLE_REVERT";
-
 /// `"IDS_TRANSLATE_BUBBLE_TRY_AGAIN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TRANSLATE_BUBBLE_TRY_AGAIN: &CStr = c"IDS_TRANSLATE_BUBBLE_TRY_AGAIN";
 
@@ -49347,13 +47889,6 @@ pub const IDS_TRANSLATE_BUBBLE_ALWAYS: &CStr = c"IDS_TRANSLATE_BUBBLE_ALWAYS";
 /// `"IDS_TRANSLATE_BUBBLE_OPTIONS_MENU_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TRANSLATE_BUBBLE_OPTIONS_MENU_BUTTON: &CStr =
     c"IDS_TRANSLATE_BUBBLE_OPTIONS_MENU_BUTTON";
-
-/// `"IDS_TRANSLATE_BUBBLE_PAGE_LANGUAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TRANSLATE_BUBBLE_PAGE_LANGUAGE: &CStr = c"IDS_TRANSLATE_BUBBLE_PAGE_LANGUAGE";
-
-/// `"IDS_TRANSLATE_BUBBLE_TRANSLATION_LANGUAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_TRANSLATE_BUBBLE_TRANSLATION_LANGUAGE: &CStr =
-    c"IDS_TRANSLATE_BUBBLE_TRANSLATION_LANGUAGE";
 
 /// `"IDS_TRANSLATE_BUBBLE_ADVANCED_TARGET"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TRANSLATE_BUBBLE_ADVANCED_TARGET: &CStr = c"IDS_TRANSLATE_BUBBLE_ADVANCED_TARGET";
@@ -49372,8 +47907,66 @@ pub const IDS_PARTIAL_TRANSLATE_BUBBLE_TRANSLATE_FULL_PAGE: &CStr =
 /// `"IDS_TRANSLATE_BUBBLE_RESET"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TRANSLATE_BUBBLE_RESET: &CStr = c"IDS_TRANSLATE_BUBBLE_RESET";
 
+/// `"IDS_TTC_CONFIRMATION_YES"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_CONFIRMATION_YES: &CStr = c"IDS_TTC_CONFIRMATION_YES";
+
+/// `"IDS_TTC_CONFIRMATION_NO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_CONFIRMATION_NO: &CStr = c"IDS_TTC_CONFIRMATION_NO";
+
 /// `"IDS_TTC_ENTRYPOINT_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TTC_ENTRYPOINT_LABEL: &CStr = c"IDS_TTC_ENTRYPOINT_LABEL";
+
+/// `"IDS_TTC_INACTIVITY_TIMEOUT_TOAST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_INACTIVITY_TIMEOUT_TOAST: &CStr = c"IDS_TTC_INACTIVITY_TIMEOUT_TOAST";
+
+/// `"IDS_TTC_MIC_MUTED_TOAST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_MIC_MUTED_TOAST: &CStr = c"IDS_TTC_MIC_MUTED_TOAST";
+
+/// `"IDS_TTC_PERMISSION_DENIED_TOAST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_PERMISSION_DENIED_TOAST: &CStr = c"IDS_TTC_PERMISSION_DENIED_TOAST";
+
+/// `"IDS_TTC_SAFETY_BLOCKED_ERROR_TOAST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_SAFETY_BLOCKED_ERROR_TOAST: &CStr = c"IDS_TTC_SAFETY_BLOCKED_ERROR_TOAST";
+
+/// `"IDS_TTC_SPEAKER_MUTED_TOAST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_SPEAKER_MUTED_TOAST: &CStr = c"IDS_TTC_SPEAKER_MUTED_TOAST";
+
+/// `"IDS_TTC_SPEAKER_VOLUME_LOW_TOAST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_SPEAKER_VOLUME_LOW_TOAST: &CStr = c"IDS_TTC_SPEAKER_VOLUME_LOW_TOAST";
+
+/// `"IDS_TTC_VOICE_PLATE_INITIALIZING_ACCNAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_VOICE_PLATE_INITIALIZING_ACCNAME: &CStr =
+    c"IDS_TTC_VOICE_PLATE_INITIALIZING_ACCNAME";
+
+/// `"IDS_TTC_VOICE_PLATE_LISTENING_ACCNAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_VOICE_PLATE_LISTENING_ACCNAME: &CStr = c"IDS_TTC_VOICE_PLATE_LISTENING_ACCNAME";
+
+/// `"IDS_TTC_VOICE_PLATE_MIC_MUTED_ACCNAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_VOICE_PLATE_MIC_MUTED_ACCNAME: &CStr = c"IDS_TTC_VOICE_PLATE_MIC_MUTED_ACCNAME";
+
+/// `"IDS_TTC_VOICE_PLATE_MUTE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_VOICE_PLATE_MUTE: &CStr = c"IDS_TTC_VOICE_PLATE_MUTE";
+
+/// `"IDS_TTC_VOICE_PLATE_UNMUTE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_VOICE_PLATE_UNMUTE: &CStr = c"IDS_TTC_VOICE_PLATE_UNMUTE";
+
+/// `"IDS_TTC_FRE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_FRE_TITLE: &CStr = c"IDS_TTC_FRE_TITLE";
+
+/// `"IDS_TTC_FRE_ACTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_FRE_ACTIONS: &CStr = c"IDS_TTC_FRE_ACTIONS";
+
+/// `"IDS_TTC_FRE_DATA_SHARING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_FRE_DATA_SHARING: &CStr = c"IDS_TTC_FRE_DATA_SHARING";
+
+/// `"IDS_TTC_FRE_MICROPHONE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_FRE_MICROPHONE: &CStr = c"IDS_TTC_FRE_MICROPHONE";
+
+/// `"IDS_TTC_FRE_DISCLAIMER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_FRE_DISCLAIMER: &CStr = c"IDS_TTC_FRE_DISCLAIMER";
+
+/// `"IDS_TTC_FRE_ALLOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TTC_FRE_ALLOW: &CStr = c"IDS_TTC_FRE_ALLOW";
 
 /// `"IDS_NOTIFICATION_BUTTON_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NOTIFICATION_BUTTON_SETTINGS: &CStr = c"IDS_NOTIFICATION_BUTTON_SETTINGS";
@@ -49395,9 +47988,6 @@ pub const IDS_NOTIFICATION_MUTED_TITLE: &CStr = c"IDS_NOTIFICATION_MUTED_TITLE";
 
 /// `"IDS_NOTIFICATION_MUTED_ACTION_SHOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NOTIFICATION_MUTED_ACTION_SHOW: &CStr = c"IDS_NOTIFICATION_MUTED_ACTION_SHOW";
-
-/// `"IDS_NOTIFICATION_MUTED_ACTION_SNOOZE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_NOTIFICATION_MUTED_ACTION_SNOOZE: &CStr = c"IDS_NOTIFICATION_MUTED_ACTION_SNOOZE";
 
 /// `"IDS_FILE_MENU_LINUX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FILE_MENU_LINUX: &CStr = c"IDS_FILE_MENU_LINUX";
@@ -49608,15 +48198,8 @@ pub const IDS_MICROPHONE_CANNOT_ACCESS: &CStr = c"IDS_MICROPHONE_CANNOT_ACCESS";
 /// `"IDS_CAMERA_MICROPHONE_CANNOT_ACCESS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CAMERA_MICROPHONE_CANNOT_ACCESS: &CStr = c"IDS_CAMERA_MICROPHONE_CANNOT_ACCESS";
 
-/// `"IDS_MANAGE_PASSWORDS_CONFIRM_GENERATED_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MANAGE_PASSWORDS_CONFIRM_GENERATED_TEXT: &CStr =
-    c"IDS_MANAGE_PASSWORDS_CONFIRM_GENERATED_TEXT";
-
 /// `"IDS_PASSWORDS_WEB_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSWORDS_WEB_LINK: &CStr = c"IDS_PASSWORDS_WEB_LINK";
-
-/// `"IDS_MANAGE_PASSWORDS_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MANAGE_PASSWORDS_LINK: &CStr = c"IDS_MANAGE_PASSWORDS_LINK";
 
 /// `"IDS_MANAGE_PASSWORDS_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MANAGE_PASSWORDS_TITLE: &CStr = c"IDS_MANAGE_PASSWORDS_TITLE";
@@ -49767,52 +48350,6 @@ pub const IDS_ENABLE_CARET_BROWSING_TITLE: &CStr = c"IDS_ENABLE_CARET_BROWSING_T
 /// `"IDS_ENABLE_CARET_BROWSING_TURN_ON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENABLE_CARET_BROWSING_TURN_ON: &CStr = c"IDS_ENABLE_CARET_BROWSING_TURN_ON";
 
-/// `"IDS_MEDIA_GALLERIES_DIALOG_HEADER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_DIALOG_HEADER: &CStr = c"IDS_MEDIA_GALLERIES_DIALOG_HEADER";
-
-/// `"IDS_MEDIA_GALLERIES_DIALOG_SUBTEXT_READ_WRITE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_DIALOG_SUBTEXT_READ_WRITE: &CStr =
-    c"IDS_MEDIA_GALLERIES_DIALOG_SUBTEXT_READ_WRITE";
-
-/// `"IDS_MEDIA_GALLERIES_DIALOG_SUBTEXT_READ_DELETE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_DIALOG_SUBTEXT_READ_DELETE: &CStr =
-    c"IDS_MEDIA_GALLERIES_DIALOG_SUBTEXT_READ_DELETE";
-
-/// `"IDS_MEDIA_GALLERIES_DIALOG_SUBTEXT_READ_ONLY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_DIALOG_SUBTEXT_READ_ONLY: &CStr =
-    c"IDS_MEDIA_GALLERIES_DIALOG_SUBTEXT_READ_ONLY";
-
-/// `"IDS_MEDIA_GALLERIES_PERMISSION_SUGGESTIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_PERMISSION_SUGGESTIONS: &CStr =
-    c"IDS_MEDIA_GALLERIES_PERMISSION_SUGGESTIONS";
-
-/// `"IDS_MEDIA_GALLERIES_LAST_ATTACHED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_LAST_ATTACHED: &CStr = c"IDS_MEDIA_GALLERIES_LAST_ATTACHED";
-
-/// `"IDS_MEDIA_GALLERIES_DIALOG_ADD_GALLERY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_DIALOG_ADD_GALLERY: &CStr = c"IDS_MEDIA_GALLERIES_DIALOG_ADD_GALLERY";
-
-/// `"IDS_MEDIA_GALLERIES_DIALOG_CONFIRM"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_DIALOG_CONFIRM: &CStr = c"IDS_MEDIA_GALLERIES_DIALOG_CONFIRM";
-
-/// `"IDS_MEDIA_GALLERIES_DIALOG_ADD_GALLERY_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_DIALOG_ADD_GALLERY_TITLE: &CStr =
-    c"IDS_MEDIA_GALLERIES_DIALOG_ADD_GALLERY_TITLE";
-
-/// `"IDS_MEDIA_GALLERIES_DIALOG_DEVICE_ATTACHED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_DIALOG_DEVICE_ATTACHED: &CStr =
-    c"IDS_MEDIA_GALLERIES_DIALOG_DEVICE_ATTACHED";
-
-/// `"IDS_MEDIA_GALLERIES_DIALOG_DEVICE_NOT_ATTACHED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_DIALOG_DEVICE_NOT_ATTACHED: &CStr =
-    c"IDS_MEDIA_GALLERIES_DIALOG_DEVICE_NOT_ATTACHED";
-
-/// `"IDS_MEDIA_GALLERIES_DIALOG_DELETE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEDIA_GALLERIES_DIALOG_DELETE: &CStr = c"IDS_MEDIA_GALLERIES_DIALOG_DELETE";
-
-/// `"IDS_CHROME_SHORTCUT_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_CHROME_SHORTCUT_DESCRIPTION: &CStr = c"IDS_CHROME_SHORTCUT_DESCRIPTION";
-
 /// `"IDS_WEBSTORE_NAME_STORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_WEBSTORE_NAME_STORE: &CStr = c"IDS_WEBSTORE_NAME_STORE";
 
@@ -49921,10 +48458,6 @@ pub const IDS_DESKTOP_MEDIA_PICKER_RESELECT_SCREEN: &CStr =
 /// `"IDS_DESKTOP_MEDIA_PICKER_RESELECT_WINDOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DESKTOP_MEDIA_PICKER_RESELECT_WINDOW: &CStr =
     c"IDS_DESKTOP_MEDIA_PICKER_RESELECT_WINDOW";
-
-/// `"IDS_DESKTOP_MEDIA_PICKER_SOURCE_TYPE_THIS_TAB"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DESKTOP_MEDIA_PICKER_SOURCE_TYPE_THIS_TAB: &CStr =
-    c"IDS_DESKTOP_MEDIA_PICKER_SOURCE_TYPE_THIS_TAB";
 
 /// `"IDS_DESKTOP_MEDIA_PICKER_EMPTY_PREVIEW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DESKTOP_MEDIA_PICKER_EMPTY_PREVIEW: &CStr = c"IDS_DESKTOP_MEDIA_PICKER_EMPTY_PREVIEW";
@@ -50041,6 +48574,10 @@ pub const IDS_TOOLTIP_TAB_ALERT_STATE_DESKTOP_CAPTURING: &CStr =
 pub const IDS_TOOLTIP_TAB_ALERT_STATE_VR_PRESENTING: &CStr =
     c"IDS_TOOLTIP_TAB_ALERT_STATE_VR_PRESENTING";
 
+/// `"IDS_TOOLTIP_TAB_ALERT_STATE_AI_MODE_SHARING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TOOLTIP_TAB_ALERT_STATE_AI_MODE_SHARING: &CStr =
+    c"IDS_TOOLTIP_TAB_ALERT_STATE_AI_MODE_SHARING";
+
 /// `"IDS_TAB_AX_LABEL_MEDIA_RECORDING_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_AX_LABEL_MEDIA_RECORDING_FORMAT: &CStr =
     c"IDS_TAB_AX_LABEL_MEDIA_RECORDING_FORMAT";
@@ -50096,6 +48633,9 @@ pub const IDS_TAB_AX_LABEL_DESKTOP_CAPTURING_FORMAT: &CStr =
 /// `"IDS_TAB_AX_LABEL_VR_PRESENTING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_AX_LABEL_VR_PRESENTING: &CStr = c"IDS_TAB_AX_LABEL_VR_PRESENTING";
 
+/// `"IDS_TAB_AX_LABEL_AI_MODE_SHARING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_AX_LABEL_AI_MODE_SHARING: &CStr = c"IDS_TAB_AX_LABEL_AI_MODE_SHARING";
+
 /// `"IDS_TAB_AX_LABEL_SPLIT_TAB_LEFT_VIEW_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_AX_LABEL_SPLIT_TAB_LEFT_VIEW_FORMAT: &CStr =
     c"IDS_TAB_AX_LABEL_SPLIT_TAB_LEFT_VIEW_FORMAT";
@@ -50131,6 +48671,18 @@ pub const IDS_GROUP_AX_LABEL_UNNAMED_GROUP_FORMAT: &CStr =
 
 /// `"IDS_GROUP_AX_LABEL_NAMED_GROUP_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GROUP_AX_LABEL_NAMED_GROUP_FORMAT: &CStr = c"IDS_GROUP_AX_LABEL_NAMED_GROUP_FORMAT";
+
+/// `"IDS_GROUP_AX_LABEL_FOCUSED_GROUP_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GROUP_AX_LABEL_FOCUSED_GROUP_FORMAT: &CStr =
+    c"IDS_GROUP_AX_LABEL_FOCUSED_GROUP_FORMAT";
+
+/// `"IDS_GROUP_AX_LABEL_EPHEMERAL_GROUP_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GROUP_AX_LABEL_EPHEMERAL_GROUP_FORMAT: &CStr =
+    c"IDS_GROUP_AX_LABEL_EPHEMERAL_GROUP_FORMAT";
+
+/// `"IDS_GROUP_AX_ROLE_DESCRIPTION_EPHEMERAL_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GROUP_AX_ROLE_DESCRIPTION_EPHEMERAL_GROUP: &CStr =
+    c"IDS_GROUP_AX_ROLE_DESCRIPTION_EPHEMERAL_GROUP";
 
 /// `"IDS_GROUP_AX_LABEL_COLLAPSED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_GROUP_AX_LABEL_COLLAPSED: &CStr = c"IDS_GROUP_AX_LABEL_COLLAPSED";
@@ -50192,6 +48744,18 @@ pub const IDS_TAB_AX_ANNOUNCE_TAB_REMOVED_FROM_UNNAMED_GROUP: &CStr =
 /// `"IDS_TAB_AX_ANNOUNCE_TAB_REMOVED_FROM_NAMED_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_AX_ANNOUNCE_TAB_REMOVED_FROM_NAMED_GROUP: &CStr =
     c"IDS_TAB_AX_ANNOUNCE_TAB_REMOVED_FROM_NAMED_GROUP";
+
+/// `"IDS_TAB_GROUP_AX_ANNOUNCE_FOCUSED_NAMED_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUP_AX_ANNOUNCE_FOCUSED_NAMED_GROUP: &CStr =
+    c"IDS_TAB_GROUP_AX_ANNOUNCE_FOCUSED_NAMED_GROUP";
+
+/// `"IDS_TAB_GROUP_AX_ANNOUNCE_FOCUSED_UNNAMED_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUP_AX_ANNOUNCE_FOCUSED_UNNAMED_GROUP: &CStr =
+    c"IDS_TAB_GROUP_AX_ANNOUNCE_FOCUSED_UNNAMED_GROUP";
+
+/// `"IDS_TAB_GROUP_AX_ANNOUNCE_FOCUSED_EPHEMERAL_GROUP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUP_AX_ANNOUNCE_FOCUSED_EPHEMERAL_GROUP: &CStr =
+    c"IDS_TAB_GROUP_AX_ANNOUNCE_FOCUSED_EPHEMERAL_GROUP";
 
 /// `"IDS_PAGE_LOADING_AX_TITLE_FORMAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PAGE_LOADING_AX_TITLE_FORMAT: &CStr = c"IDS_PAGE_LOADING_AX_TITLE_FORMAT";
@@ -50370,17 +48934,6 @@ pub const IDS_BLUETOOTH_DEVICE_CHOOSER_RE_SCAN: &CStr = c"IDS_BLUETOOTH_DEVICE_C
 pub const IDS_BLUETOOTH_DEVICE_CHOOSER_RE_SCAN_TOOLTIP: &CStr =
     c"IDS_BLUETOOTH_DEVICE_CHOOSER_RE_SCAN_TOOLTIP";
 
-/// `"IDS_DEVICE_CHOOSER_GET_HELP_LINK_WITH_SCANNING_STATUS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEVICE_CHOOSER_GET_HELP_LINK_WITH_SCANNING_STATUS: &CStr =
-    c"IDS_DEVICE_CHOOSER_GET_HELP_LINK_WITH_SCANNING_STATUS";
-
-/// `"IDS_DEVICE_CHOOSER_GET_HELP_LINK_WITH_RE_SCAN_LINK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEVICE_CHOOSER_GET_HELP_LINK_WITH_RE_SCAN_LINK: &CStr =
-    c"IDS_DEVICE_CHOOSER_GET_HELP_LINK_WITH_RE_SCAN_LINK";
-
-/// `"IDS_DEVICE_CHOOSER_PAIRED_STATUS_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEVICE_CHOOSER_PAIRED_STATUS_TEXT: &CStr = c"IDS_DEVICE_CHOOSER_PAIRED_STATUS_TEXT";
-
 /// `"IDS_DEVICE_CHOOSER_DEVICE_NAME_AND_PAIRED_STATUS_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEVICE_CHOOSER_DEVICE_NAME_AND_PAIRED_STATUS_TEXT: &CStr =
     c"IDS_DEVICE_CHOOSER_DEVICE_NAME_AND_PAIRED_STATUS_TEXT";
@@ -50441,6 +48994,13 @@ pub const IDS_SERIAL_POLICY_DESCRIPTION_FOR_USB_VENDOR_NAME: &CStr =
 
 /// `"IDS_SERIAL_PORT_CHOOSER_NAME_WITH_PATH"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SERIAL_PORT_CHOOSER_NAME_WITH_PATH: &CStr = c"IDS_SERIAL_PORT_CHOOSER_NAME_WITH_PATH";
+
+/// `"IDS_SERIAL_PORT_CHOOSER_NAME_WITH_SERVICE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SERIAL_PORT_CHOOSER_NAME_WITH_SERVICE: &CStr =
+    c"IDS_SERIAL_PORT_CHOOSER_NAME_WITH_SERVICE";
+
+/// `"IDS_SERIAL_PORT_PROFILE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SERIAL_PORT_PROFILE_NAME: &CStr = c"IDS_SERIAL_PORT_PROFILE_NAME";
 
 /// `"IDS_SERIAL_POLICY_DESCRIPTION_FOR_USB_PRODUCT_ID_AND_VENDOR_ID"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SERIAL_POLICY_DESCRIPTION_FOR_USB_PRODUCT_ID_AND_VENDOR_ID: &CStr =
@@ -50516,38 +49076,6 @@ pub const IDS_WEB_APP_PERMISSION_NEGATIVE_BUTTON: &CStr = c"IDS_WEB_APP_PERMISSI
 /// `"IDS_PROTOCOL_HANDLER_INTENT_PICKER_QUESTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PROTOCOL_HANDLER_INTENT_PICKER_QUESTION: &CStr =
     c"IDS_PROTOCOL_HANDLER_INTENT_PICKER_QUESTION";
-
-/// `"IDS_FONT_ACCESS_CHOOSER_PROMPT_ORIGIN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FONT_ACCESS_CHOOSER_PROMPT_ORIGIN: &CStr = c"IDS_FONT_ACCESS_CHOOSER_PROMPT_ORIGIN";
-
-/// `"IDS_FONT_ACCESS_CHOOSER_NO_FONTS_FOUND_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FONT_ACCESS_CHOOSER_NO_FONTS_FOUND_PROMPT: &CStr =
-    c"IDS_FONT_ACCESS_CHOOSER_NO_FONTS_FOUND_PROMPT";
-
-/// `"IDS_FONT_ACCESS_CHOOSER_IMPORT_BUTTON_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FONT_ACCESS_CHOOSER_IMPORT_BUTTON_TEXT: &CStr =
-    c"IDS_FONT_ACCESS_CHOOSER_IMPORT_BUTTON_TEXT";
-
-/// `"IDS_FONT_ACCESS_CHOOSER_CANCEL_BUTTON_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FONT_ACCESS_CHOOSER_CANCEL_BUTTON_TEXT: &CStr =
-    c"IDS_FONT_ACCESS_CHOOSER_CANCEL_BUTTON_TEXT";
-
-/// `"IDS_FONT_ACCESS_CHOOSER_SELECT_ALL_CHECKBOX_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FONT_ACCESS_CHOOSER_SELECT_ALL_CHECKBOX_TEXT: &CStr =
-    c"IDS_FONT_ACCESS_CHOOSER_SELECT_ALL_CHECKBOX_TEXT";
-
-/// `"IDS_FONT_ACCESS_CHOOSER_LOADING_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FONT_ACCESS_CHOOSER_LOADING_LABEL: &CStr = c"IDS_FONT_ACCESS_CHOOSER_LOADING_LABEL";
-
-/// `"IDS_FONT_ACCESS_CHOOSER_LOADING_LABEL_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_FONT_ACCESS_CHOOSER_LOADING_LABEL_TOOLTIP: &CStr =
-    c"IDS_FONT_ACCESS_CHOOSER_LOADING_LABEL_TOOLTIP";
-
-/// `"IDS_IME_API_ACTIVATED_WARNING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IME_API_ACTIVATED_WARNING: &CStr = c"IDS_IME_API_ACTIVATED_WARNING";
-
-/// `"IDS_IME_API_NEVER_SHOW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IME_API_NEVER_SHOW: &CStr = c"IDS_IME_API_NEVER_SHOW";
 
 /// `"IDS_BLOCKED_ADS_PROMPT_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_BLOCKED_ADS_PROMPT_TOOLTIP: &CStr = c"IDS_BLOCKED_ADS_PROMPT_TOOLTIP";
@@ -50840,14 +49368,22 @@ pub const IDS_RELAUNCH_RECOMMENDED_RESTART_NOW: &CStr = c"IDS_RELAUNCH_RECOMMEND
 pub const IDS_RELAUNCH_RECOMMENDED_RESTART_WHEN_IDLE: &CStr =
     c"IDS_RELAUNCH_RECOMMENDED_RESTART_WHEN_IDLE";
 
-/// `"IDS_RELAUNCH_RECOMMENDED_BODY_SCHEDULE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_RELAUNCH_RECOMMENDED_BODY_SCHEDULE: &CStr = c"IDS_RELAUNCH_RECOMMENDED_BODY_SCHEDULE";
+/// `"IDS_RELAUNCH_RECOMMENDED_BODY_SCHEDULE_IMPORTANT_UPDATE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_RELAUNCH_RECOMMENDED_BODY_SCHEDULE_IMPORTANT_UPDATE: &CStr =
+    c"IDS_RELAUNCH_RECOMMENDED_BODY_SCHEDULE_IMPORTANT_UPDATE";
 
 /// `"IDS_APP_MENU_BUTTON_RESTART_SCHEDULED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APP_MENU_BUTTON_RESTART_SCHEDULED: &CStr = c"IDS_APP_MENU_BUTTON_RESTART_SCHEDULED";
 
 /// `"IDS_IDLE_TIMEOUT_INCOGNITO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IDLE_TIMEOUT_INCOGNITO: &CStr = c"IDS_IDLE_TIMEOUT_INCOGNITO";
+
+/// `"IDS_IDLE_TIMEOUT_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_IDLE_TIMEOUT_ISOLATED: &CStr = c"IDS_IDLE_TIMEOUT_ISOLATED";
+
+/// `"IDS_IDLE_TIMEOUT_INCOGNITO_AND_ISOLATED"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_IDLE_TIMEOUT_INCOGNITO_AND_ISOLATED: &CStr =
+    c"IDS_IDLE_TIMEOUT_INCOGNITO_AND_ISOLATED";
 
 /// `"IDS_IDLE_TIMEOUT_CLOSE_COUNTDOWN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IDLE_TIMEOUT_CLOSE_COUNTDOWN: &CStr = c"IDS_IDLE_TIMEOUT_CLOSE_COUNTDOWN";
@@ -51347,12 +49883,12 @@ pub const IDS_WEBAUTHN_GPM_PASSKEY_DELETED_LINK: &CStr = c"IDS_WEBAUTHN_GPM_PASS
 /// `"IDS_WEBAUTHN_GPM_SETTINGS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_WEBAUTHN_GPM_SETTINGS: &CStr = c"IDS_WEBAUTHN_GPM_SETTINGS";
 
+/// `"IDS_AMBIENT_LOGIN_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_AMBIENT_LOGIN_TITLE: &CStr = c"IDS_AMBIENT_LOGIN_TITLE";
+
 /// `"IDS_WEBAUTHN_SIGN_IN_TO_WEBSITE_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_WEBAUTHN_SIGN_IN_TO_WEBSITE_DIALOG_TITLE: &CStr =
     c"IDS_WEBAUTHN_SIGN_IN_TO_WEBSITE_DIALOG_TITLE";
-
-/// `"IDS_WEBAUTHN_SIGN_IN_AS_PROMPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_WEBAUTHN_SIGN_IN_AS_PROMPT: &CStr = c"IDS_WEBAUTHN_SIGN_IN_AS_PROMPT";
 
 /// `"IDS_PASSKEY_UPGRADE_BUBBLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PASSKEY_UPGRADE_BUBBLE_TITLE: &CStr = c"IDS_PASSKEY_UPGRADE_BUBBLE_TITLE";
@@ -51406,40 +49942,8 @@ pub const IDS_WEB_DIGITAL_CREDENTIALS_CABLEV2_CONNECTED_TITLE: &CStr =
 pub const IDS_WEB_DIGITAL_CREDENTIALS_FLOW_CANCEL_BUTTON_TEXT: &CStr =
     c"IDS_WEB_DIGITAL_CREDENTIALS_FLOW_CANCEL_BUTTON_TEXT";
 
-/// `"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_DIALOG_TITLE: &CStr =
-    c"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_DIALOG_TITLE";
-
-/// `"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_LOW_RISK_DIALOG_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_LOW_RISK_DIALOG_TEXT: &CStr =
-    c"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_LOW_RISK_DIALOG_TEXT";
-
-/// `"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_LOW_RISK_NEGATIVE_BUTTON_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_LOW_RISK_NEGATIVE_BUTTON_TEXT: &CStr =
-    c"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_LOW_RISK_NEGATIVE_BUTTON_TEXT";
-
-/// `"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_HIGH_RISK_DIALOG_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_HIGH_RISK_DIALOG_TEXT: &CStr =
-    c"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_HIGH_RISK_DIALOG_TEXT";
-
-/// `"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_HIGH_RISK_NEGATIVE_BUTTON_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_HIGH_RISK_NEGATIVE_BUTTON_TEXT: &CStr =
-    c"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_HIGH_RISK_NEGATIVE_BUTTON_TEXT";
-
-/// `"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_POSITIVE_BUTTON_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_POSITIVE_BUTTON_TEXT: &CStr =
-    c"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_POSITIVE_BUTTON_TEXT";
-
-/// `"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_REQUEST_ABORTED_DIALOG_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_REQUEST_ABORTED_DIALOG_TEXT: &CStr =
-    c"IDS_WEB_DIGITAL_CREDENTIALS_INTERSTITIAL_REQUEST_ABORTED_DIALOG_TEXT";
-
 /// `"IDS_INCOGNITO_PROFILE_MENU_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_INCOGNITO_PROFILE_MENU_TITLE: &CStr = c"IDS_INCOGNITO_PROFILE_MENU_TITLE";
-
-/// `"IDS_INCOGNITO_PROFILE_MENU_CLOSE_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_INCOGNITO_PROFILE_MENU_CLOSE_BUTTON: &CStr =
-    c"IDS_INCOGNITO_PROFILE_MENU_CLOSE_BUTTON";
 
 /// `"IDS_INCOGNITO_CLEAR_BROWSING_DATA_DIALOG_PRIMARY_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_INCOGNITO_CLEAR_BROWSING_DATA_DIALOG_PRIMARY_TEXT: &CStr =
@@ -51505,9 +50009,6 @@ pub const IDS_NOTIFICATION_DEFAULT_HELPFUL_BUTTON_TEXT: &CStr =
 pub const IDS_NOTIFICATION_DEFAULT_UNHELPFUL_BUTTON_TEXT: &CStr =
     c"IDS_NOTIFICATION_DEFAULT_UNHELPFUL_BUTTON_TEXT";
 
-/// `"IDS_DEEP_SCANNING_DIALOG_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEEP_SCANNING_DIALOG_TITLE: &CStr = c"IDS_DEEP_SCANNING_DIALOG_TITLE";
-
 /// `"IDS_DEEP_SCANNING_DIALOG_UPLOAD_PENDING_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEEP_SCANNING_DIALOG_UPLOAD_PENDING_MESSAGE: &CStr =
     c"IDS_DEEP_SCANNING_DIALOG_UPLOAD_PENDING_MESSAGE";
@@ -51539,10 +50040,6 @@ pub const IDS_DEEP_SCANNING_DIALOG_UPLOAD_WARNING_MESSAGE: &CStr =
 /// `"IDS_DEEP_SCANNING_DIALOG_PRINT_WARNING_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEEP_SCANNING_DIALOG_PRINT_WARNING_MESSAGE: &CStr =
     c"IDS_DEEP_SCANNING_DIALOG_PRINT_WARNING_MESSAGE";
-
-/// `"IDS_DEEP_SCANNING_DIALOG_TIMEOUT_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DEEP_SCANNING_DIALOG_TIMEOUT_MESSAGE: &CStr =
-    c"IDS_DEEP_SCANNING_DIALOG_TIMEOUT_MESSAGE";
 
 /// `"IDS_DEEP_SCANNING_DIALOG_PROCEED_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DEEP_SCANNING_DIALOG_PROCEED_BUTTON: &CStr =
@@ -51709,20 +50206,6 @@ pub const IDS_TAILORED_SECURITY_CONSENTED_MESSAGE_OK_BUTTON: &CStr =
 pub const IDS_TAILORED_SECURITY_CONSENTED_ENHANCED_PROTECTION_ENABLE_MESSAGE_TITLE: &CStr =
     c"IDS_TAILORED_SECURITY_CONSENTED_ENHANCED_PROTECTION_ENABLE_MESSAGE_TITLE";
 
-/// `"IDS_PROMPT_APP_UNINSTALL_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMPT_APP_UNINSTALL_TITLE: &CStr = c"IDS_PROMPT_APP_UNINSTALL_TITLE";
-
-/// `"IDS_APP_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX_FOR_NON_GOOGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX_FOR_NON_GOOGLE: &CStr =
-    c"IDS_APP_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX_FOR_NON_GOOGLE";
-
-/// `"IDS_APP_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX_FOR_GOOGLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX_FOR_GOOGLE: &CStr =
-    c"IDS_APP_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX_FOR_GOOGLE";
-
-/// `"IDS_APP_UNINSTALL_PROMPT_LEARN_MORE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_UNINSTALL_PROMPT_LEARN_MORE: &CStr = c"IDS_APP_UNINSTALL_PROMPT_LEARN_MORE";
-
 /// `"IDS_APP_UNINSTALL_PROMPT_ADDITIONAL_UNINSTALLS_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APP_UNINSTALL_PROMPT_ADDITIONAL_UNINSTALLS_MESSAGE: &CStr =
     c"IDS_APP_UNINSTALL_PROMPT_ADDITIONAL_UNINSTALLS_MESSAGE";
@@ -51738,34 +50221,6 @@ pub const IDS_SUB_APPS_UNINSTALL_NOTIFICATION_DESCRIPTION: &CStr =
 /// `"IDS_UTILITY_PROCESS_SPEECH_RECOGNITION_SERVICE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_UTILITY_PROCESS_SPEECH_RECOGNITION_SERVICE_NAME: &CStr =
     c"IDS_UTILITY_PROCESS_SPEECH_RECOGNITION_SERVICE_NAME";
-
-/// `"IDS_APP_PAUSE_PROMPT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_PAUSE_PROMPT_TITLE: &CStr = c"IDS_APP_PAUSE_PROMPT_TITLE";
-
-/// `"IDS_APP_PAUSE_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_PAUSE_HEADING: &CStr = c"IDS_APP_PAUSE_HEADING";
-
-/// `"IDS_APP_PAUSE_HEADING_FOR_WEB_APPS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_PAUSE_HEADING_FOR_WEB_APPS: &CStr = c"IDS_APP_PAUSE_HEADING_FOR_WEB_APPS";
-
-/// `"IDS_APP_BLOCK_PROMPT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_BLOCK_PROMPT_TITLE: &CStr = c"IDS_APP_BLOCK_PROMPT_TITLE";
-
-/// `"IDS_APP_BLOCK_HEADING_FOR_CHILD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_BLOCK_HEADING_FOR_CHILD: &CStr = c"IDS_APP_BLOCK_HEADING_FOR_CHILD";
-
-/// `"IDS_APP_BLOCK_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_BLOCK_HEADING: &CStr = c"IDS_APP_BLOCK_HEADING";
-
-/// `"IDS_APP_LOCAL_BLOCK_PROMPT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_LOCAL_BLOCK_PROMPT_TITLE: &CStr = c"IDS_APP_LOCAL_BLOCK_PROMPT_TITLE";
-
-/// `"IDS_APP_LOCAL_BLOCK_PROMPT_MULTIPLE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_LOCAL_BLOCK_PROMPT_MULTIPLE_TITLE: &CStr =
-    c"IDS_APP_LOCAL_BLOCK_PROMPT_MULTIPLE_TITLE";
-
-/// `"IDS_APP_LOCAL_BLOCK_HEADING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_LOCAL_BLOCK_HEADING: &CStr = c"IDS_APP_LOCAL_BLOCK_HEADING";
 
 /// `"IDS_ENTERPRISE_EXTENSION_REQUEST_APPROVED_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ENTERPRISE_EXTENSION_REQUEST_APPROVED_TITLE: &CStr =
@@ -51837,14 +50292,6 @@ pub const IDS_LENS_REGION_SEARCH_BUBBLE_TEXT: &CStr = c"IDS_LENS_REGION_SEARCH_B
 /// `"IDS_CAPTURE_REGION_BUBBLE_TEXT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CAPTURE_REGION_BUBBLE_TEXT: &CStr = c"IDS_CAPTURE_REGION_BUBBLE_TEXT";
 
-/// `"IDS_THUMBNAIL_TAB_STRIP_EXPERIMENT_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_THUMBNAIL_TAB_STRIP_EXPERIMENT_NAME: &CStr =
-    c"IDS_THUMBNAIL_TAB_STRIP_EXPERIMENT_NAME";
-
-/// `"IDS_THUMBNAIL_TAB_STRIP_EXPERIMENT_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_THUMBNAIL_TAB_STRIP_EXPERIMENT_DESCRIPTION: &CStr =
-    c"IDS_THUMBNAIL_TAB_STRIP_EXPERIMENT_DESCRIPTION";
-
 /// `"IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_NOTIFICATION_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_NOTIFICATION_DESCRIPTION: &CStr =
     c"IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_NOTIFICATION_DESCRIPTION";
@@ -51888,10 +50335,6 @@ pub const IDS_ACCOUNT_SELECTION_CONTINUE: &CStr = c"IDS_ACCOUNT_SELECTION_CONTIN
 pub const IDS_ACCOUNT_SELECTION_CHOOSE_AN_ACCOUNT: &CStr =
     c"IDS_ACCOUNT_SELECTION_CHOOSE_AN_ACCOUNT";
 
-/// `"IDS_ACCOUNT_SELECTION_CHOOSE_AN_ACCOUNT_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_ACCOUNT_SELECTION_CHOOSE_AN_ACCOUNT_BUTTON: &CStr =
-    c"IDS_ACCOUNT_SELECTION_CHOOSE_AN_ACCOUNT_BUTTON";
-
 /// `"IDS_ACCOUNT_SELECTION_DATA_SHARING_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCOUNT_SELECTION_DATA_SHARING_NAME: &CStr =
     c"IDS_ACCOUNT_SELECTION_DATA_SHARING_NAME";
@@ -51928,6 +50371,31 @@ pub const IDS_ACCOUNT_SELECTION_DATA_SHARING_CONSENT_NO_TOS: &CStr =
 pub const IDS_ACCOUNT_SELECTION_DATA_SHARING_CONSENT: &CStr =
     c"IDS_ACCOUNT_SELECTION_DATA_SHARING_CONSENT";
 
+/// `"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_PP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_PP: &CStr = c"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_PP";
+
+/// `"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_TOS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_TOS: &CStr = c"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_TOS";
+
+/// `"IDS_ACCOUNT_SELECTION_IDP_LINKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SELECTION_IDP_LINKS: &CStr = c"IDS_ACCOUNT_SELECTION_IDP_LINKS";
+
+/// `"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_PP_OR_TOS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_PP_OR_TOS: &CStr =
+    c"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_PP_OR_TOS";
+
+/// `"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_ACCOUNT_MANAGEMENT_OR_PP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_ACCOUNT_MANAGEMENT_OR_PP: &CStr =
+    c"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_ACCOUNT_MANAGEMENT_OR_PP";
+
+/// `"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_ACCOUNT_MANAGEMENT_OR_TOS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_ACCOUNT_MANAGEMENT_OR_TOS: &CStr =
+    c"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_ACCOUNT_MANAGEMENT_OR_TOS";
+
+/// `"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_ACCOUNT_MANAGEMENT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_ACCOUNT_MANAGEMENT: &CStr =
+    c"IDS_ACCOUNT_SELECTION_IDP_LINKS_NO_ACCOUNT_MANAGEMENT";
+
 /// `"IDS_ACCOUNT_SELECTION_USE_OTHER_ACCOUNT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCOUNT_SELECTION_USE_OTHER_ACCOUNT: &CStr =
     c"IDS_ACCOUNT_SELECTION_USE_OTHER_ACCOUNT";
@@ -51941,6 +50409,9 @@ pub const IDS_ACCOUNT_SELECTION_OPENS_IN_NEW_TAB: &CStr = c"IDS_ACCOUNT_SELECTIO
 
 /// `"IDS_ACCOUNT_SELECTION_BACK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCOUNT_SELECTION_BACK: &CStr = c"IDS_ACCOUNT_SELECTION_BACK";
+
+/// `"IDS_ACCOUNT_SELECTION_IDP_PICKER_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ACCOUNT_SELECTION_IDP_PICKER_BODY: &CStr = c"IDS_ACCOUNT_SELECTION_IDP_PICKER_BODY";
 
 /// `"IDS_SIGNIN_CONTINUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SIGNIN_CONTINUE: &CStr = c"IDS_SIGNIN_CONTINUE";
@@ -52036,9 +50507,6 @@ pub const IDS_VERIFY_SHEET_TITLE: &CStr = c"IDS_VERIFY_SHEET_TITLE";
 /// `"IDS_VERIFY_SHEET_TITLE_AUTO_REAUTHN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_VERIFY_SHEET_TITLE_AUTO_REAUTHN: &CStr = c"IDS_VERIFY_SHEET_TITLE_AUTO_REAUTHN";
 
-/// `"IDS_AUTO_REAUTHN_OPTOUT_CHECKBOX"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_AUTO_REAUTHN_OPTOUT_CHECKBOX: &CStr = c"IDS_AUTO_REAUTHN_OPTOUT_CHECKBOX";
-
 /// `"IDS_FILTERED_ACCOUNT_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_FILTERED_ACCOUNT_MESSAGE: &CStr = c"IDS_FILTERED_ACCOUNT_MESSAGE";
 
@@ -52072,10 +50540,6 @@ pub const IDS_MEMORY_SAVER_CHIP_LABEL: &CStr = c"IDS_MEMORY_SAVER_CHIP_LABEL";
 /// `"IDS_MEMORY_SAVER_CHIP_ACCNAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MEMORY_SAVER_CHIP_ACCNAME: &CStr = c"IDS_MEMORY_SAVER_CHIP_ACCNAME";
 
-/// `"IDS_MEMORY_SAVER_CHIP_WITH_SAVINGS_ACCNAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEMORY_SAVER_CHIP_WITH_SAVINGS_ACCNAME: &CStr =
-    c"IDS_MEMORY_SAVER_CHIP_WITH_SAVINGS_ACCNAME";
-
 /// `"IDS_MEMORY_SAVER_CHIP_SAVINGS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MEMORY_SAVER_CHIP_SAVINGS_LABEL: &CStr = c"IDS_MEMORY_SAVER_CHIP_SAVINGS_LABEL";
 
@@ -52093,9 +50557,6 @@ pub const IDS_MEMORY_SAVER_DIALOG_SAVINGS_ACCNAME: &CStr =
 /// `"IDS_MEMORY_SAVER_DIALOG_BUTTON_ADD_TO_EXCLUSION_LIST"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MEMORY_SAVER_DIALOG_BUTTON_ADD_TO_EXCLUSION_LIST: &CStr =
     c"IDS_MEMORY_SAVER_DIALOG_BUTTON_ADD_TO_EXCLUSION_LIST";
-
-/// `"IDS_MEMORY_SAVER_DIALOG_SAVINGS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MEMORY_SAVER_DIALOG_SAVINGS_LABEL: &CStr = c"IDS_MEMORY_SAVER_DIALOG_SAVINGS_LABEL";
 
 /// `"IDS_MEMORY_SAVER_DIALOG_SMALL_SAVINGS_LABEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MEMORY_SAVER_DIALOG_SMALL_SAVINGS_LABEL: &CStr =
@@ -52173,6 +50634,27 @@ pub const IDS_PERFORMANCE_INTERVENTION_BUTTON_TOOLTIP: &CStr =
 /// `"IDS_PERFORMANCE_INTERVENTION_BUTTON_ACCNAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PERFORMANCE_INTERVENTION_BUTTON_ACCNAME: &CStr =
     c"IDS_PERFORMANCE_INTERVENTION_BUTTON_ACCNAME";
+
+/// `"IDS_GLIC_ACTIVITY_NEW_CHAT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_ACTIVITY_NEW_CHAT: &CStr = c"IDS_GLIC_ACTIVITY_NEW_CHAT";
+
+/// `"IDS_GLIC_ACTIVITY_UNTITLED_TASK"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_ACTIVITY_UNTITLED_TASK: &CStr = c"IDS_GLIC_ACTIVITY_UNTITLED_TASK";
+
+/// `"IDS_GLIC_ACTIVITY_WORKING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_ACTIVITY_WORKING: &CStr = c"IDS_GLIC_ACTIVITY_WORKING";
+
+/// `"IDS_GLIC_ACTIVITY_RESPONSE_READY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_ACTIVITY_RESPONSE_READY: &CStr = c"IDS_GLIC_ACTIVITY_RESPONSE_READY";
+
+/// `"IDS_GLIC_ACTIVITY_NEEDS_INPUT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_ACTIVITY_NEEDS_INPUT: &CStr = c"IDS_GLIC_ACTIVITY_NEEDS_INPUT";
+
+/// `"IDS_GLIC_ACTIVITY_ERROR"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_ACTIVITY_ERROR: &CStr = c"IDS_GLIC_ACTIVITY_ERROR";
+
+/// `"IDS_GLIC_ACTIVITY_INDICATOR_TOOLTIP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_GLIC_ACTIVITY_INDICATOR_TOOLTIP: &CStr = c"IDS_GLIC_ACTIVITY_INDICATOR_TOOLTIP";
 
 /// `"IDS_TOAST_MENU_BUTTON_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TOAST_MENU_BUTTON_NAME: &CStr = c"IDS_TOAST_MENU_BUTTON_NAME";
@@ -52257,19 +50739,11 @@ pub const IDS_GLIC_SELECTION_OVERLAY_PRESELECTION_BUBBLE_TEXT: &CStr =
 /// `"IDS_TAB_GROUP_HEADER_CXMENU_ASK_GEMINI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_GROUP_HEADER_CXMENU_ASK_GEMINI: &CStr = c"IDS_TAB_GROUP_HEADER_CXMENU_ASK_GEMINI";
 
+/// `"IDS_TAB_GROUP_HEADER_CXMENU_COPY_LINKS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_TAB_GROUP_HEADER_CXMENU_COPY_LINKS: &CStr = c"IDS_TAB_GROUP_HEADER_CXMENU_COPY_LINKS";
+
 /// `"IDS_COPIED_TO_CLIPBOARD_TOAST_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_COPIED_TO_CLIPBOARD_TOAST_BODY: &CStr = c"IDS_COPIED_TO_CLIPBOARD_TOAST_BODY";
-
-/// `"IDS_SPLIT_VIEW_CREATED_TOAST_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SPLIT_VIEW_CREATED_TOAST_BODY: &CStr = c"IDS_SPLIT_VIEW_CREATED_TOAST_BODY";
-
-/// `"IDS_SPLIT_VIEW_SEPARATE_VIEWS_ACTION_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SPLIT_VIEW_SEPARATE_VIEWS_ACTION_BUTTON: &CStr =
-    c"IDS_SPLIT_VIEW_SEPARATE_VIEWS_ACTION_BUTTON";
-
-/// `"IDS_SPLIT_VIEW_UNDO_SPLIT_ACTION_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_SPLIT_VIEW_UNDO_SPLIT_ACTION_BUTTON: &CStr =
-    c"IDS_SPLIT_VIEW_UNDO_SPLIT_ACTION_BUTTON";
 
 /// `"IDS_TAB_STRIP_SWITCH_DELAYED_TO_HORIZONTAL_TOAST_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_TAB_STRIP_SWITCH_DELAYED_TO_HORIZONTAL_TOAST_BODY: &CStr =
@@ -52283,26 +50757,30 @@ pub const IDS_TAB_STRIP_SWITCH_DELAYED_TO_VERTICAL_TOAST_BODY: &CStr =
 pub const IDS_TAB_STRIP_SWITCH_DELAYED_EXIT_FULLSCREEN_ACTION: &CStr =
     c"IDS_TAB_STRIP_SWITCH_DELAYED_EXIT_FULLSCREEN_ACTION";
 
-/// `"IDS_DICTATION_ONBOARDING_BULLET_DATA_SHARING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DICTATION_ONBOARDING_BULLET_DATA_SHARING: &CStr =
-    c"IDS_DICTATION_ONBOARDING_BULLET_DATA_SHARING";
-
 /// `"IDS_DICTATION_ONBOARDING_BUTTON_ACCEPT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DICTATION_ONBOARDING_BUTTON_ACCEPT: &CStr = c"IDS_DICTATION_ONBOARDING_BUTTON_ACCEPT";
 
 /// `"IDS_DICTATION_ONBOARDING_BUTTON_CANCEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DICTATION_ONBOARDING_BUTTON_CANCEL: &CStr = c"IDS_DICTATION_ONBOARDING_BUTTON_CANCEL";
 
-/// `"IDS_DICTATION_BUTTON_START"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DICTATION_BUTTON_START: &CStr = c"IDS_DICTATION_BUTTON_START";
-
-/// `"IDS_DICTATION_ACCNAME_OVERLAY_MIC_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_DICTATION_ACCNAME_OVERLAY_MIC_BUTTON: &CStr =
-    c"IDS_DICTATION_ACCNAME_OVERLAY_MIC_BUTTON";
-
 /// `"IDS_DICTATION_ACCNAME_OVERLAY_WAVEFORM_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_DICTATION_ACCNAME_OVERLAY_WAVEFORM_BUTTON: &CStr =
     c"IDS_DICTATION_ACCNAME_OVERLAY_WAVEFORM_BUTTON";
+
+/// `"IDS_DICTATION_REVIEWING_PAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DICTATION_REVIEWING_PAGE: &CStr = c"IDS_DICTATION_REVIEWING_PAGE";
+
+/// `"IDS_DICTATION_IPH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DICTATION_IPH_TITLE: &CStr = c"IDS_DICTATION_IPH_TITLE";
+
+/// `"IDS_DICTATION_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DICTATION_IPH_BODY: &CStr = c"IDS_DICTATION_IPH_BODY";
+
+/// `"IDS_DICTATION_HOTKEY_IPH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DICTATION_HOTKEY_IPH_TITLE: &CStr = c"IDS_DICTATION_HOTKEY_IPH_TITLE";
+
+/// `"IDS_DICTATION_HOTKEY_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_DICTATION_HOTKEY_IPH_BODY: &CStr = c"IDS_DICTATION_HOTKEY_IPH_BODY";
 
 /// `"IDS_OMNIBOX_EVERYWHERE_SHARE_SCREENSHOT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_EVERYWHERE_SHARE_SCREENSHOT: &CStr =
@@ -52321,6 +50799,14 @@ pub const IDS_OMNIBOX_EVERYWHERE_REGION: &CStr = c"IDS_OMNIBOX_EVERYWHERE_REGION
 pub const IDS_OMNIBOX_EVERYWHERE_REGION_SELECT_ACCESSIBLE_NAME: &CStr =
     c"IDS_OMNIBOX_EVERYWHERE_REGION_SELECT_ACCESSIBLE_NAME";
 
+/// `"IDS_OMNIBOX_EVERYWHERE_REGION_SELECT_SHARE_SCREEN_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OMNIBOX_EVERYWHERE_REGION_SELECT_SHARE_SCREEN_MESSAGE: &CStr =
+    c"IDS_OMNIBOX_EVERYWHERE_REGION_SELECT_SHARE_SCREEN_MESSAGE";
+
+/// `"IDS_OMNIBOX_EVERYWHERE_REGION_SELECT_SHARE_SCREEN_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_OMNIBOX_EVERYWHERE_REGION_SELECT_SHARE_SCREEN_BUTTON: &CStr =
+    c"IDS_OMNIBOX_EVERYWHERE_REGION_SELECT_SHARE_SCREEN_BUTTON";
+
 /// `"IDS_OMNIBOX_EVERYWHERE_SCREENSHOT_DISCLOSURE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OMNIBOX_EVERYWHERE_SCREENSHOT_DISCLOSURE_TITLE: &CStr =
     c"IDS_OMNIBOX_EVERYWHERE_SCREENSHOT_DISCLOSURE_TITLE";
@@ -52332,27 +50818,15 @@ pub const IDS_OMNIBOX_EVERYWHERE_SCREENSHOT_DISCLOSURE_BODY: &CStr =
 /// `"IDS_OVERFLOW_MENU_ITEM_TEXT_PROFILE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OVERFLOW_MENU_ITEM_TEXT_PROFILE: &CStr = c"IDS_OVERFLOW_MENU_ITEM_TEXT_PROFILE";
 
-/// `"IDS_OVERFLOW_MENU_ITEM_TEXT_DOWNLOADS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OVERFLOW_MENU_ITEM_TEXT_DOWNLOADS: &CStr = c"IDS_OVERFLOW_MENU_ITEM_TEXT_DOWNLOADS";
-
-/// `"IDS_OVERFLOW_MENU_ITEM_TEXT_EXTENSIONS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OVERFLOW_MENU_ITEM_TEXT_EXTENSIONS: &CStr = c"IDS_OVERFLOW_MENU_ITEM_TEXT_EXTENSIONS";
-
 /// `"IDS_OVERFLOW_MENU_ITEM_TEXT_FORWARD"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OVERFLOW_MENU_ITEM_TEXT_FORWARD: &CStr = c"IDS_OVERFLOW_MENU_ITEM_TEXT_FORWARD";
 
 /// `"IDS_OVERFLOW_MENU_ITEM_TEXT_HOME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OVERFLOW_MENU_ITEM_TEXT_HOME: &CStr = c"IDS_OVERFLOW_MENU_ITEM_TEXT_HOME";
 
-/// `"IDS_OVERFLOW_MENU_ITEM_TEXT_LABS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OVERFLOW_MENU_ITEM_TEXT_LABS: &CStr = c"IDS_OVERFLOW_MENU_ITEM_TEXT_LABS";
-
 /// `"IDS_OVERFLOW_MENU_ITEM_TEXT_MEDIA_CONTROLS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OVERFLOW_MENU_ITEM_TEXT_MEDIA_CONTROLS: &CStr =
     c"IDS_OVERFLOW_MENU_ITEM_TEXT_MEDIA_CONTROLS";
-
-/// `"IDS_OVERFLOW_MENU_ITEM_TEXT_SIDE_PANEL"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_OVERFLOW_MENU_ITEM_TEXT_SIDE_PANEL: &CStr = c"IDS_OVERFLOW_MENU_ITEM_TEXT_SIDE_PANEL";
 
 /// `"IDS_OVERFLOW_MENU_ITEM_TEXT_SPLIT_VIEW"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OVERFLOW_MENU_ITEM_TEXT_SPLIT_VIEW: &CStr = c"IDS_OVERFLOW_MENU_ITEM_TEXT_SPLIT_VIEW";
@@ -52364,28 +50838,6 @@ pub const IDS_OVERFLOW_MENU_ITEM_TEXT_CONTEXTUAL_TASKS: &CStr =
 /// `"IDS_OVERFLOW_MENU_ITEM_TEXT_ENERGY_SAVER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OVERFLOW_MENU_ITEM_TEXT_ENERGY_SAVER: &CStr =
     c"IDS_OVERFLOW_MENU_ITEM_TEXT_ENERGY_SAVER";
-
-/// `"IDS_PROMISE_STATUS_WAITING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMISE_STATUS_WAITING: &CStr = c"IDS_PROMISE_STATUS_WAITING";
-
-/// `"IDS_PROMISE_STATUS_INSTALLING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMISE_STATUS_INSTALLING: &CStr = c"IDS_PROMISE_STATUS_INSTALLING";
-
-/// `"IDS_PROMISE_APP_ACCESSIBLE_LABEL_WAITING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMISE_APP_ACCESSIBLE_LABEL_WAITING: &CStr =
-    c"IDS_PROMISE_APP_ACCESSIBLE_LABEL_WAITING";
-
-/// `"IDS_PROMISE_APP_ACCESSIBLE_LABEL_INSTALLING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMISE_APP_ACCESSIBLE_LABEL_INSTALLING: &CStr =
-    c"IDS_PROMISE_APP_ACCESSIBLE_LABEL_INSTALLING";
-
-/// `"IDS_PROMISE_APP_PLACEHOLDER_ACCESSIBLE_LABEL_WAITING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMISE_APP_PLACEHOLDER_ACCESSIBLE_LABEL_WAITING: &CStr =
-    c"IDS_PROMISE_APP_PLACEHOLDER_ACCESSIBLE_LABEL_WAITING";
-
-/// `"IDS_PROMISE_APP_PLACEHOLDER_ACCESSIBLE_LABEL_INSTALLING"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PROMISE_APP_PLACEHOLDER_ACCESSIBLE_LABEL_INSTALLING: &CStr =
-    c"IDS_PROMISE_APP_PLACEHOLDER_ACCESSIBLE_LABEL_INSTALLING";
 
 /// `"IDS_IWA_INSTALLER_DISABLED_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_IWA_INSTALLER_DISABLED_TITLE: &CStr = c"IDS_IWA_INSTALLER_DISABLED_TITLE";
@@ -52524,27 +50976,6 @@ pub const IDS_ISOLATED_WEB_APPS_WINDOW_OPEN_PERMISSION_NOTIFICATION_MESSAGE: &CS
 pub const IDS_ISOLATED_WEB_APPS_WINDOW_OPEN_PERMISSION_NOTIFICATION_BUTTON_SETTINGS: &CStr =
     c"IDS_ISOLATED_WEB_APPS_WINDOW_OPEN_PERMISSION_NOTIFICATION_BUTTON_SETTINGS";
 
-/// `"IDS_IWA_UPDATE_PENDING_NOTIFICATION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IWA_UPDATE_PENDING_NOTIFICATION_TITLE: &CStr =
-    c"IDS_IWA_UPDATE_PENDING_NOTIFICATION_TITLE";
-
-/// `"IDS_IWA_UPDATE_PENDING_NOTIFICATION_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IWA_UPDATE_PENDING_NOTIFICATION_MESSAGE: &CStr =
-    c"IDS_IWA_UPDATE_PENDING_NOTIFICATION_MESSAGE";
-
-/// `"IDS_IWA_UPDATE_PENDING_NOTIFICATION_RESTART_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_IWA_UPDATE_PENDING_NOTIFICATION_RESTART_BUTTON: &CStr =
-    c"IDS_IWA_UPDATE_PENDING_NOTIFICATION_RESTART_BUTTON";
-
-/// `"IDS_THUMBS_DOWN"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_THUMBS_DOWN: &CStr = c"IDS_THUMBS_DOWN";
-
-/// `"IDS_THUMBS_UP"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_THUMBS_UP: &CStr = c"IDS_THUMBS_UP";
-
-/// `"IDS_EXPERIMENTAL_FEATURE_DISCLAIMER"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_EXPERIMENTAL_FEATURE_DISCLAIMER: &CStr = c"IDS_EXPERIMENTAL_FEATURE_DISCLAIMER";
-
 /// `"IDS_PDF_INK_SIGNATURES_IPH_BODY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PDF_INK_SIGNATURES_IPH_BODY: &CStr = c"IDS_PDF_INK_SIGNATURES_IPH_BODY";
 
@@ -52599,9 +51030,6 @@ pub const IDS_PDF_GLIC_SUMMARIZE_PROMPT: &CStr = c"IDS_PDF_GLIC_SUMMARIZE_PROMPT
 /// `"IDS_PDF_GLIC_SUMMARIZE_IPH_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_PDF_GLIC_SUMMARIZE_IPH_TITLE: &CStr = c"IDS_PDF_GLIC_SUMMARIZE_IPH_TITLE";
 
-/// `"IDS_PDF_GLIC_SUMMARIZE_IPH_GOT_IT"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_PDF_GLIC_SUMMARIZE_IPH_GOT_IT: &CStr = c"IDS_PDF_GLIC_SUMMARIZE_IPH_GOT_IT";
-
 /// `"IDS_NTP_PROMO_DISMISS"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_PROMO_DISMISS: &CStr = c"IDS_NTP_PROMO_DISMISS";
 
@@ -52613,6 +51041,9 @@ pub const IDS_NTP_PROMO_MENU_A11Y_LABEL: &CStr = c"IDS_NTP_PROMO_MENU_A11Y_LABEL
 
 /// `"IDS_NTP_EXTENSIONS_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_NTP_EXTENSIONS_PROMO: &CStr = c"IDS_NTP_EXTENSIONS_PROMO";
+
+/// `"IDS_NTP_OMNIBOX_EVERYWHERE_PROMO"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_NTP_OMNIBOX_EVERYWHERE_PROMO: &CStr = c"IDS_NTP_OMNIBOX_EVERYWHERE_PROMO";
 
 /// `"IDS_ACCOUNT_CHOOSER_SINGLE_ACCOUNT_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_ACCOUNT_CHOOSER_SINGLE_ACCOUNT_TITLE: &CStr =
@@ -53091,6 +51522,70 @@ pub const IDS_OSCRYPTASYNC_AVAILABILITY_INFOBAR_MESSAGE: &CStr =
 /// `"IDS_OSCRYPTASYNC_AVAILABILITY_INFOBAR_BUTTON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_OSCRYPTASYNC_AVAILABILITY_INFOBAR_BUTTON: &CStr =
     c"IDS_OSCRYPTASYNC_AVAILABILITY_INFOBAR_BUTTON";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_TITLE: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_TITLE";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_DESCRIPTION: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_DESCRIPTION";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_DETAIL_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_DETAIL_1: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_DETAIL_1";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_DETAIL_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_DETAIL_2: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_GENERAL_PURPOSE_DETAIL_2";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_TITLE: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_TITLE";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_DESCRIPTION: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_DESCRIPTION";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_DETAIL_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_DETAIL_1: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_DETAIL_1";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_DETAIL_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_DETAIL_2: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_PROOFREADING_DETAIL_2";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_TITLE: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_TITLE";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_DESCRIPTION: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_DESCRIPTION";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_DETAIL_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_DETAIL_1: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_DETAIL_1";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_DETAIL_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_DETAIL_2: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_SUMMARIZING_DETAIL_2";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_TITLE: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_TITLE";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_DESCRIPTION"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_DESCRIPTION: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_DESCRIPTION";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_DETAIL_1"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_DETAIL_1: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_DETAIL_1";
+
+/// `"IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_DETAIL_2"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_DETAIL_2: &CStr =
+    c"IDS_ON_DEVICE_MODEL_CATEGORY_LIVE_TRANSCRIPTION_DETAIL_2";
 
 /// `"IDS_SPELLCHECK_DICTIONARY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SPELLCHECK_DICTIONARY: &CStr = c"IDS_SPELLCHECK_DICTIONARY";
@@ -57896,6 +56391,17 @@ pub const IDS_SERIF_FONT_FAMILY_DEVANAGARI: &CStr = c"IDS_SERIF_FONT_FAMILY_DEVA
 /// `"IDS_SANS_SERIF_FONT_FAMILY_DEVANAGARI"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_SANS_SERIF_FONT_FAMILY_DEVANAGARI: &CStr = c"IDS_SANS_SERIF_FONT_FAMILY_DEVANAGARI";
 
+/// `"IDS_STANDARD_FONT_FAMILY_ARABIC_NASTALIQ"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_STANDARD_FONT_FAMILY_ARABIC_NASTALIQ: &CStr =
+    c"IDS_STANDARD_FONT_FAMILY_ARABIC_NASTALIQ";
+
+/// `"IDS_SERIF_FONT_FAMILY_ARABIC_NASTALIQ"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SERIF_FONT_FAMILY_ARABIC_NASTALIQ: &CStr = c"IDS_SERIF_FONT_FAMILY_ARABIC_NASTALIQ";
+
+/// `"IDS_SANS_SERIF_FONT_FAMILY_ARABIC_NASTALIQ"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
+pub const IDS_SANS_SERIF_FONT_FAMILY_ARABIC_NASTALIQ: &CStr =
+    c"IDS_SANS_SERIF_FONT_FAMILY_ARABIC_NASTALIQ";
+
 /// `"IDS_MINIMUM_FONT_SIZE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MINIMUM_FONT_SIZE: &CStr = c"IDS_MINIMUM_FONT_SIZE";
 
@@ -58254,9 +56760,6 @@ pub const IDS_APP_CLOSE: &CStr = c"IDS_APP_CLOSE";
 /// `"IDS_APP_CONTINUE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APP_CONTINUE: &CStr = c"IDS_APP_CONTINUE";
 
-/// `"IDS_APP_TURN_ON"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_APP_TURN_ON: &CStr = c"IDS_APP_TURN_ON";
-
 /// `"IDS_APP_ESC_KEY"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_APP_ESC_KEY: &CStr = c"IDS_APP_ESC_KEY";
 
@@ -58505,14 +57008,6 @@ pub const IDS_MESSAGE_NOTIFICATION_SETTINGS_BUTTON_ACCESSIBLE_NAME: &CStr =
 /// `"IDS_MESSAGE_NOTIFICATION_ACCESSIBLE_NAME"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_MESSAGE_NOTIFICATION_ACCESSIBLE_NAME: &CStr =
     c"IDS_MESSAGE_NOTIFICATION_ACCESSIBLE_NAME";
-
-/// `"IDS_MESSAGE_NOTIFICATION_SEND_TAB_TO_SELF_CONFIRMATION_FAILURE_TITLE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MESSAGE_NOTIFICATION_SEND_TAB_TO_SELF_CONFIRMATION_FAILURE_TITLE: &CStr =
-    c"IDS_MESSAGE_NOTIFICATION_SEND_TAB_TO_SELF_CONFIRMATION_FAILURE_TITLE";
-
-/// `"IDS_MESSAGE_NOTIFICATION_SEND_TAB_TO_SELF_CONFIRMATION_FAILURE_MESSAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
-pub const IDS_MESSAGE_NOTIFICATION_SEND_TAB_TO_SELF_CONFIRMATION_FAILURE_MESSAGE: &CStr =
-    c"IDS_MESSAGE_NOTIFICATION_SEND_TAB_TO_SELF_CONFIRMATION_FAILURE_MESSAGE";
 
 /// `"IDS_CLIPBOARD_HISTORY_MENU_PNG_IMAGE"`: Resource ID for use with [`cef_dll_sys::cef_id_for_pack_string_name`].
 pub const IDS_CLIPBOARD_HISTORY_MENU_PNG_IMAGE: &CStr = c"IDS_CLIPBOARD_HISTORY_MENU_PNG_IMAGE";
